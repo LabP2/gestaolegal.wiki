@@ -1,6 +1,6 @@
 # Artefatos de Dados
 ## Livros Físicos
-**1.** Livro de Registros Interno **(LRI)**: Artefato utilizado para registrar a presença dos atendentes:
+**1.** Livro de Registros Interno **(LRI)**: Artefato utilizado para registrar a presença dos atendentes através de assinaturas no Plantão da DAJ:
 
 **a)** Estagiários do Direito vinculados à DAJ.
 
