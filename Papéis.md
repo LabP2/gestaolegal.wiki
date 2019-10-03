@@ -1,4 +1,17 @@
 # Atendimento do Plantão
 
+## Estagiário da Clínica de Direitos Humanos
+Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos em que houver violação de Direitos Humanos.
+
+## Estagiário de Direito
+Responsável por: realizar o antedimento jurídico ao público no Plantão da DAJ e, se for o caso, cadastrar o caso no sistema MinhaDAJ.
+
+## Estagiário da Psicologia
+Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos envolvendo direito de família, saúde mental e violência contra a mulher e criança.
+
 ## Estagiário da Secretaria
-Responsável por receber os assistidos, realizar o primeiro cadastro dos dados básicos e direcionar o atendimento.
+Responsável por: receber os assistidos, realizar o primeiro cadastro dos dados básicos e direcionar o atendimento.
+
+## Orientadores de Direito
+Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ.
+
