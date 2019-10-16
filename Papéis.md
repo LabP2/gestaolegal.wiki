@@ -27,3 +27,5 @@ Responsável por: receber os assistidos, realizar o primeiro cadastro dos dados 
 ## Orientadores de Direito
 Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ.
 
+## Orientadores do Plantão
+Orientador de Direito presente no dia do Plantão.
