@@ -1,0 +1,1 @@
+![](https://github.com/rvnovaes/gestaolegal/issues/4#issuecomment-542830709)
