@@ -80,5 +80,11 @@ e) Primeiro nome do Estagiário de Direito que fez o atendimento
 Desejável: (i) Que o lançamento quantitativo dos atendimentos seja automático. (ii) Que seja possível registrar a necessidade do atendimento conjunto com a Psicologia ou CDH com base em perguntas objetivas durante a triagem em formulário único. 
 
 
+# Localização
 
+## Plantão
+Local de atendimento ao público externo no andar térreo da Faculdade de Direito UFMG (Rua Guajajaras, nº 300, Centro - BH).
+
+## DAJ
+7º andar do prédio da pós-graduação da Faculdade de Direito UFMG (Av. João Pinheiro, nº 100, Centro - BH).
 
