@@ -1,7 +1,7 @@
 # Artefatos de Dados
 
 ## Formulários
-### Formulário de Triagem no Plantão: Fomulário do Google utilizado pelo Estagiário da Secretaria na triagem do Plantão da DAJ.
+### Formulário de Triagem do Plantão: Fomulário do Google utilizado pelo Estagiário da Secretaria na triagem do Plantão da DAJ.
 - Meio: Formulário eletrônico disponibilizado na plataforma docs.google.com 
 Link: https://docs.google.com/forms/d/e/1FAIpQLSfFIXecS2XQkoCO-sr7czwJNXP2On5UfbXDQaMPGKwGuBxBmA/viewform 
 - Acesso: Restrito ao estagiário da Secretaria.
