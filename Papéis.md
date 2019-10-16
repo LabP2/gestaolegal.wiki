@@ -1,5 +1,14 @@
 # Atendimento do Plantão
 
+## Assistido
+Pessoa que já tem seu caso anotado pela DAJ.
+
+## Atendentes
+Estagiários de Direito, Estagiários de Secretaria, Estagiários da Clínica de Direitos Humanos, Estagiários da Psicologia e Orientadores.
+
+## Atendido 
+Pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ.
+
 ## Estagiário da Clínica de Direitos Humanos
 Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos em que houver violação de Direitos Humanos.
 
@@ -15,8 +24,5 @@ Responsável por: receber os assistidos, realizar o primeiro cadastro dos dados 
 ## Orientadores de Direito
 Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ.
 
-## Assistido
-Pessoa que já tem seu caso anotado pela DAJ.
-
-## Atendido 
-Pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ.
+## Chefe de Secretaria
+Servidor Administrativo Responsável por: administrar o sistema "MinhaDAJ", distribuir de casos entre estagiários de direito e orientadores, etc.
