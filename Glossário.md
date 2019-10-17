@@ -52,7 +52,7 @@ f) Encaminhamentos para a Justiça restaurativa
 
 - Desejável: Que os Estagiários sejam automaticamente notificados sobre as mudanças, ou seja, sobre a possibilidade ou não de cadastrar casos novos de acordo com a área jurídica.
 
-## Planilha de Escala mensal do plantão dos Estagiários de Direito: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Estagiários de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Estagiários de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 6 estagiários por dia. 
+### Planilha de Escala mensal do plantão dos Estagiários de Direito: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Estagiários de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Estagiários de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 6 estagiários por dia. 
 
 - Meio: planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1bjoD85QGeT36Epxesn46I20ApioIozSmC7sSDDtmal4/edit?usp=sharing
 
@@ -68,7 +68,7 @@ c) Avisos
 - Desejável: Que o sistema rejeite a inscrição de mais de 6 nomes por dia.
 
 
-## Planilha de Escala mensal do plantão dos Orientadores de Direito: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Orientadores de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Orientadores de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 2 Orientadores de Direito por dia. 
+### Planilha de Escala mensal do plantão dos Orientadores de Direito: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Orientadores de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Orientadores de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 2 Orientadores de Direito por dia. 
 
 - Meio: Planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1ob3ccT9BuS7Hb7Lkr_lsiQk4nS4g81I2mUmTYHDqqnM/edit?usp=sharing. 
 
