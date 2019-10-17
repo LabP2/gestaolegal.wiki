@@ -3,10 +3,10 @@
 ##Senha de atendimento sem prioridade
 Ficha numérica entregue aos atendidos pelo Estagiário do Plantão ou recolhidas pelos atendidos no balcão, que indica a posição do atendido na fila para atendimento. Essa ficha tem cor azul. 
 
-##Senha de atendimento com prioridade
+## Senha de atendimento com prioridade
 Ficha numérica entregue pelo Estagiário do Plantão aos atendidos qualificados como prioritários pela lei 10.048/00 (pessoas com deficiência, idosos com idade superior a 60 anos, gestantes, lactantes, pessoas com crianças de colo e obesos) ou recolhidos por atendidos que se qualifiquem dessa forma, no balcão, que indica a posição do atendido na fila para atendimento preferencial. Essa ficha tem cor vermelha. 
 
-##Caso
+## Caso
 Demanda, judicial ou extrajudicial, de consultoria, postulação judicial ou encaminhamento para métodos autônomos de resolução de conflitos, a ser conduzida pela DAJ, anotada no sistema MinhaDAJ. 
 
 ## Assistido
@@ -15,8 +15,7 @@ Pessoa que já tem seu caso anotado pela DAJ.
 ## Atendido 
 Pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ.
 
-
-##Anotação do caso 
+## Anotação do caso 
 Cadastro do caso no sistema MinhaDAJ feito pelo Estagiário de Direito. 
 
 ## Atendentes
