@@ -67,8 +67,11 @@ f) Encaminhamentos para a Justiça restaurativa
 * Acesso: Permitida visualização por todos os Estagiários de Direito, Estagiários da Secretaria e Estagiários do Plantão  e à Diretoria. Permitida alteração pelos Estagiários de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria. 
 
 * Campos: 
+
 a)Dias do mês
+
 b)Nome (dos estagiários de direito)
+
 c) Avisos
 
 * Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Estagiários de Direito ausentes. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Estagiários de Direito entre os dias do mês.
@@ -85,9 +88,12 @@ c) Avisos
 * Acesso: Permitida visualização por todos os Orientadores de Direito, Estagiários da Secretaria e Estagiários do Plantão e à Diretoria. Permitida alteração pelos Orientadores de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria.
 
 * Campos
-* a) Dias do mês;
-* b) Nomes (dos orientadores de Direito);
-* c) Avisos
+
+a)Dias do mês
+
+b)Nome (dos estagiários de direito)
+
+c) Avisos
 
 * Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Orientadores de Direito ausentes. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Orientadores de Direito entre os dias do mês.
 
