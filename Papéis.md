@@ -1,6 +1,6 @@
 # Atendimento do Plantão
 
-##Senha de atendimento sem prioridade
+## Senha de atendimento sem prioridade
 Ficha numérica entregue aos atendidos pelo Estagiário do Plantão ou recolhidas pelos atendidos no balcão, que indica a posição do atendido na fila para atendimento. Essa ficha tem cor azul. 
 
 ## Senha de atendimento com prioridade
