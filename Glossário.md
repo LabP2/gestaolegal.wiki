@@ -17,7 +17,9 @@ Link: https://docs.google.com/forms/d/e/1FAIpQLSfFIXecS2XQkoCO-sr7czwJNXP2On5Ufb
 
 - Desejável: **(i)** Que os dados colhidos na Triagem sejam aproveitados em eventual cadastramento pelo Estagiário de Direito, para evitar o retrabalho no preenchimento. **(ii)** Que esse relatório conste visitas repetidas. **(iii)** Que esse lançamento seja mais organizado (em uma plataforma única), menos esparso e mais seguro.
 
-### Formulário de Questionário Socioeconômico: Formulário do Google utilizado pelo Estagiário do Direito na Anotação de caso.
+### Formulário de Questionário Socioeconômico
+
+* Descrição: Formulário do Google utilizado pelo Estagiário do Direito na Anotação de caso.
 
 - Meio: formulário eletrônico disponibilizado na plataforma docs.google.com 
 Link: https://docs.google.com/forms/d/e/1FAIpQLSfvELUUwYxAFg3gdLZ-_vTppDDhEtxB2qbJbqv5CbVBRKomAw/viewform 
@@ -30,7 +32,9 @@ Link: https://docs.google.com/forms/d/e/1FAIpQLSfvELUUwYxAFg3gdLZ-_vTppDDhEtxB2q
 Desejável: **(i)** Que esse lançamento seja automaticamente vinculado ao caso cadastrado no MinhaDAJ. **(ii)** Que o lançamento seja mais organizado e seguro pois envolve dados muito sensíveis.
 
 ## Planilhas
-### Planilha de Status de Anotação de casos: Planilha eletrônica atualizada pela diretoria adjunta para consulta das áreas jurídicas (civil, penal, administrativo, etc) com disponibilidade para cadastramento de novos casos.
+### Planilha de Status de Anotação de casos
+
+* Descrição: Planilha eletrônica atualizada pela diretoria adjunta para consulta das áreas jurídicas (civil, penal, administrativo, etc) com disponibilidade para cadastramento de novos casos.
 
 - Meio: planilha do Excel eletrônico disponibilizado na plataforma docs.google.com 
 Link: https://docs.google.com/spreadsheets/d/15bQftQ_es8bQVQzqLeYDpblkNmQJsAlh1YKvdNwH8LU 
@@ -54,36 +58,40 @@ f) Encaminhamentos para a Justiça restaurativa
 
 - Desejável: Que os Estagiários sejam automaticamente notificados sobre as mudanças, ou seja, sobre a possibilidade ou não de cadastrar casos novos de acordo com a área jurídica.
 
-### Planilha de Escala mensal do plantão dos Estagiários de Direito: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Estagiários de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Estagiários de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 6 estagiários por dia. 
+### Planilha de Escala mensal do plantão dos Estagiários de Direito
 
-- Meio: planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1bjoD85QGeT36Epxesn46I20ApioIozSmC7sSDDtmal4/edit?usp=sharing
+* Descrição: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Estagiários de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Estagiários de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 6 estagiários por dia. 
 
-- Acesso: Permitida visualização por todos os Estagiários de Direito, Estagiários da Secretaria e Estagiários do Plantão  e à Diretoria. Permitida alteração pelos Estagiários de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria. 
+* Meio: planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1bjoD85QGeT36Epxesn46I20ApioIozSmC7sSDDtmal4/edit?usp=sharing
 
-- Campos: 
-a) Dias do mês;
-b) Nome (dos estagiários de direito)
-c) Avisos
+* Acesso: Permitida visualização por todos os Estagiários de Direito, Estagiários da Secretaria e Estagiários do Plantão  e à Diretoria. Permitida alteração pelos Estagiários de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria. 
 
-- Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Estagiários de Direito ausentes. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Estagiários de Direito entre os dias do mês.
+* Campos: 
+* a) Dias do mês;
+* b) Nome (dos estagiários de direito)
+* c) Avisos
 
-- Desejável: Que o sistema rejeite a inscrição de mais de 6 nomes por dia.
+* Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Estagiários de Direito ausentes. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Estagiários de Direito entre os dias do mês.
+
+* Desejável: Que o sistema rejeite a inscrição de mais de 6 nomes por dia.
 
 
-### Planilha de Escala mensal do plantão dos Orientadores de Direito: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Orientadores de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Orientadores de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 2 Orientadores de Direito por dia. 
+### Planilha de Escala mensal do plantão dos Orientadores de Direito
 
-- Meio: Planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1ob3ccT9BuS7Hb7Lkr_lsiQk4nS4g81I2mUmTYHDqqnM/edit?usp=sharing. 
+* Descrição: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Orientadores de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Orientadores de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 2 Orientadores de Direito por dia. 
 
-- Acesso: Permitida visualização por todos os Orientadores de Direito, Estagiários da Secretaria e Estagiários do Plantão e à Diretoria. Permitida alteração pelos Orientadores de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria.
+* Meio: Planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1ob3ccT9BuS7Hb7Lkr_lsiQk4nS4g81I2mUmTYHDqqnM/edit?usp=sharing. 
 
-- Campos
-a) Dias do mês;
-b) Nomes (dos orientadores de Direito);
-c) Avisos
+* Acesso: Permitida visualização por todos os Orientadores de Direito, Estagiários da Secretaria e Estagiários do Plantão e à Diretoria. Permitida alteração pelos Orientadores de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria.
 
-- Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Orientadores de Direito ausentes. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Orientadores de Direito entre os dias do mês.
+* Campos
+* a) Dias do mês;
+* b) Nomes (dos orientadores de Direito);
+* c) Avisos
 
-- Desejável: Que o sistema rejeite a inscrição de mais de 2 nomes por dia.
+* Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Orientadores de Direito ausentes. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Orientadores de Direito entre os dias do mês.
+
+* Desejável: Que o sistema rejeite a inscrição de mais de 2 nomes por dia.
 
 ## Livros Físicos
 ### Livro de Registros Interno **(LRI)**: Artefato utilizado para registrar a presença dos seguintes atendentes no Plantão da DAJ:
