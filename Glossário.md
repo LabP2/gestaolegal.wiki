@@ -149,5 +149,5 @@ Local de atendimento ao público externo no andar térreo da Faculdade de Direit
 ## DAJ
 7º andar do prédio da pós-graduação da Faculdade de Direito UFMG (Av. João Pinheiro, nº 100, Centro - BH).
 
-## Sala de Atendimento
+## Sala individual de Atendimento
 Local no Plantão onde Estagiário de Direito e, possivelmente, Estagiário da Psicologia e CDH realizam o atendimento individualizado ao público externo.
