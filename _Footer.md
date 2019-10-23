@@ -32,9 +32,18 @@
 1. O estagiário da secretaria disponibiliza uma senha para toda pessoa que chega à DAJ para receber atendimento.
 2. A pessoa é chamada pelo número de sua senha.
 3. É solicitado o documento de identidade da pessoa.
-4. É preenchido o formulário de Triagem do Plantão (disponível em: **XXX**)
+4. É preenchido o formulário de Triagem do Plantão.
 5. Uma breve descrição do caso é solicitada à pessoa. 
 6. O nome da pessoa é anotado no Livro de Registro Externo (LRE). Se houver necessidade de auxílio da psicologia ou da Clínica de Direitos Humanos, é feita uma marcação no nome da pessoa no LRE. Após, é comunicada a necessidade ao respectivo estagiário de cada programa.
 7. O estagiário de direito é comunicado sobre a espera; ele/ela chama a pessoa pelo nome quando estiver disponível.
 
- 
+### Fluxo de Lançamento de Presença
+![](https://user-images.githubusercontent.com/55855407/66950467-cf625280-f02e-11e9-822a-44d95254d207.png)
+
+**Descrição:**
+1. O estagiário da secretaria é competente para elaboração da planilha de escala do plantão, no qual os estagiários de direito irão prestar atendimentos aos atendidos.
+2. 5 dias úteis antes do final de cada mês, o estagiário da secretaria envia para os estagiários de direito um link com _Planilha de Escala mensal do Plantão dos Estagiário de Direito_ a ser preechida por cada um deles contendo as datas nas quais eles podem comparecer no plantão.
+3. Passados 5 dias úteis após o início do mês subsequente, a planilha é bloqueada para edição.
+4. Abre-se um prazo de 24 horas para que os estagiários de direito notifiquem o estagiário da secretaria de possíveis erros no preenchimento.
+5. Caso haja alguma solicitação de alteração, o estagiário da secretaria procede com a alteração.
+
