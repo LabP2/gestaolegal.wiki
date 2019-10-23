@@ -1,10 +1,40 @@
+# Descrição de fluxos de atendimento
+
+### Fluxo do Estagiário de Direito no atendimento do plantão.
+
 ![](https://user-images.githubusercontent.com/55855407/66947444-4ac10580-f029-11e9-80bf-447d008fb341.png)
 
-Fluxo do Estagiário de Direito no atendimento do plantão.
+**Descrição**: 
+1. Após a realização da Triagem pelo estagiário da secretaria, o atendido é chamado pelo nome para a sala individual de atendimento.
+2. O estagiário de direito se apresenta (fala seu nome e diz que é o estagiário de direito que realizará o atendimento). Em seguida, são solicitadas as informações do caso do atendido, qual o motivo da sua ida até a DAJ, ou seja, qual sua dúvida jurídica.
+3. O estagiário de direito responde as (i) dúvidas jurídicas do atendido e (ii) analisa se aquela situação já foi, pode ou deve ser judicializada. 
+4. Em caso positivo, de acordo com a área jurídica do caso (civil, penal, administrativo, etc) o estagiário verifica se o caso pode ser anotado pela DAJ de acordo com a "planilha de status de anotação de casos" (https://docs.google.com/spreadsheets/d/15bQftQ_es8bQVQzqLeYDpblkNmQJsAlh1YKvdNwH8LU).
+5. Se a DAJ estiver com anotação de caso disponível para aquela área, o estagiário de direito responde o formulário de questionário socioeconômico (https://docs.google.com/forms/d/e/1FAIpQLSfvELUUwYxAFg3gdLZ-_vTppDDhEtxB2qbJbqv5CbVBRKomAw/viewform) e realiza o cadastro do caso e do atendido no sistema "MinhaDAJ". Depois disso, informa o assistido que se seu caso for deferido a DAJ irá entrar em contato.
+6. Se a DAJ não estiver com anotação de caso disponível para aquela área, o estagiário de direito encaminha o atendido para outras instituições (núcleos de prática jurídica de faculdades de direito ou Defensoria Pública) que possam participar como advogados de seu caso e finaliza o atendimento.
+7. Se o caso trazido não for hipótese de judicialização o estagiário de direito responde as dúvidas jurídicas e finaliza o atendimento.
 
-Descrição: Após a realização da Triagem pelo estagiário da secretaria, o atendido é chamado pelo nome para a sala individual de atendimento.
-O estagiário de direito se apresenta (fala seu nome e diz que é o estagiário de direito que realizará o atendimento). Em seguida, é solicitado as informações do caso do atendido, qual o motivo da sua ida até a DAJ, ou seja, qual sua dúvida jurídica.
-O estagiário de direito responde as (i) dúvidas jurídicas do atendido e (ii) analisa se aquela situação já foi, pode ou deve ser judicializada. Em caso positivo, de acordo com a área jurídica do caso (civil, penal, administrativo, etc) o estagiário verifica se o caso pode ser anotado pela DAJ de acordo com a "planilha de status de anotação de casos" (https://docs.google.com/spreadsheets/d/15bQftQ_es8bQVQzqLeYDpblkNmQJsAlh1YKvdNwH8LU).
-Se a DAJ estiver com anotação de caso disponível para aquela área, o estagiário de direito responde o formulário de questionário socioeconômico (https://docs.google.com/forms/d/e/1FAIpQLSfvELUUwYxAFg3gdLZ-_vTppDDhEtxB2qbJbqv5CbVBRKomAw/viewform) e realiza o cadastro do caso e do atendido no sistema "MinhaDAJ". Depois disso, informa o assistido que se seu caso for deferido a DAJ irá entrar em contato.
-Se a DAJ não estiver com anotação de caso disponível para aquela área, o estagiário de direito encaminha o atendido para outras instituições (núcleos de prática jurídica de faculdades de direito ou Defensoria Pública) que possam participar como advogados de seu caso e finaliza o atendimento.
-Se o caso trazido não for hipótese de judicialização o estagiário de direito responde as dúvidas jurídicas e finaliza o atendimento.
+### Fluxo da Reunião de Deferimento de Casos de Civil.
+![](https://user-images.githubusercontent.com/55855407/66947480-60cec600-f029-11e9-9095-d8001fc244f2.png)
+
+**Descrição:**
+1. A reunião é realizada às sextas-feiras com participação de todos os estagiários, dos orientadores de Civil e da diretoria. Somente são analisados os casos de Dir. Civil.
+2. Os casos são apresentados geralmente pelo estagiário do plantão. 
+3. Caso sejam de Direito Civil, prosseguem na análise. Se não, eles serão encaminhados para as respectivas áreas.
+4. O enquadramento socioeconômico é conferido. Esse requisito é obrigatório para a atuação da DAJ. Caso não seja preechido, o caso não é acolhido.
+5. É dada a opção para que os estagiários possam tomar o caso para si próprios por afinidade da matéria. Caso algum aceite, o caso lhe é designado.
+6. Caso nenhum estagiário se candidate para tomar o caso, o chefe da secretaria distribui os remanescentes proporcionalmente aos estagiários.
+7. Na  hipótese de algum requerimento não preenchido, o caso é indeferido e o assistido comunicado.
+
+### Fluxo de Atendimento pelo estagiário da Secretaria
+![](https://user-images.githubusercontent.com/55855407/66950453-c2ddfa00-f02e-11e9-902c-fddee51719fb.png)
+
+**Descrição:**
+1. O estagiário da secretaria disponibiliza uma senha para toda pessoa que chega à DAJ para receber atendimento.
+2. A pessoa é chamada pelo número de sua senha.
+3. É solicitado o documento de identidade da pessoa.
+4. É preenchido o formulário de Triagem do Plantão (disponível em: **XXX**)
+5. Uma breve descrição do caso é solicitada à pessoa. 
+6. O nome da pessoa é anotado no Livro de Registro Externo (LRE). Se houver necessidade de auxílio da psicologia ou da Clínica de Direitos Humanos, é feita uma marcação no nome da pessoa no LRE. Após, é comunicada a necessidade ao respectivo estagiário de cada programa.
+7. O estagiário de direito é comunicado sobre a espera; ele/ela chama a pessoa pelo nome quando estiver disponível.
+
+ 
