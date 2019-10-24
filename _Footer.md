@@ -18,10 +18,10 @@
 
 **Descrição:**
 1. A reunião é realizada às sextas-feiras com participação de todos os estagiários, dos orientadores de Civil e da diretoria. Somente são analisados os casos de Dir. Civil.
-2. Os casos são apresentados geralmente pelo estagiário do plantão. 
-3. Caso sejam de Direito Civil, prosseguem na análise. Se não, eles serão encaminhados para as respectivas áreas.
+2. Os casos são apresentados geralmente pelo estagiário da secretaria. 
+3. Caso sejam de Direito Civil, prosseguem na análise. Se não, eles são encaminhados para as respectivas áreas.
 4. O enquadramento socioeconômico é conferido. Esse requisito é obrigatório para a atuação da DAJ. Caso não seja preechido, o caso não é acolhido.
-5. É dada a opção para que os estagiários possam tomar o caso para si próprios por afinidade da matéria. Caso algum aceite, o caso lhe é designado.
+5. É dada a opção para que os estagiários de direito possam tomar o caso para si próprios por afinidade da matéria. Caso algum aceite, o caso lhe é designado.
 6. Caso nenhum estagiário se candidate para tomar o caso, o chefe da secretaria distribui os remanescentes proporcionalmente aos estagiários.
 7. Na  hipótese de algum requerimento não preenchido, o caso é indeferido e o assistido comunicado.
 
@@ -29,12 +29,12 @@
 ![](https://user-images.githubusercontent.com/55855407/66950453-c2ddfa00-f02e-11e9-902c-fddee51719fb.png)
 
 **Descrição:**
-1. O estagiário da secretaria disponibiliza uma senha para toda pessoa que chega à DAJ para receber atendimento.
-2. A pessoa é chamada pelo número de sua senha.
-3. É solicitado o documento de identidade da pessoa.
+1. O estagiário da secretaria disponibiliza uma senha para toda assistido que chega à DAJ para receber atendimento.
+2. O assistido é chamada pelo número de sua senha.
+3. É solicitado o documento de identidade do assistido.
 4. É preenchido o formulário de [Triagem do Plantão](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#formul%C3%A1rio-de-triagem-do-plant%C3%A3o).
-5. Uma breve descrição do caso é solicitada à pessoa. 
-6. O nome da pessoa é anotado no Livro de Registro Externo (LRE). Se houver necessidade de auxílio da psicologia ou da Clínica de Direitos Humanos, é feita uma marcação no nome da pessoa no LRE. Após, é comunicada a necessidade ao respectivo estagiário de cada programa.
+5. Uma breve descrição do caso é solicitada ao assistido. 
+6. O nome do assistido é anotado no [Livro de Registro Externo (LRE)](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#livro-de-registro-externo-lre-artefato-utilizado-para-registrar-a-presen%C3%A7a-dos-assistidos). Se houver necessidade de auxílio da Psicologia ou da Clínica de Direitos Humanos, é feito um asterisco ou um quadrado, respectivamente, no nome da pessoa no LRE. Em seguida, é comunicada a necessidade ao respectivo estagiário de cada programa.
 7. O estagiário de direito é comunicado sobre a espera; ele/ela chama a pessoa pelo nome quando estiver disponível.
 
 ### Fluxo de Lançamento de Presença
@@ -42,8 +42,39 @@
 
 **Descrição:**
 1. O estagiário da secretaria é competente para elaboração da planilha de escala do plantão, no qual os estagiários de direito irão prestar atendimentos aos atendidos.
-2. 5 dias úteis antes do final de cada mês, o estagiário da secretaria envia para os estagiários de direito um link com [Planilha de Escala Mensal do plantão dos Estagiários de Direito](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#planilha-de-escala-mensal-do-plant%C3%A3o-dos-estagi%C3%A1rios-de-direito) a ser preechida por cada um deles contendo as datas nas quais eles podem comparecer no plantão.
+2. Faltando 5 dias úteis antes do final de cada mês, o estagiário da secretaria envia para os estagiários de direito um link com [Planilha de Escala Mensal do plantão dos Estagiários de Direito](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#planilha-de-escala-mensal-do-plant%C3%A3o-dos-estagi%C3%A1rios-de-direito) a ser preechida por cada um deles contendo as datas nas quais eles podem comparecer no plantão.
 3. Passados 5 dias úteis após o início do mês subsequente, a planilha é bloqueada para edição.
 4. Abre-se um prazo de 24 horas para que os estagiários de direito notifiquem o estagiário da secretaria de possíveis erros no preenchimento.
 5. Caso haja alguma solicitação de alteração, o estagiário da secretaria procede com a alteração.
 
+### Fluxo de atendimento do estagiário da Psicologia
+![](https://user-images.githubusercontent.com/55855407/66947377-29f8b000-f029-11e9-98fb-a95ba07b03f3.png)
+
+**Descrição:**
+1. Os estagiários da psicologia também podem auxiliar nos casos da DAJ. Isso ocorre quando, durante a anotação no [Livro de Registro Externo (LRE)](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#livro-de-registro-externo-lre-artefato-utilizado-para-registrar-a-presen%C3%A7a-dos-assistidos) o estagiário da secretaria coloca um asterisco junto ao nome do assistido.
+2. Nessas situações, o estagiário da psicologia é chamado para acompanhar o estagiário de direito no atendimento.
+3. O estagiário da psicologia elabora seu próprio relatório de atendimento interno.
+4. O relatório/assistido é encaminhado para outros locais.
+
+### Fluxo do Estagiário da Clínica de Direitos Humanos
+![](https://user-images.githubusercontent.com/55855407/66947360-1f3e1b00-f029-11e9-807b-5b8b98f29423.png)
+
+**Descrição:**
+1. Os estagiários da clínica de direitos humanos também podem auxiliar nos casos da DAJ. Isso ocorre quando, durante a anotação no [Livro de Registro Externo (LRE)](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#livro-de-registro-externo-lre-artefato-utilizado-para-registrar-a-presen%C3%A7a-dos-assistidos) o estagiário da secretaria coloca um símbolo de quadrado junto ao nome do assistido.
+2. Nessas situações, o estagiário da clínica de direitos humanos é chamado para acompanhar o estagiário de direito no atendimento.
+3. O estagiário da clínica de direitos humanos elabora seu próprio relatório de atendimento interno.
+
+### Fluxo de Auxílio dos orientadores aos estagiários de direito
+![](https://user-images.githubusercontent.com/55855407/66947323-13525900-f029-11e9-863a-135f4652c93f.png)
+1. Durante o atendimento do plantão, o estagiário de direito pode ter dúvidas quanto ao aconselhamento do atendido.
+2. Nessas situações, o estagiário de direito realiza a consulta com o orientador que estiver de plantão na DAJ.
+3. Uma vez sanada a dúvida, o estagiário de direito retorna para a sala de atendimento com o assistido.
+
+### Fluxo de Atendimento ao Assistido sem Hora Marcada
+![](https://user-images.githubusercontent.com/55855407/66947287-033a7980-f029-11e9-8e66-dfb1c386a15b.png)
+
+**Descrição:**
+1. Os assistidos precisam agendar um horário com os estagiários de direito para pedir aconselhamento ou discutir sobre seus casos. Entretanto, pode ocorrer que o assistido compareça ao plantão de atendimento solicitando a assistência do estagiário de direito sem que haja hora marcada.
+2. Nessas situações, o estagiário da secretaria telefona para o 7° Andar, onde ficam os estagiários de direito.
+3. Se o estagiário de direito estiver presente, ele é avisado da presença do assistido e entra em contato com ele.
+4. Se o estagiário de direito responsável pelo caso do assistido não estiver presente, o estagiário da secretaria deixa um recado para o estagiário de direito para que ele entre em contato posteriormente.
