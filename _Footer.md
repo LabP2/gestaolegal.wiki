@@ -78,3 +78,21 @@ o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. c
 2. Nessas situações, o estagiário da secretaria telefona para o 7° Andar, onde ficam os estagiários de direito.
 3. Se o estagiário de direito estiver presente, ele é avisado da presença do assistido e entra em contato com ele.
 4. Se o estagiário de direito responsável pelo caso do assistido não estiver presente, o estagiário da secretaria deixa um recado para o estagiário de direito para que ele entre em contato posteriormente.
+
+## Fluxo dos arquivos auxiliares
+![image](https://user-images.githubusercontent.com/55855373/69823085-af55af80-11e6-11ea-8d83-47ee71c70af2.png)
+
+**Descrição:**
+1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
+2. Ao selecionar a área do caso no sistema, aparece uma janela lateral, que não fecha a janela principal.
+3. Nessa janela lateral estão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link. 
+4. O link deve direcionar à visualização, ainda na janela lateral, do texto do arquivo. 
+
+##Fluxo da sugestão de produção de arquivos auxiliares
+![image](https://user-images.githubusercontent.com/55855373/69823132-d4e2b900-11e6-11ea-8cc9-957b01d62b62.png)
+
+**Descrição**
+1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
+2. Ao selecionar a área do caso no sistema, aparece uma janela lateral, que não fecha a janela principal.
+3. Na janela lateral estarão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link, e a  opção “Sugerir produção de arquivo auxiliar”. 
+4. A seleção da opção “sugerir produção de arquivo auxiliar” abre formulário com as seguintes opções: a) qual a área do caso?; b) qual matéria deveria ser abordada em um arquivo auxiliar?
