@@ -97,3 +97,12 @@ o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. c
 3. Na janela lateral estarão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link, e a  opção “Sugerir produção de arquivo auxiliar”. 
 4. A seleção da opção “sugerir produção de arquivo auxiliar” abre formulário com as seguintes opções: a) qual a área do caso?; b) qual matéria deveria ser abordada em um arquivo auxiliar?
 5. As respostas indicadas pelo estagiário de direito deverão ser enviadas ao email ufmgdaj@gmail.com.
+
+# Relatórios desejados
+
+## Presença
+Neste relatório devem ser compilados os dados relativos à data de comparecimento, horário de chegada e horário de saída no plantão pelos estagiários do plantão, de direito e orientadores do plantão, em intervalo mensal. 
+
+## Atendimentos
+Neste relatório devem ser compilados os dados do número de atendimentos realizados, o tempo de cada atendimento, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
+
