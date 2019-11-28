@@ -79,7 +79,7 @@ o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. c
 3. Se o estagiário de direito estiver presente, ele é avisado da presença do assistido e entra em contato com ele.
 4. Se o estagiário de direito responsável pelo caso do assistido não estiver presente, o estagiário da secretaria deixa um recado para o estagiário de direito para que ele entre em contato posteriormente.
 
-## Fluxo dos arquivos auxiliares
+### Fluxo dos arquivos auxiliares
 ![image](https://user-images.githubusercontent.com/55855373/69823085-af55af80-11e6-11ea-8d83-47ee71c70af2.png)
 
 **Descrição:**
@@ -88,7 +88,7 @@ o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. c
 3. Nessa janela lateral estão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link. 
 4. O link deve direcionar à visualização, ainda na janela lateral, do texto do arquivo. 
 
-##Fluxo da sugestão de produção de arquivos auxiliares
+### Fluxo da sugestão de produção de arquivos auxiliares
 ![image](https://user-images.githubusercontent.com/55855373/69823132-d4e2b900-11e6-11ea-8cc9-957b01d62b62.png)
 
 **Descrição**
