@@ -42,3 +42,5 @@ Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham
 ## Orientadores do Plantão
 Orientador de Direito presente no dia do Plantão.
 
+## Arquivos auxiliares
+São documentos produzidos pelo Projeto Diagnóstico, que contêm instruções dirigidas aos estagiários de Direito, sobre as informações que devem ser obtidas durante o plantão para que a anotação do caso seja completa. 
