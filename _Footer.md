@@ -96,3 +96,4 @@ o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. c
 2. Ao selecionar a área do caso no sistema, aparece uma janela lateral, que não fecha a janela principal.
 3. Na janela lateral estarão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link, e a  opção “Sugerir produção de arquivo auxiliar”. 
 4. A seleção da opção “sugerir produção de arquivo auxiliar” abre formulário com as seguintes opções: a) qual a área do caso?; b) qual matéria deveria ser abordada em um arquivo auxiliar?
+5. As respostas indicadas pelo estagiário de direito deverão ser enviadas ao email ufmgdaj@gmail.com.
