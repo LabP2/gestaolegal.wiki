@@ -60,11 +60,11 @@ f) Encaminhamentos para a Justiça restaurativa
 
 ### Planilha de Escala mensal do plantão dos Estagiários de Direito
 
-* Descrição: Planilha eletrônica elaborada mensalmente pelo Estagiário do Plantão e encaminhada por e-mail aos Estagiários de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Estagiários de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 4 estagiários por dia. 
+* Descrição: Planilha eletrônica elaborada mensalmente pelo Estagiário da secretaria que atende no Plantão e encaminhada por e-mail aos Estagiários de Direito até 5 dias úteis antes do final do mês, a ser preenchida pelos últimos até os primeiros 5 dias úteis do mês presente. Os Estagiários de Direito devem colocar seus nomes nos dias que possam comparecer ao plantão, no limite de 4 estagiários por dia. 
 
 * Meio: planilha do Excel disponibilizada no Google Drive: https://docs.google.com/spreadsheets/d/1bjoD85QGeT36Epxesn46I20ApioIozSmC7sSDDtmal4/edit?usp=sharing
 
-* Acesso: Permitida visualização por todos os Estagiários de Direito, Estagiários da Secretaria e Estagiários do Plantão  e à Diretoria. Permitida alteração pelos Estagiários de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário do Plantão e pela Diretoria. 
+* Acesso: Permitida visualização por todos os Estagiários de Direito, Estagiários da Secretaria e Estagiários do Plantão  e à Diretoria. Permitida alteração pelos Estagiários de Direito, Estagiários da Secretaria entre os 5 últimos dias úteis do mês anterior e os 5 dias úteis do mês seguinte. Permitida alteração a qualquer tempo pelo Estagiário da secretaria que atende no Plantão e pela Diretoria. 
 
 * Campos: 
 
@@ -76,7 +76,7 @@ c) Avisos
 
 * Relatórios: Existente. Quinzenalmente o Estagiário do Plantão informa à Diretoria Adjunta os Estagiários de Direito que foram ausentes no plantão de atendimento, conforme a planilha que havia sido preenchida. No 5º dia útil do mês o Estagiário do Plantão informa à Diretoria Adjunta da existência ou não de desproporção de número de Estagiários de Direito entre os dias do mês.
 
-* Desejável: Que o sistema rejeite a inscrição de mais de 4 nomes por dia e notifique automaticamente o estagiário da secretaria e a diretoria adjunta sobre a eventual desproporção (insuficiência) de estagiários de direito em algum dia do plantão e sobre faltas.
+* Desejável: Que o sistema rejeite a inscrição de mais de 4 nomes por dia (permissão para colocar mais somente para o estagiário de secretaria ou diretoria adjunta) e notifique automaticamente o estagiário da secretaria e a diretoria adjunta sobre a eventual desproporção (insuficiência) de estagiários de direito em algum dia do plantão e sobre faltas.
 
 
 ### Planilha de Escala mensal do plantão dos Orientadores de Direito
