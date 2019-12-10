@@ -103,6 +103,8 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 ![](https://user-images.githubusercontent.com/55855370/70489642-20e10800-1adb-11ea-8109-ad824c3649f5.jpeg)
 
+![](https://user-images.githubusercontent.com/55855370/70494074-b1721500-1ae8-11ea-81e8-ff98a9234e09.jpeg)
+
 **Descrição:**
 
 1 - Ao chegar no Plantão de Atendimento o Estagiário de Direito deverá entrar no sistema e registrar o horário de sua chegada.
