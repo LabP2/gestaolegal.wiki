@@ -1,1 +1,1 @@
-Requisitos do software desejável para o Plantão de atendimento da DAJ.
+Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
