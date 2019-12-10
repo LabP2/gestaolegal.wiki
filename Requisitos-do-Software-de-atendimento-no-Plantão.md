@@ -127,6 +127,8 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 # Relatórios desejados
 
+![](https://user-images.githubusercontent.com/55855370/70493750-82a76f00-1ae7-11ea-8c99-100c9cc4406b.PNG)
+
 ## 1 - Presença e horário de chegada dos estagiários de direito
 Relatório que inclua os nomes dos estagiários de direito, indicando os dias nos quais eles compareceram ao plantão e seus horários de chegada.
 
