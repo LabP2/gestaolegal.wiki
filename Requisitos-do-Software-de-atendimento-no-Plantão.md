@@ -7,6 +7,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 ## 3 - Forma de Registro do Atendimento
 
 **Descrição:**
+
 1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
 
 2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
@@ -42,18 +43,24 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 3. Deve abrir as seguintes opções: qual a área do caso; qual a subárea do caso; qual o roteiro sugerido; observações. 
 4. Deve ser enviado um relatório dessas sugestões para o email ufmgdaj@gmail.com
 
+## 6 - Encaminhamento para outras Assistências Judiciárias
+
+## 7 - Registro de Presença de Estagiários e Orientadores no Plantão
+
+## 8 - Cronograma da Escala do Plantão
+
 # Relatórios desejados
 
-## Presença e horário de chegada dos estagiários de direito
+## 1 - Presença e horário de chegada dos estagiários de direito
 Relatório que inclua os nomes dos estagiários de direito, indicando os dias nos quais eles compareceram ao plantão e seus horários de chegada.
 
-## Atendimentos
+## 2 - Atendimentos
 Neste relatório devem ser compilados os dados do número de atendimentos realizados, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
 
 # Indicadores desejados 
 
-Área do caso 
+1 - Área do caso 
 
-Data do atendimento 
+2 - Data do atendimento 
 
-Orientação jurídica fornecida
+3 - Orientação jurídica fornecida
