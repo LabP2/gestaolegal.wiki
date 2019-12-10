@@ -2,6 +2,8 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 1 - Busca por CPF do Atendido
 
+https://www.flickr.com/photos/185929230@N02/49196638741/in/shares-2378Qr/
+
 **Descrição:**
 
 1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF se aquela pessoa já esteve presente antes alguma vez no Plantão.
