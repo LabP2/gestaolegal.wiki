@@ -1,6 +1,7 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 1 - Busca por CPF do Atendido
+![](blob:https://web.whatsapp.com/41ac8541-9062-407b-992f-8ef3708fd52d)
 
 ## 2 - Cadastro do Atendido
 
