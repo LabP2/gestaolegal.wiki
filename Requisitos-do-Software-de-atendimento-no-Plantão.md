@@ -38,6 +38,9 @@ Relatório que inclua os nomes dos estagiários de direito, indicando os dias no
 Neste relatório devem ser compilados os dados do número de atendimentos realizados, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
 
 # Indicadores desejados 
+
 Área do caso 
+
 Data do atendimento 
+
 Orientação jurídica fornecida
