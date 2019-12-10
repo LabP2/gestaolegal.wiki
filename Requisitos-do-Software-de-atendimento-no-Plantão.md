@@ -21,7 +21,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 
 ### Fluxo da sugestão de produção de roteiros
-![image](https://user-images.githubusercontent.com/55855373/70485911-fd17c500-1ace-11ea-89aa-23fa740ec0e0.png)
+![image](https://user-images.githubusercontent.com/55855373/70486678-757f8580-1ad1-11ea-8177-85cf231b3a13.png)
 
 **Descrição**
 1. Estagiário de direito identifica que há situação não contemplada por questionário. 
@@ -35,11 +35,9 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 Relatório que inclua os nomes dos estagiários de direito, indicando os dias nos quais eles compareceram ao plantão e seus horários de chegada.
 
 ## Atendimentos
-
 Neste relatório devem ser compilados os dados do número de atendimentos realizados, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
 
 # Indicadores desejados 
-
-## Área do caso 
-## Data do atendimento 
-## Orientação jurídica fornecida
+Área do caso 
+Data do atendimento 
+Orientação jurídica fornecida
