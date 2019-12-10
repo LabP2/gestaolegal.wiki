@@ -32,7 +32,21 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ### 3.1. - Registro da Orientação Jurídica
 
+![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
+
+**Descrição:**
+
+1 - Se for uma situação de apenas orientação jurídica o Estagiário de Direito irá complementar a o cadastro do Atendido que o Estagiário da Secretaria já havia realizado no plantão.
+
+2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
+
 ### 3.2. - Cadastro do Caso para atuação da DAJ
+
+![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
+
+**Descrição:**
+
+1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
 
 ## 4 - Roteiros para Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
@@ -63,9 +77,53 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 ## 6 - Encaminhamento para outras Assistências Judiciárias
 
+![](https://user-images.githubusercontent.com/55855370/70489366-589b8000-1ada-11ea-85f4-489a174c6f0e.jpeg)
+
+**Descrição:**
+
+1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhar para outra assistência judiciárias de outras Faculdades.
+
+2 - O Estagiário de Direito escolherá a área jurídica do caso.
+
+3 - O sistema irá disponibilizar as Assistências Jurídicas que têm disponibilidade para receber o caso e que atuam naquela área.
+
+4 - Seria desejável que a lista de Assistências Judiciárias disponíveis aparecesse na ordem de local mais próximo à moradia do Atendido.
+
+5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias.
+
+6 - Seria desejável que houvesse a possibilidade de ligação online através do computador para o telefone daquela determinada Assistência Judiciária para onde gostaríamos de encaminhar o Atendido caso surgisse alguma dúvida.
+
 ## 7 - Registro de Presença de Estagiários e Orientadores no Plantão
 
+![](https://user-images.githubusercontent.com/55855370/70489642-20e10800-1adb-11ea-8109-ad824c3649f5.jpeg)
+
+**Descrição:**
+
+1 - Ao chegar no Plantão de Atendimento o Estagiário de Direito deverá entrar no sistema e registrar o horário de sua chegada.
+
+2 - Da mesma maneira devem proceder o Estagiário da Secretaria e o Orientador que estiver escalado para aquele dia de Plantão.
+
+3 - Ao final do Plantão, os atendentes (estagiários de direito e de secretaria e orientadores) devem registrar no sistema seu horário de saída.
+
+4 - Ao final do Plantão, o Estagiário da Secretaria deverá confirmar no sistema se os horários de chegada e saída declarados pelo Estagiário de Direito e Orientador correspondem à realidade.
+
 ## 8 - Cronograma da Escala do Plantão
+
+![](https://user-images.githubusercontent.com/55855370/70489893-ae245c80-1adb-11ea-9096-fc7f0b46afb3.jpeg)
+
+**Descrição:**
+
+1 - Toda última semana do mês o sistema enviará um e-mail para os Estagiários de Direito e Orientadores escolherem seus dias de Plantão.
+
+2 - O sistema abrirá um calendário para cada usuário escolher o dia.
+
+3 - Orientadores deverão participar de 1 dia de Plantão no mês não podendo haver mais de 2 escalados por dia.
+
+4 - Estagiários de Direito deverão participar de no mínimo 2 Plantões no mês, não podendo haver menos de 3 ou mais que 6 escalados por dia.
+
+5 - Para os Estagiários de Direito é desejável que o sistema permita, inicialmente, o registro de 3 por dia. Quando houver, no mínimo, 3 Estagiários de Direito escalados em cada dia do plantão, o sistema permitirá que outros escolham esses dias que já tenham 3 pessoas escaladas.
+
+6 - O usuário poderá optar que o sistema envie um sms (ou e-mail) para ele um dia antes do Plantão lembrando que no dia seguinte ele está escalado para o Plantão.
 
 # Relatórios desejados
 
