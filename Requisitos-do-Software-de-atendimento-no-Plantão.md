@@ -1,5 +1,14 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
+## Fluxo dos arquivos de suporte
+![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
+
+1. Estagiário de direito inicia o atendimento, verifica que o caso é passível de anotação, e que o atendido já tem consigo documentação relevante à análise do caso. 
+2. Estagiário de direito scaneia os documentos apresentados pelo atendido, e faz o upload dos mesmos na área "inserir arquivo de suporte". 
+3. Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação. 
+4. Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente. 
+
+
 ### Fluxo dos roteiros
 ![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
 
