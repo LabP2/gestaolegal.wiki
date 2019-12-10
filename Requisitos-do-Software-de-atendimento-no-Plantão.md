@@ -8,13 +8,14 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 **Descrição:**
 1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
+
 2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
 
 ### 3.1. - Registro da Orientação Jurídica
 
 ### 3.2. - Cadastro do Caso para atuação da DAJ
 
-### Fluxo dos roteiros
+## 4 - Roteiros para Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
 
 **Descrição:**
@@ -24,7 +25,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
 4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
 
-## Fluxo dos arquivos de suporte
+## 5 - Adicionar Arquivos de Suporto no Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
 
 1. Estagiário de direito inicia o atendimento, verifica que o caso é passível de anotação, e que o atendido já tem consigo documentação relevante à análise do caso. 
@@ -32,8 +33,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 3. Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação. 
 4. Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente. 
 
-
-### Fluxo da sugestão de produção de roteiros
+## 5 - Sugestão de produção de Roteiros para Cadastro de Casos
 ![image](https://user-images.githubusercontent.com/55855373/70486678-757f8580-1ad1-11ea-8177-85cf231b3a13.png)
 
 **Descrição**
