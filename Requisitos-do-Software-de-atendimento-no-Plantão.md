@@ -1,6 +1,18 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
+## 1 - Busca por CPF do Atendido
 
+## 2 - Cadastro do Atendido
+
+## 3 - Forma de Registro do Atendimento
+
+**Descrição:**
+1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
+
+### 3.1. - Registro da Orientação Jurídica
+
+### 3.2. - Cadastro do Caso para atuação da DAJ
 
 ### Fluxo dos roteiros
 ![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
@@ -11,20 +23,6 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
 Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
 4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
-
-##1 - Busca por CPF do Atendido
-
-##2 - Cadastro do Atendido
-
-##3 - Forma de Registro do Atendimento
-
-**Descrição:**
-1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
-2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
-
-###3.1. - Registro da Orientação Jurídica
-
-###3.2. - Cadastro do Caso para atuação da DAJ
 
 ## Fluxo dos arquivos de suporte
 ![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
