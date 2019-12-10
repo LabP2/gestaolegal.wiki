@@ -1,1 +1,36 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
+
+### Fluxo dos roteiros
+![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
+
+**Descrição:**
+1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
+2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
+3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
+Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
+4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
+
+
+### Fluxo da sugestão de produção de roteiros
+![image](https://user-images.githubusercontent.com/55855373/70485911-fd17c500-1ace-11ea-89aa-23fa740ec0e0.png)
+
+**Descrição**
+1. Estagiário de direito identifica que há situação não contemplada por questionário. 
+2. O estagiário de direito deve selecionar o botão "sugerir produção de roteiro". 
+3. Deve abrir as seguintes opções: qual a área do caso; qual a subárea do caso; qual o roteiro sugerido; observações. 
+4. Deve ser enviado um relatório dessas sugestões para o email ufmgdaj@gmail.com
+
+# Relatórios desejados
+
+## Presença e horário de chegada dos estagiários de direito
+Relatório que inclua os nomes dos estagiários de direito, indicando os dias nos quais eles compareceram ao plantão e seus horários de chegada.
+
+## Atendimentos
+
+Neste relatório devem ser compilados os dados do número de atendimentos realizados, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
+
+# Indicadores desejados 
+
+## Área do caso 
+## Data do atendimento 
+## Orientação jurídica fornecida
