@@ -8,8 +8,7 @@
 1. Após a realização da Triagem pelo estagiário da secretaria, o estagiário da secretaria chama o atendido pelo nome para a sala individual de atendimento.
 2. O estagiário de direito, que está na sala individual de atendimento, se apresenta (fala seu nome e diz que é o estagiário de direito que realizará o atendimento). Em seguida, é questionado ao atendido qual o fato que o trás à DAJ. Cabe ao estagiário de direito identificar, enquanto o atendido expõe o caso, quais são os elementos jurídicos relevantes da questão apresentada, inclusive se o caso já foi ou não judicializado.
 3. O estagiário de direito então: (i) explica qual a análise jurídica da situação descrita pelo atendido; (ii) esclarece dúvidas jurídicas do atendido e (iii) analisa se aquela pode ser judicializada. 
-4. Em caso positivo, o estagiário de direito analisa a [Planilha de Status de Anotação de Casos](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#planilha-de-status-de-anota%C3%A7%C3%A3o-de-casos)., com objetivo de identificar se: (i) a anotação do caso está disponível para aquela área (civil e suas sub-áreas, penal, administrativo, trabalhista, tributário, previdenciário); (ii) 
-o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. competência de comarca que não a de Belo Horizonte). 
+4. Em caso positivo, o estagiário de direito analisa a [Planilha de Status de Anotação de Casos](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#planilha-de-status-de-anota%C3%A7%C3%A3o-de-casos), com objetivo de identificar se: (i) a anotação do caso está disponível para aquela área (civil e suas subáreas, penal, administrativo, trabalhista, tributário, previdenciário); (ii) o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. competência de comarca que não a de Belo Horizonte). 
 5. Se a DAJ estiver com anotação de caso disponível para aquela área, e não for verificada nenhuma situação que afaste a atuação da DAJ, o estagiário de Direito deve (i) responder e salvar o [Formulário de Questionário Sócioeconômico](https://github.com/rvnovaes/gestaolegal/wiki/Gloss%C3%A1rio#formul%C3%A1rio-de-question%C3%A1rio-socioecon%C3%B4mico); (ii) cadastrar o perfil do atendido no sistema "MinhaDAJ"; (iii) cadastrar o caso no sistema "MinhaDAJ"; (iv) adicionar o Formulário de Questionário Sócio-Econômico ao caso no sistema "MinhaDAJ", na área "Arquivos". Depois disso, deve informar ao assistido que o caso passará por análise interna na DAJ, e que entrará em contato caso: (i) sejam necessárias mais informações; (ii) o caso seja indeferido. Deve informar também que, se o caso for deferido, outro estagiário de direito poderá ligar para avisá-lo do deferimento. 
 6. Se: (i) a DAJ não estiver com anotação de caso disponível para aquela área; ou (ii) a DAJ não puder atuar no caso, o estagiário de direito fornecerá orientações jurídicas ao atendido e o encaminhará para outras instituições (núcleos de prática jurídica de faculdades de direito ou Defensoria Pública) que possam auxiliar na solução da demanda e deve finalizar o atendimento.
 
@@ -79,30 +78,4 @@ o caso não envolve alguma das situações que afastam a atuação da DAJ (ex. c
 3. Se o estagiário de direito estiver presente, ele é avisado da presença do assistido e entra em contato com ele.
 4. Se o estagiário de direito responsável pelo caso do assistido não estiver presente, o estagiário da secretaria deixa um recado para o estagiário de direito para que ele entre em contato posteriormente.
 
-### Fluxo dos arquivos auxiliares
-![image](https://user-images.githubusercontent.com/55855373/69823085-af55af80-11e6-11ea-8d83-47ee71c70af2.png)
-
-**Descrição:**
-1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
-2. Ao selecionar a área do caso no sistema, aparece uma janela lateral, que não fecha a janela principal.
-3. Nessa janela lateral estão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link. 
-4. O link deve direcionar à visualização, ainda na janela lateral, do texto do arquivo. 
-
-### Fluxo da sugestão de produção de arquivos auxiliares
-![image](https://user-images.githubusercontent.com/55855373/69823132-d4e2b900-11e6-11ea-8cc9-957b01d62b62.png)
-
-**Descrição**
-1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
-2. Ao selecionar a área do caso no sistema, aparece uma janela lateral, que não fecha a janela principal.
-3. Na janela lateral estarão todos os arquivos auxiliares referentes àquela área do direito, acessíveis por link, e a  opção “Sugerir produção de arquivo auxiliar”. 
-4. A seleção da opção “sugerir produção de arquivo auxiliar” abre formulário com as seguintes opções: a) qual a área do caso?; b) qual matéria deveria ser abordada em um arquivo auxiliar?
-5. As respostas indicadas pelo estagiário de direito deverão ser enviadas ao email ufmgdaj@gmail.com.
-
-# Relatórios desejados
-
-## Presença
-Neste relatório devem ser compilados os dados relativos à data de comparecimento, horário de chegada e horário de saída no plantão pelos estagiários do plantão, de direito e orientadores do plantão, em intervalo mensal. 
-
-## Atendimentos
-Neste relatório devem ser compilados os dados do número de atendimentos realizados, o tempo de cada atendimento, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
 
