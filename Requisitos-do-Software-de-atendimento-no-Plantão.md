@@ -51,6 +51,8 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 ## 4 - Roteiros para Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
 
+![](https://user-images.githubusercontent.com/55855370/70493834-d31ecc80-1ae7-11ea-83f0-b6be75d2cf96.PNG)
+
 **Descrição:**
 1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
 2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
@@ -58,7 +60,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
 4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
 
-## 5 - Adicionar Arquivos de Suporto no Cadastro do Caso
+## 5 - Adicionar Arquivos de Suporte no Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
 
 1. Estagiário de direito inicia o atendimento, verifica que o caso é passível de anotação, e que o atendido já tem consigo documentação relevante à análise do caso. 
