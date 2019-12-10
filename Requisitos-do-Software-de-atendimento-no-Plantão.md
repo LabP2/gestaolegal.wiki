@@ -69,6 +69,8 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 ## 5 - Sugestão de produção de Roteiros para Cadastro de Casos
 ![image](https://user-images.githubusercontent.com/55855373/70486678-757f8580-1ad1-11ea-8177-85cf231b3a13.png)
 
+![](https://user-images.githubusercontent.com/55855370/70493791-a5d21e80-1ae7-11ea-9e5d-443068cc8e3a.PNG)
+
 **Descrição**
 1. Estagiário de direito identifica que há situação não contemplada por questionário. 
 2. O estagiário de direito deve selecionar o botão "sugerir produção de roteiro". 
