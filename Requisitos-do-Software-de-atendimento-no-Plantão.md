@@ -12,6 +12,14 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 2 - Cadastro do Atendido
 
+![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
+
+![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
+
+**Descrição:**
+
+1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
+
 ## 3 - Forma de Registro do Atendimento
 
 **Descrição:**
