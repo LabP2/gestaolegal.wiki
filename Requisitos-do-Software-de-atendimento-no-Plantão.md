@@ -1,5 +1,19 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
+##1 - Busca por CPF do Atendido
+
+##2 - Cadastro do Atendido
+
+##3 - Forma de Registro do Atendimento
+
+**Descrição:**
+1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
+
+###3.1. - Registro da Orientação Jurídica
+
+###3.2. - Cadastro do Caso para atuação da DAJ
+
 ## Fluxo dos arquivos de suporte
 ![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
 
