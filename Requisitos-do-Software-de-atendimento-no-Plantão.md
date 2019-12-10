@@ -1,5 +1,17 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
+
+
+### Fluxo dos roteiros
+![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
+
+**Descrição:**
+1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
+2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
+3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
+Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
+4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
+
 ##1 - Busca por CPF do Atendido
 
 ##2 - Cadastro do Atendido
@@ -21,17 +33,6 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 2. Estagiário de direito scaneia os documentos apresentados pelo atendido, e faz o upload dos mesmos na área "inserir arquivo de suporte". 
 3. Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação. 
 4. Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente. 
-
-
-### Fluxo dos roteiros
-![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
-
-**Descrição:**
-1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
-2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
-3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
-Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
-4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
 
 
 ### Fluxo da sugestão de produção de roteiros
