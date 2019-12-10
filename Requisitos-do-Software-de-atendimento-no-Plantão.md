@@ -22,6 +22,8 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 3 - Forma de Registro do Atendimento
 
+![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
+
 **Descrição:**
 
 1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
