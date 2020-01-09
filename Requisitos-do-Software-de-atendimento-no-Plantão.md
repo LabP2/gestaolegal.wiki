@@ -10,6 +10,9 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 2 - Editar Permissões do Usuário
 
+![](https://github.com/rvnovaes/gestaolegal/issues/29#issuecomment-572748021)
+
+
 **Descrição:**
 
 1 - O Chefe de Secretaria e Diretores, possuirão permissão para alterar as permissões dos demais usuários do sistema.
