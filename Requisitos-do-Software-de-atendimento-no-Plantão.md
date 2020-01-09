@@ -1,5 +1,21 @@
 Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
+## 1 - Cadastro de Novo Usuário 
+
+![](https://github.com/rvnovaes/gestaolegal/issues/29#issuecomment-572748107)
+
+**Descrição:**
+
+1 - O Chefe de Secretaria e Diretores, usuários com permissão para criar novo usuário, cadastram os dados do colaborador no sistema.
+
+## 2 - Editar Permissões do Usuário
+
+**Descrição:**
+
+1 - O Chefe de Secretaria e Diretores, possuirão permissão para alterar as permissões dos demais usuários do sistema.
+
+2 - O sistema de permissões pode ser alterado a qualquer momento pelos usuários habilitados.
+
 ## 1 - Busca por CPF do Atendido
 
 ![](https://user-images.githubusercontent.com/55855370/70488859-c2b32580-1ad8-11ea-868a-0876ca9a622b.jpeg)
