@@ -70,17 +70,6 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 3. Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação. 
 4. Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente. 
 
-## 5 - Sugestão de produção de Roteiros para Cadastro de Casos
-![image](https://user-images.githubusercontent.com/55855373/70486678-757f8580-1ad1-11ea-8177-85cf231b3a13.png)
-
-![](https://user-images.githubusercontent.com/55855370/70493791-a5d21e80-1ae7-11ea-9e5d-443068cc8e3a.PNG)
-
-**Descrição**
-1. Estagiário de direito identifica que há situação não contemplada por questionário. 
-2. O estagiário de direito deve selecionar o botão "sugerir produção de roteiro". 
-3. Deve abrir as seguintes opções: qual a área do caso; qual a subárea do caso; qual o roteiro sugerido; observações. 
-4. Deve ser enviado um relatório dessas sugestões para o email ufmgdaj@gmail.com
-
 ## 6 - Encaminhamento para outras Assistências Judiciárias
 
 ![](https://user-images.githubusercontent.com/55855370/70489366-589b8000-1ada-11ea-85f4-489a174c6f0e.jpeg)
