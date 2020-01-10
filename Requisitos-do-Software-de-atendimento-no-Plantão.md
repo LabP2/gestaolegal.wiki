@@ -2,7 +2,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 1 - Cadastro de Novo Usuário 
 
-![](https://github.com/rvnovaes/gestaolegal/issues/29#issuecomment-572748107)
+![](https://user-images.githubusercontent.com/55855370/72103537-29aa4100-3308-11ea-9fab-a87cbf4ca52f.png)
 
 **Descrição:**
 
@@ -10,8 +10,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 ## 2 - Editar Permissões do Usuário
 
-![](https://github.com/rvnovaes/gestaolegal/issues/29#issuecomment-572748021)
-
+![](https://user-images.githubusercontent.com/55855370/72103511-2020d900-3308-11ea-883d-fe2237ecc114.png)
 
 **Descrição:**
 
