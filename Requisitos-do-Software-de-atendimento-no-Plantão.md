@@ -24,7 +24,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 **Descrição:**
 
-1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF se aquela pessoa já esteve presente antes alguma vez no Plantão.
+1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão.
 
 2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
 
@@ -90,21 +90,21 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 ## 8 - Encaminhamento para outras Assistências Judiciárias
 
-![](https://user-images.githubusercontent.com/55855370/70489366-589b8000-1ada-11ea-85f4-489a174c6f0e.jpeg)
+![](https://user-images.githubusercontent.com/55855370/73027741-c09bf080-3e12-11ea-819f-4aad431f4eb2.png)
 
 **Descrição:**
 
-1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhar para outra assistência judiciárias de outras Faculdades.
+1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhá-lo para outra assistência judiciárias de outras Faculdades de Direito.
 
 2 - O Estagiário de Direito escolherá a área jurídica do caso.
 
-3 - O sistema irá disponibilizar as Assistências Jurídicas que têm disponibilidade para receber o caso e que atuam naquela área.
+3 - O Estagiário de Direito selecionará a região de residência do atendido (a) para indicar a Assistência Judiciária mais próxima de sua residência.
 
-4 - Seria desejável que a lista de Assistências Judiciárias disponíveis aparecesse na ordem de local mais próximo à moradia do Atendido.
+4 - O sistema irá disponibilizar as Assistências Judiciárias que têm disponibilidade para receber o caso e que atuam naquela área jurídica.
 
-5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias.
+5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que o Estagiário da Secretaria, no determinado mês, apontou como disponíveis para cadastrar e atuar em novos casos.
 
-6 - Seria desejável que houvesse a possibilidade de ligação online através do computador para o telefone daquela determinada Assistência Judiciária para onde gostaríamos de encaminhar o Atendido caso surgisse alguma dúvida.
+6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
 
 ## 9 - Registro de Presença de Estagiários e Orientadores no Plantão
 
