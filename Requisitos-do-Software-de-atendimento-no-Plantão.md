@@ -18,9 +18,9 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 2 - O sistema de permissões pode ser alterado a qualquer momento pelos usuários habilitados.
 
-## 1 - Busca por CPF do Atendido
+## 3 - Busca por CPF ou Nome do Atendido
 
-![](https://user-images.githubusercontent.com/55855370/70488859-c2b32580-1ad8-11ea-868a-0876ca9a622b.jpeg)
+![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
 
 **Descrição:**
 
@@ -28,7 +28,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
 
-## 2 - Cadastro do Atendido
+## 4 - Cadastro do Atendido
 
 ![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
 
@@ -38,7 +38,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
 
-## 3 - Forma de Registro do Atendimento
+## 5 - Forma de Registro do Atendimento
 
 ![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
 
@@ -48,7 +48,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
 
-### 3.1. - Registro da Orientação Jurídica
+### 5.1. - Registro da Orientação Jurídica
 
 ![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
 
@@ -58,7 +58,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
 
-### 3.2. - Cadastro do Caso para atuação da DAJ
+### 5.2. - Cadastro do Caso para atuação da DAJ
 
 ![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
 
@@ -66,7 +66,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 
 1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
 
-## 4 - Roteiros para Cadastro do Caso
+## 6 - Roteiros para Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
 
 ![](https://user-images.githubusercontent.com/55855370/70493834-d31ecc80-1ae7-11ea-83f0-b6be75d2cf96.PNG)
@@ -80,7 +80,7 @@ Requisitos do software desejáveis para o Plantão de atendimento da DAJ.
 Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
 4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
 
-## 5 - Adicionar Arquivos de Suporte no Cadastro do Caso
+## 7 - Adicionar Arquivos de Suporte no Cadastro do Caso
 ![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
 
 1. Estagiário de direito inicia o atendimento, verifica que o caso é passível de anotação, e que o atendido já tem consigo documentação relevante à análise do caso. 
@@ -88,7 +88,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 3. Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação. 
 4. Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente. 
 
-## 6 - Encaminhamento para outras Assistências Judiciárias
+## 8 - Encaminhamento para outras Assistências Judiciárias
 
 ![](https://user-images.githubusercontent.com/55855370/70489366-589b8000-1ada-11ea-85f4-489a174c6f0e.jpeg)
 
@@ -106,7 +106,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 6 - Seria desejável que houvesse a possibilidade de ligação online através do computador para o telefone daquela determinada Assistência Judiciária para onde gostaríamos de encaminhar o Atendido caso surgisse alguma dúvida.
 
-## 7 - Registro de Presença de Estagiários e Orientadores no Plantão
+## 9 - Registro de Presença de Estagiários e Orientadores no Plantão
 
 ![](https://user-images.githubusercontent.com/55855370/70489642-20e10800-1adb-11ea-8109-ad824c3649f5.jpeg)
 
@@ -122,7 +122,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 4 - Ao final do Plantão, o Estagiário da Secretaria deverá confirmar no sistema se os horários de chegada e saída declarados pelo Estagiário de Direito e Orientador correspondem à realidade.
 
-## 8 - Cronograma da Escala do Plantão
+## 10 - Cronograma da Escala do Plantão
 
 ![](https://user-images.githubusercontent.com/55855370/70489893-ae245c80-1adb-11ea-9096-fc7f0b46afb3.jpeg)
 
