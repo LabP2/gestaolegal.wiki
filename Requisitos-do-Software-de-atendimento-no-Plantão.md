@@ -124,7 +124,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 ## 10 - Cronograma da Escala do Plantão
 
-![](https://user-images.githubusercontent.com/55855370/70489893-ae245c80-1adb-11ea-9096-fc7f0b46afb3.jpeg)
+![](https://user-images.githubusercontent.com/55855370/73040724-83972480-3e39-11ea-8e89-4bc9a8b820dc.png)
 
 **Descrição:**
 
