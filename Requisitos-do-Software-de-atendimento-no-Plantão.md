@@ -138,7 +138,7 @@ Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma 
 
 5 - Para os Estagiários de Direito é desejável que o sistema permita, inicialmente, o registro de 3 por dia. Quando houver, no mínimo, 3 Estagiários de Direito escalados em cada dia do plantão, o sistema permitirá que outros escolham esses dias que já tenham 3 pessoas escaladas.
 
-6 - O usuário poderá optar que o sistema envie um sms (ou e-mail) para ele um dia antes do Plantão lembrando que no dia seguinte ele está escalado para o Plantão.
+6 - O usuário poderá optar que o sistema envie um e-mail para ele um dia antes do Plantão lembrando que no dia seguinte ele está escalado para o Plantão.
 
 # Relatórios desejados
 
