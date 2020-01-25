@@ -24,8 +24,7 @@ Não há proposta de alteração.
 Atualmente, a tela "Adicionar caso" pode ser acessada pela tela de início (ações - "novo caso"), ou pela barra superior ("Casos" - "Cadastrar casos"). 
 A tela conta com as seguintes ações: 
 * Relatório (espaço para digitação e edição de texto livre); 
-* "Área", que tem como opções: 
-![image](https://user-images.githubusercontent.com/55855373/73122362-c9034100-3f62-11ea-8f95-00b4ae6ba4fd.png)
+* "Área", que tem como opções: ![image](https://user-images.githubusercontent.com/55855373/73122362-c9034100-3f62-11ea-8f95-00b4ae6ba4fd.png)
 * "Adicionar mediação"
 * "Pessoa", que busca dados na base formada após o cadastro de pessoa. 
 ![image](https://user-images.githubusercontent.com/55855373/73122415-868e3400-3f63-11ea-931e-182d6f71291f.png)
