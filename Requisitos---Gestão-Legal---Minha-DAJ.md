@@ -1,26 +1,37 @@
-# Funcionalidades básicas MinhaDAJ
-## Elementos constantes em todas as telas
-### Barra superior
+# 1. Funcionalidades básicas MinhaDAJ
+## a. Elementos constantes em todas as telas
+### i. Barra superior
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122226-1d0d2600-3f61-11ea-8cb8-165bbb87d7b1.png)
+
+**Descrição:**
+
 Atualmente, a barra superior de todas as telas do MinhaDAJ conta com sete funcionalidades, da esquerda para a direita: link para a tela de início (ver "Telas - Início"); Casos, que abre opção para "Casos" e "Cadastrar casos"; Pessoas, que abre opção para "Pessoas", "Colaboradores", "Grupos", "Adicionar pessoa" e "Adicionar Colaborador"; Arquivos; Estatísticas; Pesquisa; e usuário, que abre opção para "Meu perfil", "Meus casos", "Minhas Providências", "Alterar senha" e "sair". 
 A opção "Pesquisa" busca por "Pessoas", "Casos", "Processos" e "Providências".
 
 Não há proposta de alteração.
 
-## Telas
-### Início
+## b. Telas
+### i. Tela "Início"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122155-71fc6c80-3f60-11ea-97a3-f09650f707dc.png)
+
+**Descrição:**
+
 Atualmente, a página de início aparece após o login do usuário, e conta com: "Casos em destaque", incluindo os "Casos sem Estagiário" (de direito), "casos sem orientador" e "casos aguardando deferimento"; "Ações", incluindo "Novo Caso", "Mostrar Caso", "Nova Pessoa", "Mostrar Pessoas". 
 
-Não há proposta de alteração. 
+### # Proposta de alteração
+Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendido" (ver tópico 2.c). 
+Inserir pesquisa por CPF de assistido/atendido (ver tópico 2.b). 
 
-### Adicionar caso
+### ii. Tela "Adicionar caso"
 
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122307-14691f80-3f62-11ea-9f00-0286d335e8d6.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122313-1df28780-3f62-11ea-8058-78d6f2a710e0.png)
+
+**Descrição:**
+
 Atualmente, a tela "Adicionar caso" pode ser acessada pela tela de início (ações - "novo caso"), ou pela barra superior ("Casos" - "Cadastrar casos"). 
 A tela conta com as seguintes ações: 
 * Relatório (espaço para digitação e edição de texto livre); 
@@ -36,17 +47,25 @@ A seleção da opção "Cliente" ou "Jurisdicionado" implica abertura da opção
 
 ### # Proposta de alteração
 
-### Tela "Aguardando Deferimento"
+Ver item 2.d e 2.e, sobre a tela de cadastro de caso e os roteiros de anotação de caso. 
+
+### iii. Tela "Aguardando Deferimento"
 
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122435-a9b8e380-3f63-11ea-86ca-16a8d5f21fea.png)
+
+**Descrição:**
+
 Após o cadastro do novo caso, abre a tela "Aguardando Deferimento". 
 
 Não há proposta de alteração desta tela.  
 
-### Tela "Adicionar pessoa"
+### iv. Tela "Adicionar pessoa"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122485-48454480-3f64-11ea-8325-df43317cfe6c.png)
+
+**Descrição:**
+
 Atualmente, a tela conta com a opção de selecionar o tipo de pessoa que será cadastrada no sistema: "Pessoa Física" ou "Pessoa Jurídica". Conta também com as "Ações": "Mostrar pessoas", "Mostrar Grupos", "Mostrar casos", "Mostrar Movimentos", "Mostrar processos". 
 Ao selecionar a opção "Pessoa física, abre-se a tela de cadastro:
 ![image](https://user-images.githubusercontent.com/55855373/73122517-b4c04380-3f64-11ea-9a11-ff43db2bd25e.png)
@@ -75,26 +94,44 @@ Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a 
 
 ### # Proposta de alteração
 
-### Tela "Arquivos"
+(...)
+
+### v. Tela "Arquivos"
 ![image](https://user-images.githubusercontent.com/55855373/73122723-db7f7980-3f66-11ea-8f64-8fe2e0d6faae.png)
+
+**Descrição:**
+
 Nesta tela estão reunidos arquivos com instruções gerais sobre a DAJ, modelo de documentos básicos, etc. 
 
 Não há proposta de alteração. 
 
-### Tela "Estatísticas"
+### vi. Tela "Estatísticas"
 ![image](https://user-images.githubusercontent.com/55855373/73122731-04077380-3f67-11ea-9871-8126565ef9f9.png)
+
+**Descrição:**
+
 Nesta tela há opção de visualizar "Estatísticas de Casos", "Estatísticas de Pessoa/Colaborador", e "Movimentação de Pessoas". 
 
 ### # Proposta de alteração
 Há proposta de inclusão de relatórios sobre:
-(...)
 
-### Tela "Caso Ativo"
+![](https://user-images.githubusercontent.com/55855370/70493750-82a76f00-1ae7-11ea-8c99-100c9cc4406b.PNG)
+
+* Presença e horário de chegada dos estagiários de direito
+Relatório que inclua os nomes dos estagiários de direito, indicando os dias nos quais eles compareceram ao plantão e seus horários de chegada.
+
+* Atendimentos
+Neste relatório devem ser compilados os dados do número de atendimentos realizados, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido. 
+
+### vii. Tela "Caso Ativo"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122830-f30b3200-3f67-11ea-8ccc-f869259c98a1.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122832-fa324000-3f67-11ea-9a3d-6ac0d8e099b7.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122834-01594e00-3f68-11ea-98d1-12c2133d7702.png)
-Obs. Foi utilizado print de um caso "Aguardando Deferimento" só para fins de exemplo, a tela do caso "Ativo" é idêntica à esta, com a única alteração de constar a informação "Ativo, ao invés da "Aguardando deferimento no canto superior esquerdo
+Obs. Foi utilizado print de um caso "Aguardando Deferimento" só para fins de exemplo, a tela do caso "Ativo" é idêntica à esta, com a única alteração de constar a informação "Ativo, ao invés da "Aguardando deferimento no canto superior esquerdo.
+
+**Descrição:**
+
 Atualmente, a tela "Caso ativo" inclui:
 * dados do cadastro do caso (relatório, área do caso, pessoas no caso e suas respectivas posições)
 * Ações, que inclui: 
@@ -109,32 +146,157 @@ Atualmente, a tela "Caso ativo" inclui:
 ![image](https://user-images.githubusercontent.com/55855373/73122956-30bc8a80-3f69-11ea-9dd8-9bf9b99df55b.png)
 
 ### # Proposta de alteração:
-. 
+(...)
 
-### Tela "Adicionar arquivo"
+### viii. Tela "Adicionar arquivo"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122892-98260a80-3f68-11ea-8175-bf79102de9b4.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122896-9fe5af00-3f68-11ea-8353-60f63aeadc58.png)
 
 Não há proposta de alteração.
 
-### Tela "Adicionar Diligência"
+### ix. Tela "Adicionar Diligência"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122915-cf94b700-3f68-11ea-9db2-1f315e9c5e8d.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122918-d58a9800-3f68-11ea-81a2-6310025d1e36.png)
 
 Não há proposta de alteração.
 
-### Tela "Adicionar Processo"
+### x. Tela "Adicionar Processo"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122934-07036380-3f69-11ea-80ce-be19875475d7.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122939-0cf94480-3f69-11ea-99b2-992933f853b7.png)
 
 Não há proposta de alteração 
 
-### Tela "Adicionar Providência"
+### xi. Tela "Adicionar Providência"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122974-4fbb1c80-3f69-11ea-9e14-935378368cfc.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122978-55186700-3f69-11ea-854e-d508d192f1f6.png)
 
 Não há proposta de alteração
+
+# 2. O que se pretende adicionar (Gestão Legal)
+
+## a. Editar Permissões do Usuário
+
+![](https://user-images.githubusercontent.com/55855370/72103511-2020d900-3308-11ea-883d-fe2237ecc114.png)
+
+**Descrição:**
+
+1 - O Chefe de Secretaria e Diretores, possuirão permissão para alterar as permissões dos demais usuários do sistema.
+2 - O sistema de permissões pode ser alterado a qualquer momento pelos usuários habilitados.
+
+## b. Busca por CPF ou Nome do Atendido/Assistido
+
+![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
+
+**Descrição:**
+
+1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
+2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
+
+## c. Cadastro do Atendido
+
+![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
+![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
+
+**Descrição:**
+
+1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
+
+Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido (ver wiki). Há somente o cadastro como pessoa ou como colaborador (ver wiki). A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
+
+## d. Forma de Registro do Atendimento
+
+![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
+
+**Descrição:**
+
+1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. Ver "Cadastrar caso", que já existe no sistema do MinhaDAJ. 
+
+### i. Registro da Orientação Jurídica
+
+![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
+
+**Descrição:**
+
+1 - Se for uma situação de apenas orientação jurídica o Estagiário de Direito irá complementar a o cadastro do Atendido que o Estagiário da Secretaria já havia realizado no plantão.
+2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
+
+### ii. Cadastro do Caso para atuação da DAJ
+
+![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
+
+**Descrição:**
+
+1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
+Obs. Já há a opção "Cadastrar caso" no MinhaDAJ". O que se pretende é alterar o formato e o tipo de informação incluída. Ver "Roteiros para Cadastro do Caso" (Item 5.)
+
+## e. Roteiros para Cadastro do Caso
+
+![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
+![](https://user-images.githubusercontent.com/55855370/70493834-d31ecc80-1ae7-11ea-83f0-b6be75d2cf96.PNG)
+![](https://user-images.githubusercontent.com/55855370/70493957-4a546080-1ae8-11ea-9b06-522c689d1170.PNG)
+
+**Descrição:**
+1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
+2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
+3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
+Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
+4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
+
+## f. Adicionar Arquivos de Suporte no Cadastro do Caso
+
+![image](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
+
+**Descrição:**
+1. Estagiário de direito inicia o atendimento, verifica que o caso é passível de anotação, e que o atendido já tem consigo documentação relevante à análise do caso. 
+2. Estagiário de direito scaneia os documentos apresentados pelo atendido, e faz o upload dos mesmos na área "inserir arquivo de suporte". 
+3. Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação. 
+4. Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente. 
+
+## g. Encaminhamento para outras Assistências Judiciárias
+
+![](https://user-images.githubusercontent.com/55855370/73027741-c09bf080-3e12-11ea-819f-4aad431f4eb2.png)
+
+**Descrição:**
+
+1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhá-lo para outra assistência judiciárias de outras Faculdades de Direito.
+2 - O Estagiário de Direito escolherá a área jurídica do caso.
+3 - O Estagiário de Direito selecionará a região de residência do atendido (a) para indicar a Assistência Judiciária mais próxima de sua residência.
+4 - O sistema irá disponibilizar as Assistências Judiciárias que têm disponibilidade para receber o caso e que atuam naquela área jurídica.
+5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que o Estagiário da Secretaria, no determinado mês, apontou como disponíveis para cadastrar e atuar em novos casos.
+6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
+
+## h. Registro de Presença de Estagiários e Orientadores no Plantão
+
+![](https://user-images.githubusercontent.com/55855370/70489642-20e10800-1adb-11ea-8109-ad824c3649f5.jpeg)
+![](https://user-images.githubusercontent.com/55855370/70494074-b1721500-1ae8-11ea-81e8-ff98a9234e09.jpeg)
+
+**Descrição:**
+
+1 - Ao chegar no Plantão de Atendimento o Estagiário de Direito deverá entrar no sistema e registrar o horário de sua chegada.
+2 - Da mesma maneira devem proceder o Estagiário da Secretaria e o Orientador que estiver escalado para aquele dia de Plantão.
+3 - Ao final do Plantão, os atendentes (estagiários de direito e de secretaria e orientadores) devem registrar no sistema seu horário de saída.
+4 - Ao final do Plantão, o Estagiário da Secretaria deverá confirmar no sistema se os horários de chegada e saída declarados pelo Estagiário de Direito e Orientador correspondem à realidade.
+
+## i. Cronograma da Escala do Plantão
+
+![](https://user-images.githubusercontent.com/55855370/73040724-83972480-3e39-11ea-8e89-4bc9a8b820dc.png)
+
+**Descrição:**
+
+1 - Toda última semana do mês o sistema enviará um e-mail para os Estagiários de Direito e Orientadores escolherem seus dias de Plantão.
+2 - O sistema abrirá um calendário para cada usuário escolher o dia.
+3 - Orientadores deverão participar de 1 dia de Plantão no mês não podendo haver mais de 2 escalados por dia.
+4 - Estagiários de Direito deverão participar de no mínimo 2 Plantões no mês, não podendo haver menos de 3 ou mais que 6 escalados por dia.
+5 - Para os Estagiários de Direito é desejável que o sistema permita, inicialmente, o registro de 3 por dia. Quando houver, no mínimo, 3 Estagiários de Direito escalados em cada dia do plantão, o sistema permitirá que outros escolham esses dias que já tenham 3 pessoas escaladas.
+6 - O usuário poderá optar que o sistema envie um e-mail para ele um dia antes do Plantão lembrando que no dia seguinte ele está escalado para o Plantão.
+
+### j. Indicadores desejados 
+
+1 - Área do caso 
+2 - Data do atendimento 
+3 - Orientação jurídica fornecida
