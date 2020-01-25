@@ -4,6 +4,7 @@
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122226-1d0d2600-3f61-11ea-8cb8-165bbb87d7b1.png)
 Atualmente, a barra superior de todas as telas do MinhaDAJ conta com sete funcionalidades, da esquerda para a direita: link para a tela de início (ver "Telas - Início"); Casos, que abre opção para "Casos" e "Cadastrar casos"; Pessoas, que abre opção para "Pessoas", "Colaboradores", "Grupos", "Adicionar pessoa" e "Adicionar Colaborador"; Arquivos; Estatísticas; Pesquisa; e usuário, que abre opção para "Meu perfil", "Meus casos", "Minhas Providências", "Alterar senha" e "sair". 
+A opção "Pesquisa" busca por "Pessoas", "Casos", "Processos" e "Providências".
 
 Não há proposta de alteração.
 
@@ -89,4 +90,52 @@ Nesta tela há opção de visualizar "Estatísticas de Casos", "Estatísticas de
 Há proposta de inclusão de relatórios sobre:
 (...)
 
+### Tela "Caso Ativo"
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122830-f30b3200-3f67-11ea-8ccc-f869259c98a1.png)
+![image](https://user-images.githubusercontent.com/55855373/73122832-fa324000-3f67-11ea-9a3d-6ac0d8e099b7.png)
+![image](https://user-images.githubusercontent.com/55855373/73122834-01594e00-3f68-11ea-98d1-12c2133d7702.png)
+Obs. Foi utilizado print de um caso "Aguardando Deferimento" só para fins de exemplo, a tela do caso "Ativo" é idêntica à esta, com a única alteração de constar a informação "Ativo, ao invés da "Aguardando deferimento no canto superior esquerdo
+Atualmente, a tela "Caso ativo" inclui:
+* dados do cadastro do caso (relatório, área do caso, pessoas no caso e suas respectivas posições)
+* Ações, que inclui: 
+![image](https://user-images.githubusercontent.com/55855373/73122874-6ca32000-3f68-11ea-8ba9-0487fe730a68.png)
+* Arquivos relacionados:
+![image](https://user-images.githubusercontent.com/55855373/73122879-7cbaff80-3f68-11ea-865e-0bb064ac1fcc.png)
+* Diligências relacionadas:
+![image](https://user-images.githubusercontent.com/55855373/73122906-be4baa80-3f68-11ea-80f5-eb3bb0ad74eb.png)
+* Processos relacionados:
+![image](https://user-images.githubusercontent.com/55855373/73122932-f6eb8400-3f68-11ea-862a-8608c86e7920.png)
+* Providências relacionadas:
+![image](https://user-images.githubusercontent.com/55855373/73122956-30bc8a80-3f69-11ea-9dd8-9bf9b99df55b.png)
 
+### # Proposta de alteração:
+. 
+
+### Tela "Adicionar arquivo"
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122892-98260a80-3f68-11ea-8175-bf79102de9b4.png)
+![image](https://user-images.githubusercontent.com/55855373/73122896-9fe5af00-3f68-11ea-8353-60f63aeadc58.png)
+
+Não há proposta de alteração.
+
+### Tela "Adicionar Diligência"
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122915-cf94b700-3f68-11ea-9db2-1f315e9c5e8d.png)
+![image](https://user-images.githubusercontent.com/55855373/73122918-d58a9800-3f68-11ea-81a2-6310025d1e36.png)
+
+Não há proposta de alteração.
+
+### Tela "Adicionar Processo"
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122934-07036380-3f69-11ea-80ce-be19875475d7.png)
+![image](https://user-images.githubusercontent.com/55855373/73122939-0cf94480-3f69-11ea-99b2-992933f853b7.png)
+
+Não há proposta de alteração 
+
+### Tela "Adicionar Providência"
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122974-4fbb1c80-3f69-11ea-9e14-935378368cfc.png)
+![image](https://user-images.githubusercontent.com/55855373/73122978-55186700-3f69-11ea-854e-d508d192f1f6.png)
+
+Não há proposta de alteração
