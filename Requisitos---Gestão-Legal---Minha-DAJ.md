@@ -146,35 +146,37 @@ Atualmente, a tela "Caso ativo" inclui:
 ![image](https://user-images.githubusercontent.com/55855373/73122956-30bc8a80-3f69-11ea-9dd8-9bf9b99df55b.png)
 
 ### # Proposta de alteração:
-(...)
+Quando selecionado para visualizar as diligências, que seja possível modificar a ordem das diligências lançadas, bem como, fixar uma ou várias diligências como principais. 
+
 
 ### viii. Tela "Adicionar arquivo"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122892-98260a80-3f68-11ea-8175-bf79102de9b4.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122896-9fe5af00-3f68-11ea-8353-60f63aeadc58.png)
 
-Não há proposta de alteração.
+Quando selecionado exibir arquivos, que apareça uma miniatura do arquivo. 
 
 ### ix. Tela "Adicionar Diligência"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122915-cf94b700-3f68-11ea-9db2-1f315e9c5e8d.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122918-d58a9800-3f68-11ea-81a2-6310025d1e36.png)
 
-Não há proposta de alteração.
+Que as diligências possam ser visualizadas de acordo com o "tipo". 
+Que o usuário possa abrir uma diligência e selecionar para ver as diligências anteriores ou posteriores nessa mesma tela, sem ser necessário voltar para a página inicial. 
 
 ### x. Tela "Adicionar Processo"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122934-07036380-3f69-11ea-80ce-be19875475d7.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122939-0cf94480-3f69-11ea-99b2-992933f853b7.png)
 
-Não há proposta de alteração 
+Não há proposta de alteração. 
 
 ### xi. Tela "Adicionar Providência"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122974-4fbb1c80-3f69-11ea-9e14-935378368cfc.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122978-55186700-3f69-11ea-854e-d508d192f1f6.png)
 
-Não há proposta de alteração
+Que seja retirado a funcionalidade providências
 
 # 2. O que se pretende adicionar (Gestão Legal)
 
