@@ -78,16 +78,20 @@ Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a 
 ![image](https://user-images.githubusercontent.com/55855373/73122550-036ddd80-3f65-11ea-928c-6ce2a19702bb.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122555-226c6f80-3f65-11ea-94f0-63a032a61760.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122557-27c9ba00-3f65-11ea-892b-c661db1a9c74.png)
+
 Ao selecionar a opção "Pessoa Jurídica", abre-se a tela de cadastro:
 ![image](https://user-images.githubusercontent.com/55855373/73122570-55166800-3f65-11ea-8407-80606a63abbc.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122572-5b0c4900-3f65-11ea-8bcf-5d81015ce717.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122577-6790a180-3f65-11ea-953c-d29466d2a3e5.png)
 A principal diferença entre a tela de cadastro da pessoa física e da pessoa jurídica é a opção CNPJ, e não de CPF/Carteira de Identidade. 
 Após preencher todas as opções, passa-se para a próxima página
+
 ![image](https://user-images.githubusercontent.com/55855373/73122604-a45c9880-3f65-11ea-9f28-71445188caa4.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122608-ac1c3d00-3f65-11ea-868a-91837ae96bcb.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122610-b3434b00-3f65-11ea-8b80-a303c471b2b3.png)
-Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a tela da pessoa, que contém todos os dados do cadastro, e todos os casos relacionados, as próximas providências e os processos relacionados. 
+
+Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a tela da pessoa, que contém todos os dados do cadastro, e todos os casos relacionados, as próximas providências e os processos relacionados.
+ 
 ![image](https://user-images.githubusercontent.com/55855373/73122638-e5ed4380-3f65-11ea-8a6d-f205c961a297.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122647-f43b5f80-3f65-11ea-90a6-5f0ae18516f0.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122651-fac9d700-3f65-11ea-9d80-fc23039fa088.png)
