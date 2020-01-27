@@ -11,6 +11,9 @@ A opção "Pesquisa" busca por "Pessoas", "Casos", "Processos" e "Providências"
 
 Não há proposta de alteração.
 
+
+
+
 ## b. Telas
 ### i. Tela "Início"
 ### # Atualmente
@@ -22,9 +25,10 @@ Atualmente, a página de início aparece após o login do usuário, e conta com:
 
 ### # Proposta de alteração
 A. Inserir pesquisa por CPF de assistido/atendido.
+
 B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendido". 
 
-## A. Busca por CPF ou Nome do Atendido/Assistido
+#### A. Criar sistema de busca por CPF ou Nome do Atendido/Assistido
 
 ![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
 
@@ -33,7 +37,7 @@ B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendi
 1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
 2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
 
-## B. Cadastro do Atendido
+#### B. Cadastro do Atendido
 
 ![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
 ![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
@@ -44,7 +48,7 @@ B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendi
 
 Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido. Há somente o cadastro como pessoa ou como colaborador. A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
 
-## Forma de Registro (Orientação jurídica ou Cadastro de caso)
+#### Forma de Registro (Orientação jurídica ou Cadastro de caso)
 
 ![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
 
@@ -53,7 +57,7 @@ Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atend
 1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
 2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. Ver "Cadastrar caso", que já existe no sistema do MinhaDAJ. 
 
-### Registro do Atendimento (Orientação Jurídica)
+#### Registro do Atendimento (Orientação Jurídica)
 
 ![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
 
@@ -62,52 +66,9 @@ Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atend
 1 - Se for uma situação de apenas orientação jurídica o Estagiário de Direito irá complementar a o cadastro do Atendido que o Estagiário da Secretaria já havia realizado no plantão.
 2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
 
-### Cadastro do Caso para atuação da DAJ
 
-![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
 
-**Descrição:**
-
-1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
-Obs. Já há a opção "Cadastrar caso" no MinhaDAJ". O que se pretende é alterar o formato e o tipo de informação incluída. Ver "Roteiros para Cadastro do Caso"
-
-### ii. Tela "Adicionar caso"
-
-### # Atualmente
-![image](https://user-images.githubusercontent.com/55855373/73122307-14691f80-3f62-11ea-9f00-0286d335e8d6.png)
-![image](https://user-images.githubusercontent.com/55855373/73122313-1df28780-3f62-11ea-8058-78d6f2a710e0.png)
-
-**Descrição:**
-
-Atualmente, a tela "Adicionar caso" pode ser acessada pela tela de início (ações - "novo caso"), ou pela barra superior ("Casos" - "Cadastrar casos"). 
-A tela conta com as seguintes ações: 
-* Relatório (espaço para digitação e edição de texto livre); 
-* "Área", que tem como opções: ![image](https://user-images.githubusercontent.com/55855373/73122362-c9034100-3f62-11ea-8f95-00b4ae6ba4fd.png)
-* "Adicionar mediação"
-* "Pessoa", que busca dados na base formada após o cadastro de pessoa. 
-![image](https://user-images.githubusercontent.com/55855373/73122415-868e3400-3f63-11ea-931e-182d6f71291f.png)
-* "Posição", que tem como opções:
-![image](https://user-images.githubusercontent.com/55855373/73122383-141d5400-3f63-11ea-84ab-e98a3b05b469.png)
-A seleção da opção "Cliente" ou "Jurisdicionado" implica abertura da opção "O jurisdicionado é o próprio cliente"
-![image](https://user-images.githubusercontent.com/55855373/73122347-804b8800-3f62-11ea-94a8-7ce8e747deb1.png)
-* "Adicionar mais pessoas", opção que, se selecionada, implica abertura de outra box para "Pessoa", "Posição" e "O jurisdicionado é o próprio cliente". 
-
-### # Proposta de alteração
-
-Ver item 2.d e 2.e, sobre a tela de cadastro de caso e os roteiros de anotação de caso. 
-
-### iii. Tela "Aguardando Deferimento"
-
-### # Atualmente
-![image](https://user-images.githubusercontent.com/55855373/73122435-a9b8e380-3f63-11ea-86ca-16a8d5f21fea.png)
-
-**Descrição:**
-
-Após o cadastro do novo caso, abre a tela "Aguardando Deferimento". 
-
-Não há proposta de alteração desta tela.  
-
-### iv. Tela "Adicionar pessoa"
+### ii. Tela "Adicionar pessoa"
 ### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122485-48454480-3f64-11ea-8325-df43317cfe6c.png)
 
@@ -146,6 +107,63 @@ Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a 
 ### # Proposta de alteração
 
 (...)
+
+
+
+### iii. Tela "Adicionar caso"
+
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122307-14691f80-3f62-11ea-9f00-0286d335e8d6.png)
+![image](https://user-images.githubusercontent.com/55855373/73122313-1df28780-3f62-11ea-8058-78d6f2a710e0.png)
+
+**Descrição:**
+
+Atualmente, a tela "Adicionar caso" pode ser acessada pela tela de início (ações - "novo caso"), ou pela barra superior ("Casos" - "Cadastrar casos"). 
+A tela conta com as seguintes ações: 
+* Relatório (espaço para digitação e edição de texto livre); 
+* "Área", que tem como opções: ![image](https://user-images.githubusercontent.com/55855373/73122362-c9034100-3f62-11ea-8f95-00b4ae6ba4fd.png)
+* "Adicionar mediação"
+* "Pessoa", que busca dados na base formada após o cadastro de pessoa. 
+![image](https://user-images.githubusercontent.com/55855373/73122415-868e3400-3f63-11ea-931e-182d6f71291f.png)
+* "Posição", que tem como opções:
+![image](https://user-images.githubusercontent.com/55855373/73122383-141d5400-3f63-11ea-84ab-e98a3b05b469.png)
+A seleção da opção "Cliente" ou "Jurisdicionado" implica abertura da opção "O jurisdicionado é o próprio cliente"
+![image](https://user-images.githubusercontent.com/55855373/73122347-804b8800-3f62-11ea-94a8-7ce8e747deb1.png)
+* "Adicionar mais pessoas", opção que, se selecionada, implica abertura de outra box para "Pessoa", "Posição" e "O jurisdicionado é o próprio cliente". 
+
+### # Proposta de alteração
+
+A- Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
+Obs. Já existe a opção "Cadastrar caso" no MinhaDAJ". O que se pretende é alterar o formato e o tipo de informação incluída, Conforme os roteiros pertinentes ao assunto do caso. 
+
+#### A. Roteiros de anotação dos casos
+
+![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
+![](https://user-images.githubusercontent.com/55855370/70493834-d31ecc80-1ae7-11ea-83f0-b6be75d2cf96.PNG)
+![](https://user-images.githubusercontent.com/55855370/70493957-4a546080-1ae8-11ea-9b06-522c689d1170.PNG)
+
+**Descrição:**
+1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
+2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
+3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
+Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
+4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
+ 
+
+
+### iii. Tela "Aguardando Deferimento"
+
+### # Atualmente
+![image](https://user-images.githubusercontent.com/55855373/73122435-a9b8e380-3f63-11ea-86ca-16a8d5f21fea.png)
+
+**Descrição:**
+
+Após o cadastro do novo caso, abre a tela "Aguardando Deferimento". 
+
+Não há proposta de alteração desta tela.  
+
+
+
 
 ### v. Tela "Arquivos"
 ![image](https://user-images.githubusercontent.com/55855373/73122723-db7f7980-3f66-11ea-8f64-8fe2e0d6faae.png)
@@ -244,16 +262,6 @@ Que seja retirado a funcionalidade providências
 
 ## e. Roteiros para Cadastro do Caso
 
-![image](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)
-![](https://user-images.githubusercontent.com/55855370/70493834-d31ecc80-1ae7-11ea-83f0-b6be75d2cf96.PNG)
-![](https://user-images.githubusercontent.com/55855370/70493957-4a546080-1ae8-11ea-9b06-522c689d1170.PNG)
-
-**Descrição:**
-1. Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista). 
-2. Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros). 
-3. Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. 
-Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4. 
-4. Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes. 
 
 ## f. Adicionar Arquivos de Suporte no Cadastro do Caso
 
