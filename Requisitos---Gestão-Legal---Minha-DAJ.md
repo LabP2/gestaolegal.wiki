@@ -28,7 +28,8 @@ A. Inserir pesquisa por CPF de assistido/atendido.
 
 B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendido". 
 
-#### A. Criar sistema de busca por CPF ou Nome do Atendido/Assistido
+
+#### **A. Criar sistema de busca por CPF ou Nome do Atendido/Assistido**
 
 ![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
 
@@ -37,7 +38,7 @@ B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendi
 1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
 2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
 
-#### B. Cadastro do Atendido
+#### **B. Cadastro do Atendido**
 
 ![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
 ![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
@@ -48,7 +49,7 @@ B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendi
 
 Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido. Há somente o cadastro como pessoa ou como colaborador. A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
 
-#### Forma de Registro (Orientação jurídica ou Cadastro de caso)
+#### **Forma de Registro (Orientação jurídica ou Cadastro de caso)**
 
 ![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
 
@@ -57,7 +58,7 @@ Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atend
 1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
 2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. Ver "Cadastrar caso", que já existe no sistema do MinhaDAJ. 
 
-#### Registro do Atendimento (Orientação Jurídica)
+#### **Registro do Atendimento (Orientação Jurídica)**
 
 ![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
 
