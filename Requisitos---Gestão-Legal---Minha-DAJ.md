@@ -21,8 +21,55 @@ Não há proposta de alteração.
 Atualmente, a página de início aparece após o login do usuário, e conta com: "Casos em destaque", incluindo os "Casos sem Estagiário" (de direito), "casos sem orientador" e "casos aguardando deferimento"; "Ações", incluindo "Novo Caso", "Mostrar Caso", "Nova Pessoa", "Mostrar Pessoas". 
 
 ### # Proposta de alteração
-Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendido" (ver tópico 2.c). 
-Inserir pesquisa por CPF de assistido/atendido (ver tópico 2.b). 
+A. Inserir pesquisa por CPF de assistido/atendido.
+B. Separar "Cadastro de Pessoa" em "Cadastro de Assistido" e "Cadastro de atendido". 
+
+## A. Busca por CPF ou Nome do Atendido/Assistido
+
+![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
+
+**Descrição:**
+
+1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
+2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
+
+## B. Cadastro do Atendido
+
+![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
+![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
+
+**Descrição:**
+
+1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
+
+Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido. Há somente o cadastro como pessoa ou como colaborador. A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
+
+## Forma de Registro (Orientação jurídica ou Cadastro de caso)
+
+![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
+
+**Descrição:**
+
+1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. Ver "Cadastrar caso", que já existe no sistema do MinhaDAJ. 
+
+### Registro do Atendimento (Orientação Jurídica)
+
+![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
+
+**Descrição:**
+
+1 - Se for uma situação de apenas orientação jurídica o Estagiário de Direito irá complementar a o cadastro do Atendido que o Estagiário da Secretaria já havia realizado no plantão.
+2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
+
+### Cadastro do Caso para atuação da DAJ
+
+![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
+
+**Descrição:**
+
+1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
+Obs. Já há a opção "Cadastrar caso" no MinhaDAJ". O que se pretende é alterar o formato e o tipo de informação incluída. Ver "Roteiros para Cadastro do Caso"
 
 ### ii. Tela "Adicionar caso"
 
@@ -193,52 +240,7 @@ Que seja retirado a funcionalidade providências
 1 - O Chefe de Secretaria e Diretores, possuirão permissão para alterar as permissões dos demais usuários do sistema.
 2 - O sistema de permissões pode ser alterado a qualquer momento pelos usuários habilitados.
 
-## b. Busca por CPF ou Nome do Atendido/Assistido
 
-![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
-
-**Descrição:**
-
-1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
-2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
-
-## c. Cadastro do Atendido
-
-![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
-![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
-
-**Descrição:**
-
-1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
-
-Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido (ver wiki). Há somente o cadastro como pessoa ou como colaborador (ver wiki). A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
-
-## d. Forma de Registro do Atendimento
-
-![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
-
-**Descrição:**
-
-1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
-2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. Ver "Cadastrar caso", que já existe no sistema do MinhaDAJ. 
-
-### i. Registro da Orientação Jurídica
-
-![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
-
-**Descrição:**
-
-1 - Se for uma situação de apenas orientação jurídica o Estagiário de Direito irá complementar a o cadastro do Atendido que o Estagiário da Secretaria já havia realizado no plantão.
-2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
-
-### ii. Cadastro do Caso para atuação da DAJ
-
-![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
-
-**Descrição:**
-
-1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
-Obs. Já há a opção "Cadastrar caso" no MinhaDAJ". O que se pretende é alterar o formato e o tipo de informação incluída. Ver "Roteiros para Cadastro do Caso" (Item 5.)
 
 ## e. Roteiros para Cadastro do Caso
 
