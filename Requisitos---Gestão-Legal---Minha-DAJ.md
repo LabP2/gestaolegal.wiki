@@ -34,16 +34,6 @@ Atualmente, a página de início aparece após o login do usuário, e conta com:
 1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
 2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
 
-### _B. Cadastro do Atendido_
-
-![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
-![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
-
-**Descrição:**
-
-1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
-
-Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido. Há somente o cadastro como pessoa ou como colaborador. A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
 
 ### _Forma de Registro (Orientação jurídica ou Cadastro de caso)_
 
@@ -79,6 +69,7 @@ Ao selecionar a opção "Pessoa física, abre-se a tela de cadastro:
 Após preencher todas as opções, passa-se para a próxima página
 ![image](https://user-images.githubusercontent.com/55855373/73122535-d8838980-3f64-11ea-8725-0ce3bab13388.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122544-ee914a00-3f64-11ea-9535-1f6e5af8a9a4.png)
+
 Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a tela da pessoa, que contém todos os dados do cadastro, e todos os processos e casos aos quais a pessoa está relacionada. 
 ![image](https://user-images.githubusercontent.com/55855373/73122550-036ddd80-3f65-11ea-928c-6ce2a19702bb.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122555-226c6f80-3f65-11ea-94f0-63a032a61760.png)
@@ -88,6 +79,7 @@ Ao selecionar a opção "Pessoa Jurídica", abre-se a tela de cadastro:
 ![image](https://user-images.githubusercontent.com/55855373/73122570-55166800-3f65-11ea-8407-80606a63abbc.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122572-5b0c4900-3f65-11ea-8bcf-5d81015ce717.png)
 ![image](https://user-images.githubusercontent.com/55855373/73122577-6790a180-3f65-11ea-953c-d29466d2a3e5.png)
+
 A principal diferença entre a tela de cadastro da pessoa física e da pessoa jurídica é a opção CNPJ, e não de CPF/Carteira de Identidade. 
 Após preencher todas as opções, passa-se para a próxima página
 
@@ -103,7 +95,19 @@ Após o preenchimento dos dados e a seleção da opção "Cadastrar", abre-se a 
 
 ### # Proposta de alteração
 
-(...)
+### _Cadastro do Atendido_
+
+![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
+![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
+
+**Descrição:**
+
+1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
+
+Obs.: O sistema da MinhaDAJ não conta, ainda, com a diferenciação entre atendido e assistido. Há somente o cadastro como pessoa ou como colaborador. A proposta do novo software é introduzir a diferenciação entre atendido e assistido, dentro do gênero "Pessoa". 
+O atendido é a pessoa que buscou o Plantão de atendimento da DAJ apenas para uma Orientação jurídica, não haverá um caso vinculado ao seu perfil e menos dados serão armazenados sobre essa pessoa. Não obstante, caso a pessoa retorne mais de uma vez ao plantão ou venha a ter um caso acompanhado pela DAJ (tornando-se assistido) ela terá os dois perfis vinculados. 
+Vinculado ao perfil do "atentido" não há um caso, mas apenas um espaço em branco passível de anotações pelo estagiário da secretária e do direito.  
+
 
 
 
