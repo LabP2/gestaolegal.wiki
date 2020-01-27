@@ -1,41 +1,46 @@
 # 1. Funcionalidades básicas MinhaDAJ
-## a. Elementos constantes em todas as telas
-### i. Barra superior
-### # Atualmente
-![image](https://user-images.githubusercontent.com/55855373/73122226-1d0d2600-3f61-11ea-8cb8-165bbb87d7b1.png)
+## i. Login
+### Atualmente
 
-**Descrição:**
+![](https://user-images.githubusercontent.com/55855370/73139437-b9602700-404c-11ea-9d22-7e6f3e5c21da.PNG)
 
-Atualmente, a barra superior de todas as telas do MinhaDAJ conta com sete funcionalidades, da esquerda para a direita: link para a tela de início (ver "Telas - Início"); Casos, que abre opção para "Casos" e "Cadastrar casos"; Pessoas, que abre opção para "Pessoas", "Colaboradores", "Grupos", "Adicionar pessoa" e "Adicionar Colaborador"; Arquivos; Estatísticas; Pesquisa; e usuário, que abre opção para "Meu perfil", "Meus casos", "Minhas Providências", "Alterar senha" e "sair". 
-A opção "Pesquisa" busca por "Pessoas", "Casos", "Processos" e "Providências".
+### Proposta de alteração
 
-Não há proposta de alteração.
+Não há proposta de alteração
 
+## ii. Início
+### Atualmente
 
-
-
-## b. Telas
-### i. Tela "Início"
-### # Atualmente
 ![image](https://user-images.githubusercontent.com/55855373/73122155-71fc6c80-3f60-11ea-97a3-f09650f707dc.png)
 
 **Descrição:**
 
 Atualmente, a página de início aparece após o login do usuário, e conta com: "Casos em destaque", incluindo os "Casos sem Estagiário" (de direito), "casos sem orientador" e "casos aguardando deferimento"; "Ações", incluindo "Novo Caso", "Mostrar Caso", "Nova Pessoa", "Mostrar Pessoas". 
 
-### #Proposta de alteração
+### Proposta de alteração
 
-### _A. Criar sistema de busca por CPF ou Nome do Atendido/Assistido_
+### Para o estagiário da secretária: _Criar sistema de busca por CPF ou Nome do Atendido/Assistido_
 
 ![](https://user-images.githubusercontent.com/55855370/73027656-a06c3180-3e12-11ea-9072-9c3a60dc58f7.png)
 
 **Descrição:**
 
 1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão, ou se já é assistido da DAJ. 
+
 2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
 
+3 - Se a pessoa não é registrada, deve ser aberta nova tela de "Forma de Registro"
 
-### _Forma de Registro (Orientação jurídica ou Cadastro de caso)_
+### Para o estagiário do direito: _Abrir na seção "Meus casos"_
+
+
+
+**Descrição:**
+
+1 - O Estagiário do Direito terá acesso direto aos casos afim de chamar atenção e lembrá-lo de atualizar as diligências
+
+
+## iii. Forma de Registro (Orientação jurídica ou Cadastro de caso)
 
 ![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
 
