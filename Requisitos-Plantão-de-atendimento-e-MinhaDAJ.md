@@ -16,17 +16,21 @@ Ao realizar Login no sistema o usuário poderá navegar através da barra superi
 
 Tais funcionalidades serão descritas nos tópicos a seguir.
 
-# 3. Pessoas
+# 3. Pessoas (ADICIONAL)
 
 A aba "Pessoas" abrirá as seguintes opções:
 
-## a) cadastrar nova pessoa
+## a) cadastrar nova pessoa (ADICIONAL)
+
+![](https://user-images.githubusercontent.com/55855370/73305132-44315500-41f8-11ea-8c60-796c680e4adb.png)
 
 Descrição:
-1 - Os colaboradores da DAJ terão permissão para cadastrar novas pessoas físicas e/ou jurídicas. Esses colaboradores podem ter diferentes tipos:
+
+**1 -** Os colaboradores da DAJ terão permissão para cadastrar novas pessoas físicas e/ou jurídicas. Esses colaboradores podem ter diferentes tipos:
+
 i- Chefe de Secretaria; ii - Estagiários da secretaria; iii - Estagiário de Direito; Estagiários da Clínica de Direitos Humanos; iv - Orientadores; v - Professores.  
 
-2 - A intenção é que todos os envolvidos com a DAJ estejam cadastrados como "Pessoa" (Física ou Jurídica). 
+**2 -** A intenção é que todos os envolvidos com a DAJ estejam cadastrados como "Pessoa" (Física ou Jurídica). 
 O sistema deverá permitir que, após criada a pessoa (física ou jurídica), esta deverá ser atribuída a um tipo. Os tipos são:
 - Atendido (pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ, apenas recebeu orientação jurídica verbal).
 - Assistido (pessoa que já tem seu caso cadastrado pela DAJ).
@@ -35,28 +39,46 @@ O sistema deverá permitir que, após criada a pessoa (física ou jurídica), es
 - Estagiário de Direito (Responsável por: realizar o atendimento jurídico ao público no Plantão da DAJ, se for o adequado, cadastrar o caso no sistema e acompanhar os casos aos quais está vinculado).
 - Estagiário da Secretaria (Responsável por: receber os assistidos, realizar o primeiro cadastro dos dados básicos e direcionar o atendimento no Plantão.Também realiza atividades administrativas da DAJ, recepciona pessoas e telefonemas).
 - Estagiário da Psicologia (Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos envolvendo direito de família, saúde mental e violência contra a mulher e criança).
-- Orientadores (Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ; também realizam o acompanhamento jurídico dos casos aos quais estão vinculados junto com o Estagiário de Direito).
+- Orientadores (Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ; também realizam o acompanhamento jurídico dos casos cadastrados aos quais estão vinculados junto com o Estagiário de Direito).
+- Professores (professores vinculados à UFMG que colaboram com a DAJ).
 
+## b) editar permissões dos tipos de pessoas (ADICIONAL)
 
-## b) editar permissões dos tipos de pessoas 
-
-Essas edições de permissões são para as pessoas que tem acesso ao direto ao sistema como colaborador da DAJ, ou seja, os tipos "atendidos e assistidos" não têm nenhuma permissão de acesso.
+Essas edições de permissões são para as pessoas que tem acesso ao direto ao sistema como colaborador da DAJ, ou seja, os tipos "atendidos e assistidos" não têm nenhuma permissão de acesso, visto que são como "clientes" da DAJ e não colaboradores.
 
 ![](https://user-images.githubusercontent.com/55855370/72103511-2020d900-3308-11ea-883d-fe2237ecc114.png)
 
 Descrição:
-1 - O Chefe de Secretaria e Diretores, possuirão permissão para alterar as permissões dos demais usuários do sistema.
+1 - O Chefe de Secretaria e Diretores, possuirão permissão para alterar as permissões dos tipos de usuários do sistema.
 
 2 - O sistema de permissões pode ser alterado a qualquer momento pelos usuários habilitados.
 
-# 4. Atendidos e Assistidos 
+## c) Busca de Pessoa no sistema (ADICIONAL)
 
-![](https://user-images.githubusercontent.com/55855370/73140253-a9991080-4055-11ea-97bb-a4fe0a21d6f2.PNG)
+![](https://user-images.githubusercontent.com/55855370/73305283-8ce90e00-41f8-11ea-849e-9e19de857f00.png)
 
 Descrição:
-1- Tela de exibição de todos os atendidos e assistidos cadastrados no sistema.
+
+1 - Tela de exibição de todas as pessoas cadastradas (físicas ou jurídicas e de todos os tipos de perfil).
+
+2 - O sistema terá um mecanismo de busca simples pelas pessoas através do NOME.
+
+3 - Além da busca pelo nome, haverá um mecanismo de busca avançada na qual é possível pesquisar as pessoas por suas classificações (cumulativamente ou não). As possibilidades de classificação são:
+
+- Pessoa Física ou Jurídica
+- Pessoa ativa ou inativa 
+- Atendido ou Assistido
+- Chefe de Secretaria
+- Estagiário da Clínica de Direitos Humanos
+- Estagiário de Direito
+- Estagiário da Secretaria
+- Estagiário da Psicologia
+- Orientadores
+- Professores
 
 # 5. Plantão 
+
+A aba "Plantão" abrirá as seguintes opções:
 
 ## a) “Planilha do Cronograma mensal de Plantão”  
 
@@ -66,7 +88,7 @@ Descrição:
 
 1 - Toda última semana do mês o sistema enviará um e-mail para os Estagiários de Direito e Orientadores escolherem seus dias de Plantão.
 
-2 - O sistema abrirá um calendário para cada usuário escolher o dia.
+2 - O sistema abrirá um calendário para cada usuário escolher os dias.
 
 3 - Orientadores deverão participar de 1 dia de Plantão no mês não podendo haver mais de 2 escalados por dia.
 
@@ -97,30 +119,23 @@ Descrição:
 
 Descrição:
 
-1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão.
+1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido que chega no plantão verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão.
 
-2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita.
+2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita (e vincula essa descrição à pessoa cadastrada no sistema - ADICIONAL).
 
-## d) "Cadastro do Atendido"
+3 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria cadastra ele como uma nova pessoa (física ou jurídica) e vincula ele ao tipo "Atendido". Se eventualmente o caso for cadastrado para acompanhamento jurídico da DAJ esse tipo de perfil será alterado de "Atendido" para "Assistido".
 
-![](https://user-images.githubusercontent.com/55855370/70488945-fc842c00-1ad8-11ea-8a48-768ec14cf444.jpeg)
-![](https://user-images.githubusercontent.com/55855370/70488955-086fee00-1ad9-11ea-8411-9387e2ce7dd0.jpeg)
+4 - Se necessário, durante o atendimento jurídico o Estagiário de Direito também poderá cadastrar novas pessoas (físicas ou jurídicas e atendidos ou assistidos) para vincular ao caso ou à descrição da orientação jurídica.
 
-Descrição:
-
-1 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria anota as informações básicas.
-
-2 - Se necessário, durante o atendimento jurídico o Estagiário de Direito também poderá cadastrar novos atendidos para vincular ao caso.
-
-## e) “Registro de atendimento”
+## d) “Registro de atendimento”
 
 ![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
 
 Descrição:
 
-1- Orientação Jurídica - Se a DAJ não for atuar no caso, apenas para registro simples daquele atendimento.
+1- Orientação Jurídica - Se a DAJ NÃO for atuar no caso, apenas para registro simples daquele atendimento. Essa descrição ficará vinculada à pessoa (atendido) no sistema.
 
-2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso.
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. A esse novo caso registrado será atribuído um número (por ordem cronológica dos cadastros realizados). O caso de número X ficará vinculado à uma ou mais pessoas (físicas ou jurídicas, Assistido(s)).
 
 ### e).1 Registro da Orientação Jurídica
 
@@ -159,7 +174,7 @@ Ao final do preenchimento das perguntas relativas ao questionário, haverá um e
 
 Descrição:
 
-Estagiário de direito inicia o atendimento, verifica que o caso é passível de anotação, e que o atendido já tem consigo documentação relevante à análise do caso.
+Estagiário de direito inicia o atendimento, verifica que o caso é passível cadastro para atuação da DAJ, e que o atendido já tem consigo documentação relevante à análise do caso.
 Estagiário de direito scaneia os documentos apresentados pelo atendido, e faz o upload dos mesmos na área "inserir arquivo de suporte".
 Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação.
 Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente.
@@ -170,15 +185,15 @@ Se o caso não for passível de anotação, a opção do upload de arquivos de s
 
 Descrição:
 
-1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhá-lo para outra assistência judiciárias de outras Faculdades de Direito.
+1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhá-lo para outras assistência judiciárias de outras Faculdades de Direito.
 
 2 - O Estagiário de Direito escolherá a área jurídica do caso.
 
-3 - O Estagiário de Direito selecionará a região de residência do atendido (a) para indicar a Assistência Judiciária mais próxima de sua residência.
+3 - O Estagiário de Direito selecionará a região de residência do atendido(a) para indicar a Assistência Judiciária mais próxima de sua residência.
 
 4 - O sistema irá disponibilizar as Assistências Judiciárias que têm disponibilidade para receber o caso e que atuam naquela área jurídica.
 
-5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que o Estagiário da Secretaria, no determinado mês, apontou como disponíveis para cadastrar e atuar em novos casos.
+5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que os Estagiários da Secretaria, no determinado mês, apontaram como disponíveis para cadastrar e atuar em novos casos.
 
 6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
 
@@ -200,6 +215,8 @@ Indicadores desejados
 3 - Orientação jurídica fornecida
 
 # 6. Casos (incluir a telinha padrão de exibição de caso que continuaria igual à atual do MinhaDAJ)
+
+
 
 ## a) Meus Casos
 ### i. meus casos ativos
