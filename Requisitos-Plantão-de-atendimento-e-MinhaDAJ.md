@@ -1,23 +1,46 @@
 # 1. Login
 ![](https://user-images.githubusercontent.com/55855370/73139437-b9602700-404c-11ea-9d22-7e6f3e5c21da.PNG)
-# 2. Barra de funcionalidades
+# 2. Barra de funcionalidades (ADICIONAL)
 
 ![](https://user-images.githubusercontent.com/55855370/73139985-8751c380-4052-11ea-8daa-6ed038374393.PNG)
 
 Descrição:
 
-Ao realizar Login no sistema o usuário poderá navegar através da barra superior pelas funcionalidades que serão descritas a seguir.
+Ao realizar Login no sistema o usuário poderá navegar através da barra superior pelas seguintes funcionalidades:
+- Casos
+- Pessoas
+- Plantão
+- Arquivos
+- Relatórios
+- Notificações
 
-# 3. Usuários 
+Tais funcionalidades serão descritas nos tópicos a seguir.
 
-## a) cadastrar novo usuário
+# 3. Pessoas
 
-![](https://user-images.githubusercontent.com/55855370/72103537-29aa4100-3308-11ea-9fab-a87cbf4ca52f.png)
+A aba "Pessoas" abrirá as seguintes opções:
+
+## a) cadastrar nova pessoa
 
 Descrição:
-1 - O Chefe de Secretaria e Diretores, usuários com permissão para criar novo usuário, cadastram os dados do colaborador no sistema.
+1 - Os colaboradores da DAJ terão permissão para cadastrar novas pessoas físicas e/ou jurídicas. Esses colaboradores podem ter diferentes tipos:
+i- Chefe de Secretaria; ii - Estagiários da secretaria; iii - Estagiário de Direito; Estagiários da Clínica de Direitos Humanos; iv - Orientadores; v - Professores.  
 
-## b) editar permissões dos usuários
+2 - A intenção é que todos os envolvidos com a DAJ estejam cadastrados como "Pessoa" (Física ou Jurídica). 
+O sistema deverá permitir que, após criada a pessoa (física ou jurídica), esta deverá ser atribuída a um tipo. Os tipos são:
+- Atendido (pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ, apenas recebeu orientação jurídica verbal).
+- Assistido (pessoa que já tem seu caso cadastrado pela DAJ).
+- Chefe de Secretaria (Servidor Administrativo Responsável por: administrar o sistema "MinhaDAJ", distribuir de casos entre estagiários de direito e orientadores, etc).
+- Estagiário da Clínica de Direitos Humanos (Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos em que houver violação de Direitos Humanos).
+- Estagiário de Direito (Responsável por: realizar o atendimento jurídico ao público no Plantão da DAJ, se for o adequado, cadastrar o caso no sistema e acompanhar os casos aos quais está vinculado).
+- Estagiário da Secretaria (Responsável por: receber os assistidos, realizar o primeiro cadastro dos dados básicos e direcionar o atendimento no Plantão.Também realiza atividades administrativas da DAJ, recepciona pessoas e telefonemas).
+- Estagiário da Psicologia (Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos envolvendo direito de família, saúde mental e violência contra a mulher e criança).
+- Orientadores (Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ; também realizam o acompanhamento jurídico dos casos aos quais estão vinculados junto com o Estagiário de Direito).
+
+
+## b) editar permissões dos tipos de pessoas 
+
+Essas edições de permissões são para as pessoas que tem acesso ao direto ao sistema como colaborador da DAJ, ou seja, os tipos "atendidos e assistidos" não têm nenhuma permissão de acesso.
 
 ![](https://user-images.githubusercontent.com/55855370/72103511-2020d900-3308-11ea-883d-fe2237ecc114.png)
 
