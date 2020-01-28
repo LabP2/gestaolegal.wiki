@@ -305,7 +305,15 @@ Nesta tela estarão reunidos arquivos com instruções gerais sobre a DAJ, model
 
 # 8. Relatórios
 
-# 8. Notificações (ADICIONAL)
+1. Relatórios sobre os atendimentos do plantão:
+a. Horário de chegada e saída dos estagiários (por mês/por nome)
+b. N° de casos Orientação jurídica (por período/por área do direito)
+
+2. Relatórios sobre os casos cadastrados
+a. N° de casos cadastrados (por período/por área do direito)
+b. N° de casos arquivados/ solucionados / ativos (por período/por área do direito)
+
+# 9. Notificações (ADICIONAL)
 
 A caixa de notificações de cada colaborador será representada por um sino na barra de menu superior do sistema.
 
