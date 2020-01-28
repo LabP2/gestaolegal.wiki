@@ -168,18 +168,8 @@ Estagiário de direito identifica o questionário aplicável ao caso: (ex. direi
 Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4.
 Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes.
 
-### e).4. Adicionar arquivos de suporte no caso
 
-![](https://user-images.githubusercontent.com/55855373/70486417-854a9a00-1ad0-11ea-8b20-8d4a47d46852.png)
-
-Descrição:
-
-Estagiário de direito inicia o atendimento, verifica que o caso é passível cadastro para atuação da DAJ, e que o atendido já tem consigo documentação relevante à análise do caso.
-Estagiário de direito scaneia os documentos apresentados pelo atendido, e faz o upload dos mesmos na área "inserir arquivo de suporte".
-Se o caso for passível de anotação, após o upload dos arquivos de suporte, o estagiário de direito dará prosseguimento à anotação.
-Se o caso não for passível de anotação, a opção do upload de arquivos de suporte não aparecerá, e o estagiário de direito prosseguirá na orientação jurídica ou redirecionamento para outra assistência judiciária/órgão competente.
-
-## f) “Encaminhamentos para outras Assistências Judiciárias”
+## e) “Encaminhamentos para outras Assistências Judiciárias”
 
 ![](https://user-images.githubusercontent.com/55855370/73027741-c09bf080-3e12-11ea-819f-4aad431f4eb2.png)
 
@@ -275,7 +265,10 @@ Local para adicionar arquivos em pertinentes ao caso.
 
 ![](https://user-images.githubusercontent.com/55855373/73122906-be4baa80-3f68-11ea-80f5-eb3bb0ad74eb.png)
 
-Local para o Estagiário e Orientador lançarem a descrição das diligências que forem realizadas (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, arquivamento, etc). É possível anexar arquivos junto com diligências (ex: ata de audiência).
+Local para o Estagiário e Orientador lançarem a descrição das diligências que forem realizadas (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, arquivamento, etc). 
+É possível anexar arquivos junto com diligências (ex: ata de audiência).
+Que seja possível alterar a ordem das diligências e selecionar prioridades. 
+Que seja possível filtrar as diligências por "tipo de diligências"
 
 - Processos relacionados: 
 
@@ -287,7 +280,8 @@ Local para registrar o número e classe dos processos judiciais que estão relac
 
 ![](https://user-images.githubusercontent.com/55855373/73122956-30bc8a80-3f69-11ea-9dd8-9bf9b99df55b.png)
 
-Local em que o Orientador e o Estagiário de Direito poderão adicionar atividades um para o outro. (Exemplo: Elaborar Petição Inicial (p/ o E.D.); Corrigir Petição Inicial (P/ o Orientador). Essas Providências chegarão na caixa de notificações dos colaboradores.
+Local em que o Orientador e o Estagiário de Direito poderão adicionar atividades um para o outro. (Exemplo: Elaborar Petição Inicial (p/ o E.D.); Corrigir Petição Inicial (P/ o Orientador). 
+Essas Providências chegarão na caixa de notificações dos colaboradores.
 
 ## c) "Editar Casos" (ADICIONAL)
 
