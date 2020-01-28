@@ -216,19 +216,46 @@ Indicadores desejados
 
 # 6. Casos (incluir a telinha padrão de exibição de caso que continuaria igual à atual do MinhaDAJ)
 
+ A aba "Casos" abrirá as seguintes opções:
 
+## a) "Exibir todos os casos cadastrados no sistema".
 
-## a) Meus Casos
-### i. meus casos ativos
-### ii. meus casos arquivados
-### iii. casos cadastrados por mim no plantão
+![](https://user-images.githubusercontent.com/55855370/73308824-dab54480-41ff-11ea-8937-a584946820ad.png)
 
-## b) “Casos aguardando deferimento” (criar uma telinha na qual determinados usuários terão a opção deferir ou indeferir o caso e vincular a um orientador e a um estagiário)
+Descrição:
 
-## c) “Casos sem estagiário”
-## d) “Casos sem orientador”
-## e) “Casos ativos” (todos os casos ativos da DAJ)
-## f) “Casos arquivados” (todos os casos arquivados da DAJ)
+1 - Lista de todos os casos registrados no sistema.
+
+2 - Haverá um mecanismo de busca por status do caso. Portanto, será possível filtrar dentre todos os casos aqueles que estão:
+
+- Ativos
+- Aguardando deferimento
+- Arquivados
+- Sem Estagiário de Direito para acompanhá-lo.
+- Sem Orientador para acompanhá-lo
+
+## b) "Meus casos"
+
+![](https://user-images.githubusercontent.com/55855370/73310193-88295780-4202-11ea-8576-f6cdbf47950d.png)
+
+Descrição:
+
+1 - Casos aos quais o colaborador da DAJ está ou já foi vinculado. 
+Dentro dos "meus casos" haverá as seguintes opções de exibição:
+
+i. meus casos ativos
+ii. meus casos arquivados
+iii. casos cadastrados por mim no plantão
+
+## c) "Editar Casos"
+
+![](https://user-images.githubusercontent.com/55855370/73311143-8cef0b00-4204-11ea-9333-6229bfe90190.PNG)
+
+Descrição:
+
+1 - Essa opção é restrita aos tipos de usuários que possuem permissão para Deferir ou Indeferir casos cadastrados no plantão, ou seja, para permitir os novos caso cadastrados no plantão sejam efetivamente acompanhados pela DAJ.
+
+2 - Os tipos de usuários que tiverem permissão poderão vincular um Estagiário de Direito (e eventualmente um Estagiário da Clínica de Direitos Humanos ou Psicologia) e um Orientador ao caso.
 
 # 7. Arquivos
 Nesta tela estarão reunidos arquivos com instruções gerais sobre a DAJ, modelo de documentos básicos, etc.
