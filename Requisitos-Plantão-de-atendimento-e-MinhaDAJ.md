@@ -2,7 +2,7 @@
 ![](https://user-images.githubusercontent.com/55855370/73139437-b9602700-404c-11ea-9d22-7e6f3e5c21da.PNG)
 # 2. Barra de funcionalidades (ADICIONAL)
 
-![](https://user-images.githubusercontent.com/55855370/73139985-8751c380-4052-11ea-8daa-6ed038374393.PNG)
+![](https://user-images.githubusercontent.com/55855370/73315407-ca589600-420e-11ea-9426-c936a8e86fa9.png)
 
 Descrição:
 
