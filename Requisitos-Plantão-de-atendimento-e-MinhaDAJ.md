@@ -42,7 +42,7 @@ O sistema deverá permitir que, após criada a pessoa (física ou jurídica), es
 - Orientadores (Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ; também realizam o acompanhamento jurídico dos casos cadastrados aos quais estão vinculados junto com o Estagiário de Direito).
 - Professores (professores vinculados à UFMG que colaboram com a DAJ).
 
-## b) editar permissões dos tipos de pessoas (ADICIONAL)
+## b) editar permissões dos tipos de pessoas (parcialmente ADICIONAL)
 
 Essas edições de permissões são para as pessoas que tem acesso ao direto ao sistema como colaborador da DAJ, ou seja, os tipos "atendidos e assistidos" não têm nenhuma permissão de acesso, visto que são como "clientes" da DAJ e não colaboradores.
 
@@ -76,7 +76,7 @@ Descrição:
 - Orientadores
 - Professores
 
-# 5. Plantão 
+# 4. Plantão 
 
 A aba "Plantão" abrirá as seguintes opções:
 
@@ -214,11 +214,11 @@ Indicadores desejados
 
 3 - Orientação jurídica fornecida
 
-# 6. Casos (incluir a telinha padrão de exibição de caso que continuaria igual à atual do MinhaDAJ)
+# 5. Casos (ADICIONAL)
 
  A aba "Casos" abrirá as seguintes opções:
 
-## a) "Exibir todos os casos cadastrados no sistema".
+## a) "Exibir todos os casos cadastrados no sistema". (ADICIONAL)
 
 ![](https://user-images.githubusercontent.com/55855370/73308824-dab54480-41ff-11ea-8937-a584946820ad.png)
 
@@ -234,7 +234,7 @@ Descrição:
 - Sem Estagiário de Direito para acompanhá-lo.
 - Sem Orientador para acompanhá-lo
 
-## b) "Meus casos"
+## b) "Meus casos" (ADICIONAL)
 
 ![](https://user-images.githubusercontent.com/55855370/73310193-88295780-4202-11ea-8576-f6cdbf47950d.png)
 
@@ -244,10 +244,52 @@ Descrição:
 Dentro dos "meus casos" haverá as seguintes opções de exibição:
 
 i. meus casos ativos
+
 ii. meus casos arquivados
+
 iii. casos cadastrados por mim no plantão
 
-## c) "Editar Casos"
+### Quando o usuário clicar em um caso para visualizá-lo aparecerá a seguinte tela de Rolagem: (ADICIONAL)
+
+![](https://user-images.githubusercontent.com/55855370/73312359-418a2c00-4207-11ea-806b-853195a3fe41.png)
+![](https://user-images.githubusercontent.com/55855370/73312360-418a2c00-4207-11ea-8381-3242ba9a2fad.png)
+![](https://user-images.githubusercontent.com/55855373/73122834-01594e00-3f68-11ea-98d1-12c2133d7702.png)
+
+Descrição:
+
+1 - A tela do "Caso" inclui:
+
+- Dados do cadastro do caso (relatório, área do caso, pessoas no caso e suas respectivas posições)
+
+- Ações, que inclui:
+
+![](https://user-images.githubusercontent.com/55855370/73312910-98dccc00-4208-11ea-8691-cf7fa1a6dcc0.png)
+
+- Arquivos relacionados: 
+
+![](https://user-images.githubusercontent.com/55855373/73122879-7cbaff80-3f68-11ea-865e-0bb064ac1fcc.png)
+
+Local para adicionar arquivos em pertinentes ao caso.
+
+- Diligências relacionadas:
+
+![](https://user-images.githubusercontent.com/55855373/73122906-be4baa80-3f68-11ea-80f5-eb3bb0ad74eb.png)
+
+Local para o Estagiário e Orientador lançarem a descrição das diligências que forem realizadas (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, arquivamento, etc). É possível anexar arquivos junto com diligências (ex: ata de audiência).
+
+- Processos relacionados: 
+
+![](https://user-images.githubusercontent.com/55855373/73122932-f6eb8400-3f68-11ea-862a-8608c86e7920.png)
+
+Local para registrar o número e classe dos processos judiciais que estão relacionados ao caso.
+
+- Providências relacionadas: 
+
+![](https://user-images.githubusercontent.com/55855373/73122956-30bc8a80-3f69-11ea-9dd8-9bf9b99df55b.png)
+
+Local em que o Orientador e o Estagiário de Direito poderão adicionar atividades um para o outro. (Exemplo: Elaborar Petição Inicial (p/ o E.D.); Corrigir Petição Inicial (P/ o Orientador). Essas Providências chegarão na caixa de notificações dos colaboradores.
+
+## c) "Editar Casos" (ADICIONAL)
 
 ![](https://user-images.githubusercontent.com/55855370/73311143-8cef0b00-4204-11ea-9333-6229bfe90190.PNG)
 
@@ -258,6 +300,18 @@ Descrição:
 2 - Os tipos de usuários que tiverem permissão poderão vincular um Estagiário de Direito (e eventualmente um Estagiário da Clínica de Direitos Humanos ou Psicologia) e um Orientador ao caso.
 
 # 7. Arquivos
+
 Nesta tela estarão reunidos arquivos com instruções gerais sobre a DAJ, modelo de documentos básicos, etc.
 
 # 8. Relatórios
+
+# 8. Notificações (ADICIONAL)
+
+A caixa de notificações de cada colaborador será representada por um sino na barra de menu superior do sistema.
+
+Deverá ser enviada uma notificação ao colaborador quando:
+
+- Um caso for vinculado a ele.
+- Um caso dele for arquivado.
+- Um caso que ele cadastrou no plantão for indeferido.
+- Houver nova providência para ser realizada em algum caso.
