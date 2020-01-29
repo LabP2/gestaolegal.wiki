@@ -293,7 +293,7 @@ Descrição:
 
 Nesta tela estarão reunidos arquivos com instruções gerais sobre a DAJ, modelo de documentos básicos, etc.
 
-# 8. Relatórios
+# 8. Relatórios (parcialmente ADICIONAL)
 
 1. Relatórios sobre os atendimentos do plantão:
 a. Horário de chegada e saída dos estagiários (por mês/por nome)
