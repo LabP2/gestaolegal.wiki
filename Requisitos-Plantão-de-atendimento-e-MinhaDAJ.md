@@ -265,7 +265,7 @@ Local para adicionar arquivos em pertinentes ao caso.
 
 ![](https://user-images.githubusercontent.com/55855373/73122906-be4baa80-3f68-11ea-80f5-eb3bb0ad74eb.png)
 
-Local para o Estagiário e Orientador lançarem a descrição das diligências que forem realizadas (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, arquivamento, etc). 
+Local para o Estagiário e Orientador lançarem a descrição das diligências que forem realizadas (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, redistribuição do caso, arquivamento, encerramento do caso e outros). 
 É possível anexar arquivos junto com diligências (ex: ata de audiência).
 Que seja possível alterar a ordem das diligências e selecionar prioridades. 
 Que seja possível filtrar as diligências por "tipo de diligências"
