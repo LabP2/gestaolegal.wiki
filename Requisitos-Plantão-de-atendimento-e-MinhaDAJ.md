@@ -183,23 +183,6 @@ Descrição:
 
 6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
 
-## f) “Relatórios do Plantão”
-
-![](https://user-images.githubusercontent.com/55855370/70493750-82a76f00-1ae7-11ea-8c99-100c9cc4406b.PNG)
-
-1 - Presença e horário de chegada dos estagiários de direito
-Relatório que inclua os nomes dos estagiários de direito, indicando os dias nos quais eles compareceram ao plantão e seus horários de chegada.
-
-2 - Atendimentos
-Neste relatório devem ser compilados os dados do número de atendimentos realizados, a área do caso atendido, o motivo da não anotação e a orientação jurídica dada ao atendido.
-
-Indicadores desejados
-1 - Área do caso
-
-2 - Data do atendimento
-
-3 - Orientação jurídica fornecida
-
 # 5. Casos (ADICIONAL)
 
  A aba "Casos" abrirá as seguintes opções:
@@ -295,11 +278,15 @@ Nesta tela estarão reunidos arquivos com instruções gerais sobre a DAJ, model
 
 # 8. Relatórios (parcialmente ADICIONAL)
 
-1. Relatórios sobre os atendimentos do plantão:
+**1.** Relatórios sobre os atendimentos do plantão:
+
+![](https://user-images.githubusercontent.com/55855370/70493750-82a76f00-1ae7-11ea-8c99-100c9cc4406b.PNG)
+
 a. Horário de chegada e saída dos estagiários (por mês/por nome)
 b. N° de casos Orientação jurídica (por período/por área do direito)
 
-2. Relatórios sobre os casos cadastrados
+**2. **Relatórios sobre os casos cadastrados
+
 a. N° de casos cadastrados (por período/por área do direito)
 b. N° de casos arquivados/ solucionados / ativos (por período/por área do direito)
 
