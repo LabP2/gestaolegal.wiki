@@ -255,7 +255,7 @@ Descrição:
 
 ![](https://user-images.githubusercontent.com/55855373/73122879-7cbaff80-3f68-11ea-865e-0bb064ac1fcc.png)
 
-Local para adicionar arquivos em pertinentes ao caso.
+Local para adicionar arquivos pertinentes ao caso.
 
 - Diligências relacionadas:
 
