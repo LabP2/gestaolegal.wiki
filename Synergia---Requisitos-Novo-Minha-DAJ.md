@@ -220,7 +220,8 @@ Descrição:
 
 - Ativos
 - Aguardando deferimento
-- Arquivados
+- Arquivados 
+- Solucionados
 - Sem Estagiário de Direito para acompanhá-lo.
 - Sem Orientador para acompanhá-lo
 
@@ -237,7 +238,9 @@ i. meus casos ativos
 
 ii. meus casos arquivados
 
-iii. casos cadastrados por mim no plantão
+iii. meus casos solucionados
+
+iv. casos cadastrados por mim no plantão
 
 ### Quando o usuário clicar em um caso para visualizá-lo aparecerá a seguinte tela de Rolagem: 
 
@@ -293,11 +296,19 @@ Descrição:
 
 2 - Os tipos de usuários que tiverem permissão poderão vincular um Estagiário de Direito (e eventualmente um Estagiário da Clínica de Direitos Humanos ou Psicologia) e um Orientador ao caso.
 
-# 7. Arquivos
+## d) "Relatório de Indeferimento"
+
+![image](https://user-images.githubusercontent.com/55855373/73318413-13f9ae80-4218-11ea-80e6-f1a037bb4c65.png)
+
+Descrição:
+
+1 - Em caso de indeferimento, o usuário deverá fundamentar a decisão. 
+
+# 6. Arquivos
 
 Nesta tela estarão reunidos arquivos com instruções gerais sobre a DAJ, modelo de documentos básicos, etc.
 
-# 8. Relatórios
+# 7. Relatórios
 
 1. Relatórios sobre os atendimentos do plantão:
 a. Horário de chegada e saída dos estagiários (por mês/por nome)
@@ -307,7 +318,7 @@ b. N° de casos Orientação jurídica (por período/por área do direito)
 a. N° de casos cadastrados (por período/por área do direito)
 b. N° de casos arquivados/ solucionados / ativos (por período/por área do direito)
 
-# 9. Notificações
+# 8. Notificações
 
 A caixa de notificações de cada colaborador será representada por um sino na barra de menu superior do sistema.
 
@@ -315,5 +326,5 @@ Deverá ser enviada uma notificação ao colaborador quando:
 
 - Um caso for vinculado a ele.
 - Um caso dele for arquivado.
-- Um caso que ele cadastrou no plantão for indeferido.
+- Um caso que ele cadastrou no plantão for indeferido. Nesse caso, deverá ser enviada, na notificação, o relatório de indeferimento preenchido pelo usuário que indeferiu o caso (ver item 6.d.)
 - Houver nova providência para ser realizada em algum caso.
