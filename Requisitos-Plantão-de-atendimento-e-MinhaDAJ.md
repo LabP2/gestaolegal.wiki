@@ -26,21 +26,17 @@ A aba "Pessoas" abrirá as seguintes opções:
 
 Descrição:
 
-**1 -** Os colaboradores da DAJ terão permissão para cadastrar novas pessoas físicas e/ou jurídicas. Esses colaboradores podem ter diferentes tipos:
+**1 -** Os colaboradores da DAJ terão permissão para cadastrar novas pessoas físicas e/ou jurídicas, eles próprios também estarão cadastrados como uma pessoa. A intenção é que todos os envolvidos com a DAJ estejam cadastrados como "Pessoa" (Física ou Jurídica). O sistema deverá permitir que, após criada a pessoa (física ou jurídica), esta deverá ser atribuída a um tipo. Os tipos são:
 
-i- Chefe de Secretaria; ii - Estagiários da secretaria; iii - Estagiário de Direito; Estagiários da Clínica de Direitos Humanos; iv - Orientadores; v - Professores.  
-
-**2 -** A intenção é que todos os envolvidos com a DAJ estejam cadastrados como "Pessoa" (Física ou Jurídica). 
-O sistema deverá permitir que, após criada a pessoa (física ou jurídica), esta deverá ser atribuída a um tipo. Os tipos são:
 - Atendido (pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ, apenas recebeu orientação jurídica verbal).
 - Assistido (pessoa que já tem seu caso cadastrado pela DAJ).
-- Chefe de Secretaria (Servidor Administrativo Responsável por: administrar o sistema "MinhaDAJ", distribuir de casos entre estagiários de direito e orientadores, etc).
-- Estagiário da Clínica de Direitos Humanos (Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos em que houver violação de Direitos Humanos).
-- Estagiário de Direito (Responsável por: realizar o atendimento jurídico ao público no Plantão da DAJ, se for o adequado, cadastrar o caso no sistema e acompanhar os casos aos quais está vinculado).
-- Estagiário da Secretaria (Responsável por: receber os assistidos, realizar o primeiro cadastro dos dados básicos e direcionar o atendimento no Plantão.Também realiza atividades administrativas da DAJ, recepciona pessoas e telefonemas).
-- Estagiário da Psicologia (Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos envolvendo direito de família, saúde mental e violência contra a mulher e criança).
-- Orientadores (Responsável por: sanar eventuais dúvidas que os Estagiários de Direito tenham durante os atendimentos no Plantão da DAJ; também realizam o acompanhamento jurídico dos casos cadastrados aos quais estão vinculados junto com o Estagiário de Direito).
-- Professores (professores vinculados à UFMG que colaboram com a DAJ).
+- Chefe de Secretaria 
+- Estagiário da Clínica de Direitos Humanos 
+- Estagiário de Direito 
+- Estagiário da Secretaria 
+- Estagiário da Psicologia 
+- Orientadores 
+- Professores 
 
 ## b) editar permissões dos tipos de pessoas (parcialmente ADICIONAL)
 
