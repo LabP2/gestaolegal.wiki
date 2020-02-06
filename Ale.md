@@ -80,7 +80,6 @@ Ao identificar o questionário aplicável, as perguntas relativas àquele questi
 Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes.
 
 ## B.2 - Casos em execução na DAJ
-# 5. Casos (ADICIONAL)
 
 Semanalmente, a DAJ seleciona os casos que poderão ser acolhidos pela instituição para serem processados na justiça. O processo ocorre da seguinte forma:
 1. Se o caso foi anotado no Plantão, ele irá ser discutido na reunião semanal.
