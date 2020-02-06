@@ -2,7 +2,7 @@
 ## A.1 - Login
 ![](https://user-images.githubusercontent.com/55855370/73139437-b9602700-404c-11ea-9d22-7e6f3e5c21da.PNG)
 Descrição:
-Há quatro papéis/funções/personagens principais que farão login no sistema. Quanto mais alto na lista, mais funcionalidade o personagem pode acessar no sistema. (Obs: desconsiderar editor de permissões pessoal do último documento).
+Há cinco papéis/funções/personagens principais que farão login no sistema. Quanto mais alto na lista, mais funcionalidades o personagem pode acessar no sistema. O administrador poderá alterar o nível de personagem do usuário de acordo com um dos papéis (Obs: desconsiderar editor de permissões pessoal do último documento).
 - Administrador
 - Orientador
 - Estagiário de Secretaria
@@ -14,12 +14,6 @@ Há quatro papéis/funções/personagens principais que farão login no sistema.
 ![](https://user-images.githubusercontent.com/55855370/73315407-ca589600-420e-11ea-9426-c936a8e86fa9.png)
 Descrição:
 Ao realizar Login no sistema o usuário terá acesso às funcionalidades do sistema que estão desbloqueadas de acordo com seu personagem:
-1-
-2-
-3-
-4-
-5-
-6- outros
 
 # B - Funcionalidades específicas
 ## B.1 - Atendido no plantão da DAJ
@@ -32,33 +26,34 @@ Descrição:
 
 1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido que chega no plantão verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão.
 
-2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria apenas descreve de maneira simples o motivo desta nova visita (e vincula essa descrição à pessoa cadastrada no sistema - ADICIONAL).
+2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria passa a próxima etapa de descrição básica do motivo da visita do atendido.
 
-3 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria cadastra ele como uma nova pessoa (física ou jurídica) e vincula ele ao tipo "Atendido". Se eventualmente o caso for cadastrado para acompanhamento jurídico da DAJ esse tipo de perfil será alterado de "Atendido" para "Assistido".
+3 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria cadastra ele como uma nova pessoa e vincula ele ao tipo "Atendido". Se eventualmente o caso for cadastrado para acompanhamento jurídico da DAJ esse tipo de perfil será alterado de **"Atendido" para "Assistido"**.
 
-4 - Se necessário, durante o atendimento jurídico o Estagiário de Direito também poderá cadastrar novas pessoas (físicas ou jurídicas e atendidos ou assistidos) para vincular ao caso ou à descrição da orientação jurídica.
+4 - Se necessário, durante o atendimento jurídico o Estagiário de Direito também poderá cadastrar **mais de um atendido** à algum relatório.
 
-## B.1.2 - “Registro de atendimento”
-
-![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
-
-Descrição:
-
-1- Orientação Jurídica - Se a DAJ NÃO for atuar no caso, apenas para registro simples daquele atendimento. Essa descrição ficará vinculada à pessoa (atendido) no sistema.
-
-2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. A esse novo caso registrado será atribuído um número (por ordem cronológica dos cadastros realizados). O caso de número X ficará vinculado à uma ou mais pessoas (físicas ou jurídicas, Assistido(s)).
-
-### B.1.2 (A) -  Registro da Orientação Jurídica
+### B.1.2 -  Cadastro de Novo Atendido
 
 ![](https://user-images.githubusercontent.com/55855370/70489131-8f24cb00-1ad9-11ea-9cff-33860eb2cf02.jpeg)
 
 Descrição:
 
-1 - Se for uma situação de apenas orientação jurídica o Estagiário de Direito irá complementar a o cadastro do Atendido que o Estagiário da Secretaria já havia realizado no plantão.
+1 - No caso de um atendido que nunca compareceu ao plantão da DAJ, o estagiário da Secretaria na Triagem irá anotar as informações básicas de contato da pessoa.
+2 - A pessoa irá receber uma senha de atendimento e irá aguardar ser atendida pelo Estagiário de direito.
 
-2 - Não será necessário informações detalhadas, essa descrição é apenas o registro interno do Plantão da DAJ.
+## B.1.3 - “Registro de atendimento”
 
-### B.1.2 (B) Cadastro para a atuação da DAJ
+![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
+
+Descrição:
+O Estagiário de Direito irá recepcionar o atendido. Depois, ele irá verificar se a situação da pessoa se enquadra como (i) orientação jurídica ou (ii) um possível caso que deve ser anotado.
+
+1- Orientação Jurídica - Se a DAJ NÃO for atuar no caso, apenas para registro simples daquele atendimento. Essa descrição ficará vinculada à pessoa (atendido) no sistema.
+
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. A esse novo caso registrado será atribuído um número (por ordem cronológica dos cadastros realizados). O caso de número X ficará vinculado à uma ou mais pessoas (físicas ou jurídicas, Assistido(s)).
+
+
+### B.1.4 - Cadastrar Caso - Continuação
 
 ![](https://user-images.githubusercontent.com/55855370/70489240-ea56bd80-1ad9-11ea-941e-2e7ec054c561.jpeg)
 
@@ -84,8 +79,8 @@ Ao final do preenchimento das perguntas relativas ao questionário, haverá um e
 Semanalmente, a DAJ seleciona os casos que poderão ser acolhidos pela instituição para serem processados na justiça. O processo ocorre da seguinte forma:
 1. Se o caso foi anotado no Plantão, ele irá ser discutido na reunião semanal.
 2. Se a reunião semanal acolher o caso, ele se transformará num caso ATIVO.
-3. Se a reunião semanal não acolher o caso, ele se transformará num caso ARQUIVADO.
-4. Uma vez deferido, um Estagiário de Direito e um Orientador (personagens) serão atribuído ao caso para acompanhá-lo durante o processo.
+3. Se a reunião semanal não acolher o caso, ele se transformará num caso INDEFERIDO.
+4. Uma vez ATIVO, um Estagiário de Direito e um Orientador (personagens) serão atribuídos ao caso para acompanhá-lo durante o processo.
 A aba "Casos" abrirá as seguintes opções:
 
 ## a) "Exibir todos os casos cadastrados no sistema". (ADICIONAL)
@@ -98,11 +93,11 @@ Descrição:
 
 2 - Haverá um mecanismo de busca por status do caso. Portanto, será possível filtrar dentre todos os casos aqueles que estão:
 
-- Ativos
-- Aguardando deferimento
-- Arquivados
-- Sem Estagiário de Direito para acompanhá-lo.
-- Sem Orientador para acompanhá-lo
+- Ativos (Caso em andamento)
+- Aguardando deferimento (Aguarda reunião semanal)
+- Indeferido (Não foi acolhido na reunião semanal) 
+- Arquivados (Caso não solucionado)
+- Solucionado (Caso solucionado/resolvido)
 
 ## b) "Meus casos" (ADICIONAL)
 
@@ -121,57 +116,23 @@ iii. casos cadastrados por mim no plantão
 
 ### Quando o usuário clicar em um caso para visualizá-lo aparecerá a seguinte tela de Rolagem: (ADICIONAL)
 
-![](https://user-images.githubusercontent.com/55855370/73312359-418a2c00-4207-11ea-806b-853195a3fe41.png)
-![](https://user-images.githubusercontent.com/55855370/73312360-418a2c00-4207-11ea-8381-3242ba9a2fad.png)
-![](https://user-images.githubusercontent.com/55855373/73122834-01594e00-3f68-11ea-98d1-12c2133d7702.png)
+![](https://user-images.githubusercontent.com/55855366/73899269-e55c8300-486a-11ea-86e3-441cfe47b714.PNG)
 
 Descrição:
 
 1 - A tela do "Caso" inclui:
 
-- Dados do cadastro do caso (relatório, área do caso, pessoas no caso e suas respectivas posições)
+- Dados do cadastro do caso (Numero do caso, nome do assistido, Orientador, Estagiário de Direito cadastrado, Números dos Processos Judiciais vinculados e última movimentação)
 
 - Ações, que inclui:
-
-![](https://user-images.githubusercontent.com/55855370/73312910-98dccc00-4208-11ea-8691-cf7fa1a6dcc0.png)
-
-- Arquivos relacionados: 
-
-![](https://user-images.githubusercontent.com/55855373/73122879-7cbaff80-3f68-11ea-865e-0bb064ac1fcc.png)
-
-Local para adicionar arquivos pertinentes ao caso.
-
-- Diligências relacionadas:
-
-![](https://user-images.githubusercontent.com/55855373/73122906-be4baa80-3f68-11ea-80f5-eb3bb0ad74eb.png)
-
-Local para o Estagiário e Orientador lançarem a descrição das diligências que forem realizadas (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, redistribuição do caso, arquivamento, encerramento do caso e outros). 
-É possível anexar arquivos junto com diligências (ex: ata de audiência).
-Que seja possível alterar a ordem das diligências e selecionar prioridades. 
-Que seja possível filtrar as diligências por "tipo de diligências"
-
-- Processos relacionados: 
-
-![](https://user-images.githubusercontent.com/55855373/73122932-f6eb8400-3f68-11ea-862a-8608c86e7920.png)
-
+1. Editar Dados cadastro do caso; 
+2. Editar Orientador e Estagiário de Direito (OBS: **essa opção é restrita ao Administrador**)
+3. Adicionar um novo lembrete ao caso (o usuário será notificado em suas notificações)
+4. Visualizar **Relatório do Caso** (esse botão permite ao usuário visualizar o relatório que foi preenchido no plantão quando do atendimento do atendido)
+5. Adicionar um novo evento ao caso (ligação, reunião com o assistido, protocolo de petição, diligência ao fórum, audiência, conciliação, redistribuição do caso, arquivamento, encerramento do caso e outros)
+* É possível anexar arquivos junto com evento (ex: ata de audiência).
+* Os eventos são CRONOLÓGICOS, isto é, são gravados de acordo com a ordem em que foram criados
 Local para registrar o número e classe dos processos judiciais que estão relacionados ao caso.
-
-- Providências relacionadas: 
-
-![](https://user-images.githubusercontent.com/55855373/73122956-30bc8a80-3f69-11ea-9dd8-9bf9b99df55b.png)
-
-Local em que o Orientador e o Estagiário de Direito poderão adicionar atividades um para o outro. (Exemplo: Elaborar Petição Inicial (p/ o E.D.); Corrigir Petição Inicial (P/ o Orientador). 
-Essas Providências chegarão na caixa de notificações dos colaboradores.
-
-## c) "Editar Casos" (ADICIONAL)
-
-![](https://user-images.githubusercontent.com/55855370/73311143-8cef0b00-4204-11ea-9333-6229bfe90190.PNG)
-
-Descrição:
-
-1 - Essa opção é restrita aos tipos de usuários que possuem permissão para Deferir ou Indeferir casos cadastrados no plantão, ou seja, para permitir os novos caso cadastrados no plantão sejam efetivamente acompanhados pela DAJ.
-
-2 - Os tipos de usuários que tiverem permissão poderão vincular um Estagiário de Direito (e eventualmente um Estagiário da Clínica de Direitos Humanos ou Psicologia) e um Orientador ao caso.
 
 # C - Administrativo
 ## C.1 - Gerar Relatório
