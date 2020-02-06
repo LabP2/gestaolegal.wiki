@@ -74,6 +74,23 @@ Estagiário de direito identifica o questionário aplicável ao caso: (ex. direi
 Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4.
 Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes.
 
+## B.1.5 - Encaminhamento para outras assistências judiciárias
+![](https://user-images.githubusercontent.com/55855370/73027741-c09bf080-3e12-11ea-819f-4aad431f4eb2.png)
+
+Descrição:
+
+1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhá-lo para outras assistência judiciárias de outras Faculdades de Direito.
+
+2 - O Estagiário de Direito escolherá a área jurídica do caso.
+
+3 - O Estagiário de Direito selecionará a região de residência do atendido(a) para indicar a Assistência Judiciária mais próxima de sua residência.
+
+4 - O sistema irá disponibilizar as Assistências Judiciárias que têm disponibilidade para receber o caso e que atuam naquela área jurídica.
+
+5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que os Estagiários da Secretaria, no determinado mês, apontaram como disponíveis para cadastrar e atuar em novos casos.
+
+6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
+
 ## B.2 - Casos em execução na DAJ
 
 Semanalmente, a DAJ seleciona os casos que poderão ser acolhidos pela instituição para serem processados na justiça. O processo ocorre da seguinte forma:
@@ -145,24 +162,7 @@ O usuário poderá gerar os seguintes relatórios
 3. N° de casos cadastrados (por período/por área do direito)
 4. N° de casos arquivados/ solucionados / ativos (por período/por área do direito)
 
-## C.2 - Encaminhamento para outras assistências judiciárias
-![](https://user-images.githubusercontent.com/55855370/73027741-c09bf080-3e12-11ea-819f-4aad431f4eb2.png)
-
-Descrição:
-
-1 - Caso a DAJ não possa atuar juridicamente no caso do Atendido, há a possibilidade de encaminhá-lo para outras assistência judiciárias de outras Faculdades de Direito.
-
-2 - O Estagiário de Direito escolherá a área jurídica do caso.
-
-3 - O Estagiário de Direito selecionará a região de residência do atendido(a) para indicar a Assistência Judiciária mais próxima de sua residência.
-
-4 - O sistema irá disponibilizar as Assistências Judiciárias que têm disponibilidade para receber o caso e que atuam naquela área jurídica.
-
-5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que os Estagiários da Secretaria, no determinado mês, apontaram como disponíveis para cadastrar e atuar em novos casos.
-
-6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
-
-## C.3 - Planilha do Cronograma mensal de Plantão  
+## C.2 - Planilha do Cronograma mensal de Plantão  
 
 ![](https://user-images.githubusercontent.com/55855370/73040724-83972480-3e39-11ea-8e89-4bc9a8b820dc.png)
 
@@ -180,7 +180,7 @@ Descrição:
 
 6 - O usuário poderá optar que o sistema envie um e-mail para ele um dia antes do Plantão lembrando que no dia seguinte ele está escalado para o Plantão.
 
-## C.4 - “Registro de presença no plantão”
+## C.3 - “Registro de presença no plantão”
 
 ![](https://user-images.githubusercontent.com/55855370/70489642-20e10800-1adb-11ea-8109-ad824c3649f5.jpeg)
 ![](https://user-images.githubusercontent.com/55855370/70494074-b1721500-1ae8-11ea-81e8-ff98a9234e09.jpeg)
