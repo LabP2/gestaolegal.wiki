@@ -13,7 +13,11 @@ Há cinco papéis/funções/personagens principais que farão login no sistema. 
 
 ![](https://user-images.githubusercontent.com/55855370/73315407-ca589600-420e-11ea-9426-c936a8e86fa9.png)
 Descrição:
+
 Ao realizar Login no sistema o usuário terá acesso às funcionalidades do sistema que estão desbloqueadas de acordo com seu personagem:
+
+ADIOCIONAR NOTIFICAÇÕES
+ADICIOANR BOTOES
 
 # B - Funcionalidades específicas
 ## B.1 - Atendido no plantão da DAJ
