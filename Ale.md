@@ -18,6 +18,7 @@ Ao realizar Login no sistema o usuário terá acesso às funcionalidades do sist
 
 ADIOCIONAR NOTIFICAÇÕES
 ADICIOANR BOTOES
+ADICIONAR BUSCA LIVRE NO SISTEMA (NUMERO DO CASO, CASOS ATIVOS/INATIVOS, ASSISTIDOS, ATENDIDOS)
 
 # B - Funcionalidades específicas
 ## B.1 - Atendido no plantão da DAJ
