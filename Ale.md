@@ -199,3 +199,7 @@ Descrição:
 3 - Ao final do Plantão, os atendentes (estagiários de direito e de secretaria e orientadores) devem registrar no sistema seu horário de saída.
 
 4 - Ao final do Plantão, o Estagiário da Secretaria deverá confirmar no sistema se os horários de chegada e saída declarados pelo Estagiário de Direito e Orientador correspondem à realidade.
+
+## C.4 Arquivos importantes
+
+Nesta tela estarão reunidos arquivos contendo .pdf e .docx padrões a serem utilizados no acompanhamento dos casos da DAJ.
