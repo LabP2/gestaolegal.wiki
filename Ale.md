@@ -5,7 +5,7 @@ Descrição:
 Há quatro papéis/funções/personagens principais que farão login no sistema. Quanto mais alto na lista, mais funcionalidade o personagem pode acessar no sistema. (Obs: desconsiderar editor de permissões pessoal do último documento).
 - Administrador
 - Orientador
-- Estagiário de Plantão
+- Estagiário de Secretaria
 - Estagiário de Direito
 - Estagiário Externo
 
