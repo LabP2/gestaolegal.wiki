@@ -23,7 +23,9 @@ Ao realizar Login no sistema o usuário terá acesso às funcionalidades do sist
 - Plantão (Funcionalidades do item B.1.)
 - Relatórios (Funcionalidade do item C.1.)
 - Arquivos (Funcionalidade do item C.4.)
-- Barra de busca livre no sistema (permitir busca por número do caso, por nome de atendidos e assistidos e outros usuários)
+- Barra de busca livre no sistema, que permitirá as seguintes buscas:
+* Nome de pessoa (inclui assistidos e os demais usuários)
+* Número do caso 
 
 *É essencial que o usuário receba uma notificação quando **(i)** um novo caso for vinculado a ele e **(ii)** for necessário que o Estagiário de Direito escolha seus dias de plantão na escala mensal (item C.2.)
 
@@ -160,7 +162,7 @@ iii. casos cadastrados por mim no plantão
 
 ### Quando o usuário clicar em um caso para visualizá-lo aparecerá a seguinte tela de Rolagem: (ADICIONAL)
 
-![](https://user-images.githubusercontent.com/55855366/73899269-e55c8300-486a-11ea-86e3-441cfe47b714.PNG)
+![image](https://user-images.githubusercontent.com/55855373/74062198-7dbe4900-49cc-11ea-9a82-272c4737c3b2.png)
 
 Descrição:
 
