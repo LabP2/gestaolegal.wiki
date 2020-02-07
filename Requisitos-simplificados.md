@@ -11,17 +11,24 @@ Há cinco papéis/funções/personagens principais que farão login no sistema. 
 
 ## A.2 - Funcionalidades
 
-![](https://user-images.githubusercontent.com/55855370/73315407-ca589600-420e-11ea-9426-c936a8e86fa9.png)
+![](https://user-images.githubusercontent.com/55855370/74002899-6725dc80-494f-11ea-8f1b-1bd2002ebfef.PNG)
+
 Descrição:
 
-Ao realizar Login no sistema o usuário terá acesso às funcionalidades do sistema que estão desbloqueadas de acordo com seu personagem:
+Ao realizar Login no sistema o usuário terá acesso às funcionalidades do sistema que estão desbloqueadas de acordo com seu tipo de perfil:
 
-ADIOCIONAR NOTIFICAÇÕES
-ADICIOANR BOTOES
-ADICIONAR BUSCA LIVRE NO SISTEMA (NUMERO DO CASO, CASOS ATIVOS/INATIVOS, ASSISTIDOS, ATENDIDOS)
+- Casos (Casos cadastrados no sistema todo)
+- Meus casos (Casos vinculados a aquele usuário específico)
+- Notificações*
+- Plantão (Funcionalidades do item B.1.)
+- Relatórios (Funcionalidade do item C.1.)
+- Arquivos (Funcionalidade do item C.4.)
+- Barra de busca livre no sistema (permitir busca por número do caso, por nome de atendidos e assistidos e outros usuários)
+
+*É essencial que o usuário receba uma notificação quando **(i)** um novo caso for vinculado a ele e **(ii)** for necessário que o Estagiário de Direito escolha seus dias de plantão na escala mensal (item C.2.)
 
 # B - Funcionalidades específicas
-## B.1 - Atendido no plantão da DAJ
+## B.1 - Atendimento no plantão da DAJ
 
 ###  B.1.1 - Busca por nome ou CPF do atendido
 
@@ -29,13 +36,13 @@ ADICIONAR BUSCA LIVRE NO SISTEMA (NUMERO DO CASO, CASOS ATIVOS/INATIVOS, ASSISTI
 
 Descrição:
 
-1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido que chega no plantão verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente antes alguma vez no Plantão.
+1 - O Estagiário da Secretaria antes de começar a Triagem do Atendido que chega no plantão verifica no sistema através do CPF ou Nome se aquela pessoa já esteve presente alguma vez anteriormente no Plantão.
 
-2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. O Estagiário da Secretaria passa a próxima etapa de descrição básica do motivo da visita do atendido.
+2 - Se a pessoa já é registrada no sistema não é necessário realizar novo cadastro das informações básicas que já foram preenchidas na 1ª vez. Assim, o Estagiário da Secretaria passa a próxima etapa de descrição básica do motivo da visita do atendido.
 
-3 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria cadastra ele como uma nova pessoa e vincula ele ao tipo "Atendido". Se eventualmente o caso for cadastrado para acompanhamento jurídico da DAJ esse tipo de perfil será alterado de **"Atendido" para "Assistido"**.
+3 - Se o Atendido não possui cadastro no sistema, ou seja, nunca veio ao Plantão de atendimento, o Estagiário da Secretaria deverá cadastrar ele como um novo "Atendido" no sistema. Se, eventualmente, o caso for cadastrado e deferido para o acompanhamento jurídico da DAJ o **"Atendido" passará a ser "Assistido"**.
 
-4 - Se necessário, durante o atendimento jurídico o Estagiário de Direito também poderá cadastrar **mais de um atendido** à algum relatório.
+4 - Se necessário, durante o registro do atendimento jurídico o Estagiário de Direito também poderá cadastrar **mais de um atendido** para vincular a algum relatório. (Por exemplo: ação de alimentos na qual a DAJ irá patrocinar **dois** filhos em face de seu genitor).
 
 ### B.1.2 -  Cadastro de Novo Atendido
 
@@ -44,18 +51,20 @@ Descrição:
 Descrição:
 
 1 - No caso de um atendido que nunca compareceu ao plantão da DAJ, o estagiário da Secretaria na Triagem irá anotar as informações básicas de contato da pessoa.
-2 - A pessoa irá receber uma senha de atendimento e irá aguardar ser atendida pelo Estagiário de direito.
+
+2 - A pessoa irá receber uma senha de atendimento e irá aguardar ser atendida pelo Estagiário de Direito.
 
 ## B.1.3 - “Registro de atendimento”
 
 ![](https://user-images.githubusercontent.com/55855370/70489067-613f8680-1ad9-11ea-8a8d-558f7f3d3c5a.jpeg)
 
 Descrição:
-O Estagiário de Direito irá recepcionar o atendido. Depois, ele irá verificar se a situação da pessoa se enquadra como (i) orientação jurídica ou (ii) um possível caso que deve ser anotado.
 
-1- Orientação Jurídica - Se a DAJ NÃO for atuar no caso, apenas para registro simples daquele atendimento. Essa descrição ficará vinculada à pessoa (atendido) no sistema.
+O Estagiário de Direito irá recepcionar o atendido. Depois, irá verificar se a situação da pessoa recebida se enquadra como (i) orientação jurídica ou (ii) um possível caso que deve ser cadastrado.
 
-2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. A esse novo caso registrado será atribuído um número (por ordem cronológica dos cadastros realizados). O caso de número X ficará vinculado à uma ou mais pessoas (físicas ou jurídicas, Assistido(s)).
+1- Orientação Jurídica - Quando a DAJ NÃO for atuar no caso, é apenas para registro simples daquele atendimento. Essa descrição ficará vinculada à pessoa (atendido) no sistema. Se, eventualmente, essa pessoa retornar à DAJ em algum dia será possível visualizar o registro das visitas anteriores.
+
+2- Cadastrar Caso - Se a DAJ for atuar juridicamente no caso. A esse novo caso registrado será atribuído um número (por ordem cronológica dos cadastros realizados). O caso de número X ficará vinculado à uma ou mais pessoas (atendidos do plantão, que, quando o caso for deferido pela reunião semanal, irão tornar-se assistidos).
 
 
 ### B.1.4 - Cadastrar Caso - Continuação
@@ -74,9 +83,9 @@ Descrição:
 
 Descrição:
 
-Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista).
-Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros).
-Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4.
+1- Estagiário de direito identifica qual a área do caso (civil, penal, administrativo, tributário, previdenciário, trabalhista).
+2 - Estagiário de direito identifica o questionário aplicável ao caso: (ex. direito civil tem roteiros de curatela, tutela/guarda, e outros).
+3 - Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4.
 Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes.
 
 ## B.1.5 - Encaminhamento para outras assistências judiciárias
@@ -94,7 +103,7 @@ Descrição:
 
 5 - A ideia é que mensalmente os Estagiários da Secretaria atualizem o sistema de acordo com o status de cadastramento de casos das outras Assistências Judiciárias. Deste modo, só apareceriam em "Assistências Judiciárias Disponíveis" aquelas que os Estagiários da Secretaria, no determinado mês, apontaram como disponíveis para cadastrar e atuar em novos casos.
 
-6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará para o atendido onde poderá buscar assistência.
+6 - Após escolher a área do caso e região da cidade, será possível selecionar a Assistência Judiciária pelo nome para mostrar seu telefone e endereço. O Estagiário de Direito indicará verbalmente para o atendido as informações onde poderá buscar assistência.
 
 ## B.2 - Casos em execução na DAJ
 
