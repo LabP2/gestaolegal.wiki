@@ -112,6 +112,19 @@ Semanalmente, a DAJ seleciona os casos que poderão ser acolhidos pela institui�
 2. Se a reunião semanal acolher o caso, ele se transformará num caso ATIVO.
 3. Se a reunião semanal não acolher o caso, ele se transformará num caso INDEFERIDO.
 4. Uma vez ATIVO, um Estagiário de Direito e um Orientador (personagens) serão atribuídos ao caso para acompanhá-lo durante o processo.
+
+### B.2.1. "Ativação/Indeferimento de um caso"
+
+Dentre os usuários da DAJ, os professores tem autorização para alterar o status do caso, transformando-o em "Ativo" ou "Indeferido", a depender do posicionamento da reunião semanal. 
+1. Ao selecionar a opção "Deferir", o caso torna-se Ativo, e será acompanhado pela DAJ. 
+2. Ao selecionar a opção "Indeferir", o caso torna-se "Indeferido", e não será acompanhado pela DAJ. É importante, todavia, que ele permaneça no sistema. A seleção da opção "Indeferir" deve abrir a tela "Relatório de Indeferimento", a ser preenchida pelo usuário com autorização para alterar o status do caso, numa caixa de texto livre. 
+
+A tela "Relatório de Indeferimento" não precisa aparecer no caso de o usuário selecionar "Deferir". 
+
+![image](https://user-images.githubusercontent.com/55855373/73318413-13f9ae80-4218-11ea-80e6-f1a037bb4c65.png)
+
+### B.2.2. Tela dos casos
+
 A aba "Casos" abrirá as seguintes opções:
 
 ## a) "Exibir todos os casos cadastrados no sistema". (ADICIONAL)
