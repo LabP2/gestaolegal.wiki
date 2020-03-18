@@ -77,7 +77,7 @@ Descrição:
 
 1 - Se for um caso no qual a DAJ pode atuar juridicamente o Estagiário de Direito irá cadastrar as informações pertinentes de maneira detalhada com a possibilidade de Roteiros específicos para cadastro do caso de acordo com a área do Direito.
 
-### e).3. Roteiros para cadastro de casos
+### B.1.5. Roteiros para cadastro de casos
 
 ![](https://user-images.githubusercontent.com/55855373/70485747-9c888800-1ace-11ea-913d-caf7c5819d46.png)]
 ![](https://user-images.githubusercontent.com/55855370/70493834-d31ecc80-1ae7-11ea-83f0-b6be75d2cf96.PNG)
@@ -90,7 +90,7 @@ Descrição:
 3 - Ao identificar o questionário aplicável, as perguntas relativas àquele questionário aparecerão na tela. Obs. Deve haver uma opção: "não há questionário". Nessa hipótese, nenhuma pergunta parecerá na tela, somente o espaço para redação livre mencionado no tópico 4.
 Ao final do preenchimento das perguntas relativas ao questionário, haverá um espaço para redação livre pelo estagiário de direito, para inclusão de outros elementos que ele entenda importantes.
 
-## B.1.5 - Encaminhamento para outras assistências judiciárias
+## B.1.6. - Encaminhamento para outras assistências judiciárias
 ![](https://user-images.githubusercontent.com/55855370/73027741-c09bf080-3e12-11ea-819f-4aad431f4eb2.png)
 
 Descrição:
@@ -125,7 +125,7 @@ A tela "Relatório de Indeferimento" não precisa aparecer no caso de o usuário
 
 ![image](https://user-images.githubusercontent.com/55855373/73318413-13f9ae80-4218-11ea-80e6-f1a037bb4c65.png)
 
-### B.2.2. Tela dos casos
+### B.2.2. Telas de Rolagem dos casos
 
 A aba "Casos" abrirá as seguintes opções:
 
