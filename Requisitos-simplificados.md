@@ -7,7 +7,7 @@ Há cinco papéis/funções/personagens principais que farão login no sistema. 
 - Orientador
 - Estagiário de Secretaria
 - Estagiário de Direito
-- Estagiário Externo
+- Colaborador Externo
 
 ## A.2 - Funcionalidades
 
