@@ -125,11 +125,11 @@ A tela "Relatório de Indeferimento" não precisa aparecer no caso de o usuário
 
 ![image](https://user-images.githubusercontent.com/55855373/73318413-13f9ae80-4218-11ea-80e6-f1a037bb4c65.png)
 
-### B.2.2. Telas de Rolagem dos casos
+## B.2.2. Telas de Rolagem dos casos
 
 A aba "Casos" abrirá as seguintes opções:
 
-## a) "Exibir todos os casos cadastrados no sistema". (ADICIONAL)
+### a) "Exibir todos os casos cadastrados no sistema". (ADICIONAL)
 
 ![](https://user-images.githubusercontent.com/55855370/73308824-dab54480-41ff-11ea-8937-a584946820ad.png)
 
@@ -145,7 +145,7 @@ Descrição:
 - Arquivados (Caso não solucionado)
 - Solucionado (Caso solucionado/resolvido)
 
-## b) "Meus casos" (ADICIONAL)
+### b) "Meus casos" (ADICIONAL)
 
 ![](https://user-images.githubusercontent.com/55855370/73310193-88295780-4202-11ea-8576-f6cdbf47950d.png)
 
@@ -160,7 +160,7 @@ ii. meus casos arquivados
 
 iii. casos cadastrados por mim no plantão
 
-### B.3. Tela individual do caso (com dados e ações)
+## B.3. Tela individual do caso (com dados e ações)
 
 ![image](https://user-images.githubusercontent.com/55855373/74062198-7dbe4900-49cc-11ea-9a82-272c4737c3b2.png)
 
