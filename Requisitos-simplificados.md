@@ -160,7 +160,7 @@ ii. meus casos arquivados
 
 iii. casos cadastrados por mim no plantão
 
-### Quando o usuário clicar em um caso para visualizá-lo aparecerá a seguinte tela de Rolagem: (ADICIONAL)
+### B.3. Tela individual do caso (com dados e ações)
 
 ![image](https://user-images.githubusercontent.com/55855373/74062198-7dbe4900-49cc-11ea-9a82-272c4737c3b2.png)
 
