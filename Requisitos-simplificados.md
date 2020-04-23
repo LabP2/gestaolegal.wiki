@@ -5,9 +5,10 @@ Descrição:
 Há cinco papéis/funções/personagens principais que farão login no sistema. Quanto mais alto na lista, mais funcionalidades o personagem pode acessar no sistema. O administrador poderá alterar o nível de personagem do usuário de acordo com um dos papéis (Obs: desconsiderar editor de permissões pessoal do último documento).
 - Administrador
 - Orientador
-- Estagiário de Secretaria
+- Colaborador de projeto
 - Estagiário de Direito
 - Colaborador Externo
+- Professor
 
 ## A.2 - Funcionalidades
 
@@ -159,6 +160,8 @@ i. meus casos ativos
 ii. meus casos arquivados
 
 iii. casos cadastrados por mim no plantão
+
+Cada uma dessas opções de exibição reunirá o número de casos de cada tipo: ex. "Meus casos ativos (41)".
 
 ## B.3. Tela individual do caso (com dados e ações)
 
