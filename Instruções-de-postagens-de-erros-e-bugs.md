@@ -12,3 +12,8 @@ Imagens. Use e abuse de capturas de tela, legendas para elas, highlights na capt
 Como postar um erro?
 
 A partir de agora, cada erro deverá ser postados como uma Issue separada, para facilitar o acompanhamento:
+
+![](https://user-images.githubusercontent.com/55855366/110985390-2dda5000-834b-11eb-82d3-d8061da082e7.png)
+
+Depois de clicar em 'New Issue', basta preencher os campos seguindo as instruções acima.
+![](https://user-images.githubusercontent.com/55855366/110985770-99bcb880-834b-11eb-9f63-75a9fdc1b366.png)
