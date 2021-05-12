@@ -1,7 +1,7 @@
 
 | # |  Sumário  |
 | ------------------- | ------------------- |
-| 1 |  [Controle de atendidos e assistidos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#1-controle-de-atendidos-e-assistidos) |
+| 1 |  [Controle de atendidos e assistidos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#1-controle-de-atendidos-e-assistidos) |
 | 2 |  [Orientações jurídicas](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#2-orienta%C3%A7%C3%B5es-jur%C3%ADdicas) |
 | 3 |  [Casos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#3-casos) |
 | 4 |  [Eventos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#4-eventos) |
