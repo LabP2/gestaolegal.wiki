@@ -2,14 +2,14 @@
 | # |  Sumário  |
 | ------------------- | ------------------- |
 | 1 |  [Controle de atendidos e assistidos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#1-controle-de-atendidos-e-assistidos) |
-| 2 |  [Orientações jurídicas](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#2-orienta%C3%A7%C3%B5es-jur%C3%ADdicas) |
-| 3 |  [Casos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#3-casos) |
-| 4 |  [Eventos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#4-eventos) |
-| 5 |  [Controle de notificações](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#5-controle-de-notifica%C3%A7%C3%B5es) |
-| 6 |  [Registro e controle de presença](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#6-registro-e-controle-de-presen%C3%A7a) |
-| 7 |  [Escala do plantão](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#7-escala-do-plant%C3%A3o) |
-| 8 |  [Gestão de usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#8-gest%C3%A3o-de-usu%C3%A1rios) |
-| 9 |  [Gestão de arquivos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema/_edit#9-gest%C3%A3o-de-arquivos) |
+| 2 |  [Orientações jurídicas](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#2-orienta%C3%A7%C3%B5es-jur%C3%ADdicas) |
+| 3 |  [Casos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#3-casos) |
+| 4 |  [Eventos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#4-eventos) |
+| 5 |  [Controle de notificações](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#5-controle-de-notifica%C3%A7%C3%B5es) |
+| 6 |  [Registro e controle de presença](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#6-registro-e-controle-de-presen%C3%A7a) |
+| 7 |  [Escala do plantão](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#7-escala-do-plant%C3%A3o) |
+| 8 |  [Gestão de usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#8-gest%C3%A3o-de-usu%C3%A1rios) |
+| 9 |  [Gestão de arquivos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#9-gest%C3%A3o-de-arquivos) |
 
 ## 1. Controle de atendidos e assistidos
 
