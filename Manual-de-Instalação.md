@@ -1,1 +1,3 @@
-Instruções para instalação do sistema.
+## Instruções para instalação do sistema.
+
+O Gestão Legal deve ser instalado num servidor Linux, preferencialmente Ubuntu Server ou CentOS.
