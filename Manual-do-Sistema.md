@@ -62,7 +62,45 @@
 
 
 ***
-### 3. Casos
+## 3. Casos
+### 3.1 Cadastrar um novo caso 
+1. Na barra lateral, vá em “Casos” e depois em “Cadastrar Novo Caso”
+2. Na página “Novo Caso”, após preencher as informações dos campos “Área do Direito”, "Assistidos" e “Descrição”, clique em “Enviar”
+* Obs.: Ao finalizar o cadastro da página “Novo Caso”, ainda é possível fazer o upload de documentos PDF necessários em “Escolher arquivo”
+
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71521066/118707705-39397400-b7f1-11eb-8dc3-e9b4681f5578.gif)
+
+### 3.2 Editar um caso
+1. Na barra lateral, vá em “Casos” e depois em “Gestão de Casos”
+2. Em seguida, entre os comandos oferecidos para os casos cadastrados, acesse a opção “Editar” para fazer as modificações necessárias
+3. Por fim, após modificar os campos disponíveis na página de edição do caso escolhido, basta salvar as alterações selecionando a opção “Salvar”
+* Obs.: Antes de finalizar as alterações na página de edição de caso, ainda é possível fazer o upload de documentos PDF necessários em “Escolher arquivo”
+
+![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/71521066/118708171-c67cc880-b7f1-11eb-82d2-9e6aff7d6372.gif)
+
+### 3.3 Excluir um caso
+1. Na barra lateral, vá em “Casos” e depois em “Gestão de Casos”
+2. Em seguida, dentre os comandos oferecidos para os casos cadastrados, acesse a opção “Excluir” para deletar o caso desejado
+
+![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/71521066/118708275-e7ddb480-b7f1-11eb-8070-b0579bb8a492.gif)
+
+### 3.4 Deferir/indeferir um caso
+1. Na barra lateral, vá em “Casos” e depois em “Gestão de Casos”
+2. Em seguida, dentre os comandos oferecidos para os casos cadastrados, acesse a opção “Indeferir” ou “Deferir”, de acordo com a necessidade de determinado caso
+3.Ao selecionar e confirmar a opção “Indeferir”, escreva a justificativa referente ao indeferimento do caso no campo disponível
+4. Na hipótese de deferimento de um determinado caso, selecione e confirme a opção “Deferir”
+* Obs.: Diferentemente da opção “Indeferimento”, não é preciso escrever uma justificativa referente ao deferimento. A seleção e confirmação da opção “Deferir” resulta é suficiente para a execução do programa 
+
+![ezgif com-gif-maker (4)](https://user-images.githubusercontent.com/71521066/118708524-3723e500-b7f2-11eb-9aff-2c2ed5c8d8b6.gif)
+
+![ezgif com-gif-maker (5)](https://user-images.githubusercontent.com/71521066/118708633-5589e080-b7f2-11eb-9069-4b0894f5a2ad.gif)
+
+### 3.5 Gerenciar roteiros de casos 
+1. Na barra lateral, vá em “Casos” e depois em “Gerenciar Roteiros”
+2. Em seguida, selecione a “Área do Direito” e insira um link para o roteiro do respectivo campo 
+3. Por fim, selecione a opção “Atualizar” para salvar a adição ou a edição de links de roteiro
+
+![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/71521066/118712602-5f621280-b7f7-11eb-9780-1ab11c0262cd.gif)
 
 ***
 ### 4. Eventos
@@ -71,7 +109,26 @@
 ### 5. Controle de notificações
 
 ***
-### 6. Registro e controle de presença
+## 6. Registro e controle de presença
+### 6.1 Registrar entrada e saída do plantão
+1. Na barra lateral, vá em “Plantão” e depois em “Registro de Presença”
+2. Em seguida, na página “Registro de Presença do Plantão”, selecione o horário que será registrado para a entrada do plantão. Para isso, preencha o campo “Horário” e selecione a opção “Registrar”
+3. Após registrar o horário de entrada, repita o procedimento anterior, ou seja, preencha o campo “Horário” para registrar a saída do plantão e selecione a opção “Registrar” para confirmar a ação.
+
+![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/71521066/118712758-87517600-b7f7-11eb-8423-2a51d0c83830.gif)
+
+### 6.2 Confirmar presença dos colaboradores 
+1. Na barra lateral, vá em “Plantão” e depois em “Confirmar Presença”
+2. Com a nova página aberta, determine um dia no campo “Data” para visualizar o registro de presença pretendido
+3. As informações de uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Presença”
+4. Para cada registro de colaborador, é possível que a presença seja considerada confirmada, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”
+
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/71521066/118735118-27b69300-b816-11eb-9f04-41e33a573d3d.gif)
+
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71521066/118735157-3a30cc80-b816-11eb-993e-6bcb1fc858ef.gif)
+
+### 6.3 Confirmar plantão dos colaboradores
+
 
 ***
 ### 7. Escala do plantão
@@ -80,8 +137,20 @@
 ### 8. Gestão de usuários
 
 ***
-### 9. Gestão de arquivos
+## 9. Gestão de arquivos
+### 9.1. Acessar arquivos
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
+2. Em seguida, clique em “Visualizar”.
 
+### 9.2. Cadastrar arquivos
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Cadastrar arquivo”.
+2. Em seguida, adicione um título ao arquivo e, caso necessário, preencha a caixa de “Descrição” com informações úteis.
+3. Por fim, faça upload do arquivo desejado e clique em “Enviar”.
+
+### 9.3. Editar arquivos
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
+2. Em seguida, clique em “Editar”.
+3. Por fim, edite o arquivo como desejar e, ao final, clique em “Enviar”.
 
 
 
