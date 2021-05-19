@@ -123,8 +123,6 @@
 3. As informações de uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Presença”
 4. Para cada registro de colaborador, é possível que a presença seja considerada confirmada, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/71521066/118735118-27b69300-b816-11eb-9f04-41e33a573d3d.gif)
-
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71521066/118735157-3a30cc80-b816-11eb-993e-6bcb1fc858ef.gif)
 
 ### 6.3 Confirmar plantão dos colaboradores
