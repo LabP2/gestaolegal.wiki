@@ -119,16 +119,16 @@
 ***
 ## 9. Gestão de arquivos
 ### 9.1. Acessar arquivos
-1. Na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
 2. Em seguida, clique em “Visualizar”.
 
 ### 9.2. Cadastrar arquivos
-1. Na barra lateral, vá em “Arquivos” e depois “Cadastrar arquivo”.
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Cadastrar arquivo”.
 2. Em seguida, adicione um título ao arquivo e, caso necessário, preencha a caixa de “Descrição” com informações úteis.
 3. Por fim, faça upload do arquivo desejado e clique em “Enviar”.
 
 ### 9.3. Editar arquivos
-1. Na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
 2. Em seguida, clique em “Editar”.
 3. Por fim, edite o arquivo como desejar e, ao final, clique em “Enviar”.
 
