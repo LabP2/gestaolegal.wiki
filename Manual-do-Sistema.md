@@ -13,6 +13,26 @@
 
 ## 1. Controle de atendidos e assistidos
 
+### 1.1 Cadastrar um atendido
+1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+![gif2](https://user-images.githubusercontent.com/62401923/117515923-062fee80-af6e-11eb-8649-746f81743d2e.gif)
+2.	Em seguida, clique em "Cadastrar Atendido";
+![gif2](https://user-images.githubusercontent.com/62401923/117515949-18119180-af6e-11eb-85ff-33fd908d17e8.gif)
+3.	Após preencher as informações requeridas, clique em “Cadastrar”;
+
+### 1.2 Editar um atendido
+1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+2.	Em seguida, clique em “Editar” na faixa do atendido que deseja alterar;
+3.	Após preencher as informações requeridas, clique em “Salvar alterações”;
+![gif3](https://user-images.githubusercontent.com/62401923/117516110-88201780-af6e-11eb-81ca-ba550efa7ade.gif)
+
+### Tornar um atendido um assistido
+1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+2.	Em seguida, clique em “Tornar Assistido” na faixa do atendido que deseja alterar;
+![gif4](https://user-images.githubusercontent.com/62401923/117516200-d9c8a200-af6e-11eb-8e5e-b1087020b970.gif)
+3.	Após preencher as informações requeridas, clique em “Tornar Assistido”;
+![gif5](https://user-images.githubusercontent.com/62401923/117516201-daf9cf00-af6e-11eb-896f-3d95d68ffb93.gif)
+
 ***
 
 ## 2. Orientações jurídicas
