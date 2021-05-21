@@ -103,7 +103,34 @@
 ![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/71521066/118712602-5f621280-b7f7-11eb-9780-1ab11c0262cd.gif)
 
 ***
-### 4. Eventos
+## 4. Eventos
+### 4.1 Visualizar eventos de um caso
+1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
+2. Em seguida, localize o caso desejado para fazer a visualização. 
+3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso. 
+4. Por fim, clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
+
+### 4.2 Criar eventos
+1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
+2. Em seguida, localize o caso desejado para fazer a visualização. 
+3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso. 
+4. Aperte a opção "Criar evento", localizada na parte superior direita.
+5. Preencha as informações requeridas e aperte em "Enviar". 
+
+### 4.3 Editar eventos
+1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
+2. Em seguida, localize o caso desejado para fazer a visualização. 
+3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso.   
+4. Clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
+5. Selecione o botão "Editar" ao lado do evento que deseja editar.
+6. Após realizar as edições necessárias, aperte em "Enviar".
+
+### 4.4 Excluir eventos
+1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
+2. Em seguida, localize o caso desejado para fazer a visualização. 
+3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso.   
+4. Clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
+5. Selecione o botão "Excluir" ao lado do evento que deseja excluir.
 
 ***
 ### 5. Controle de notificações
