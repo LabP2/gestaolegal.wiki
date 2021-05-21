@@ -125,6 +125,8 @@
 5. Selecione o botão "Editar" ao lado do evento que deseja editar.
 6. Após realizar as edições necessárias, aperte em "Enviar".
 
+![Editar Home - Gestão Legal - Google Chrome 2021-05-05 19-42-03 (1)](https://user-images.githubusercontent.com/71346842/119176354-60868000-ba41-11eb-84e0-e7ba536c1317.gif)
+
 ### 4.4 Excluir eventos
 1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
 2. Em seguida, localize o caso desejado para fazer a visualização. 
