@@ -132,6 +132,8 @@
 4. Clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
 5. Selecione o botão "Excluir" ao lado do evento que deseja excluir.
 
+![Excluir Home - Gestão Legal - Google Chrome 2021-05-05 19-42-41](https://user-images.githubusercontent.com/71346842/119175376-1ea90a00-ba40-11eb-8d75-c8ddfb5108bd.gif)
+
 ***
 ### 5. Controle de notificações
 
