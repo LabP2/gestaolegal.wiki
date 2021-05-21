@@ -110,12 +110,16 @@
 3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso. 
 4. Por fim, clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
 
+![Visualizar Home - Gestão Legal - Google Chrome 2021-05-05 19-38-46 (1)](https://user-images.githubusercontent.com/71346842/119177605-ed7e0900-ba42-11eb-87d3-65f0af5e09d6.gif) 
+
 ### 4.2 Criar eventos
 1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
 2. Em seguida, localize o caso desejado para fazer a visualização. 
 3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso. 
 4. Aperte a opção "Criar evento", localizada na parte superior direita.
 5. Preencha as informações requeridas e aperte em "Enviar". 
+
+![Criar Eventos - Caso 9 - Gestão Legal](https://user-images.githubusercontent.com/71346842/119177458-bc053d80-ba42-11eb-9350-4f2fbf3add14.gif)
 
 ### 4.3 Editar eventos
 1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
