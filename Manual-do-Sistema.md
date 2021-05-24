@@ -175,6 +175,8 @@
 1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
 2. Em seguida, clique em “Visualizar”.
 
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/71464467/119345379-2dc1cf00-bc6f-11eb-9c1a-8fd3f5b89a0d.gif)
+
 ### 9.2. Cadastrar arquivos
 1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Cadastrar arquivo”.
 2. Em seguida, adicione um título ao arquivo e, caso necessário, preencha a caixa de “Descrição” com informações úteis.
@@ -185,6 +187,7 @@
 2. Em seguida, clique em “Editar”.
 3. Por fim, edite o arquivo como desejar e, ao final, clique em “Enviar”.
 
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71464467/119345779-bd677d80-bc6f-11eb-9b78-3681170ac24e.gif)
 
 
 
