@@ -177,10 +177,12 @@
 
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/71464467/119345379-2dc1cf00-bc6f-11eb-9c1a-8fd3f5b89a0d.gif)
 
-### 9.2. Cadastrar arquivos
-1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Cadastrar arquivo”.
+### 9.2. Adicionar arquivos
+1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Adicionar arquivo”.
 2. Em seguida, adicione um título ao arquivo e, caso necessário, preencha a caixa de “Descrição” com informações úteis.
 3. Por fim, faça upload do arquivo desejado e clique em “Enviar”.
+
+![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/71464467/119347569-120bf800-bc72-11eb-8088-c76e6e0c3239.gif)
 
 ### 9.3. Editar arquivos
 1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
