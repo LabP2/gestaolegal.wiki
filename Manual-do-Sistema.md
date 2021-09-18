@@ -178,7 +178,33 @@
 
 
 ***
-### 7. Escala do plantão
+## 7. Escala do plantão
+### 7.1. Configurar abertura do plantão (Abrir novas datas)
+1. Na barra lateral, vá em "Plantão" e depois em "Página do plantão".
+2. Depois, clique em "Configurar abertura".
+3. Na nova janela, dentro de "Duração do Plantão", clique nos dias nos quais haverá "Plantão". Dias selecionados serão marcados de vermelho.
+4. Em seguida, na parte "Abertura do Plantão", selecione o Dia e o Horário a partir dos quais os colaboradores poderão se inscrever para participar dos dias de Plantão.
+5. Por fim, em "Fechamento do Plantão", selecione o Dia e o Horário final para que os colaboradores marquem os dias em que irão participar do Plantão.
+6. Clique em "Salvar" e depois em "Confirmar".
+
+![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/55855366/133891330-cb782231-b41f-4ac3-95e1-745fa3c7739a.gif)
+
+### 7.2. Escolher dias para fazer Plantão
+1. Na barra lateral, vá em "Plantão" e depois em "Página do plantão".
+2. Na nova página "Escala do Plantão" há um calendário mostrando os dias disponíveis. Dias circulados de verde têm vagas disponíveis de plantão, enquanto que os dias circulados de vermelho estão com vagas esgotadas.
+3. Clique em um dos dias circulados de verde para escolher o primeiro dia de plantão, depois em "Selecionar data" e "Confirmar".
+4. Repita o procedimento acima para escolher o segundo dia de plantão, selecionado um dos dias circulados de verde, depois clicando em "Selecionar data" e "Confirmar".
+5. Os dias escolhidos para o plantão irão aparecer na parte "Seus dias de plantão".
+
+![ezgif com-gif-maker (8)](https://user-images.githubusercontent.com/55855366/133891911-71569dd9-837c-417c-bab7-d13ecdc75c8f.gif)
+
+### 7.3. Editar dias escolhidos para o Plantão
+1. Durante o período em que a marcação de datas do Plantão estiver aberta, será possível alterar as datas já escolhidas para participar do Plantão.
+2. Na barra lateral, vá em "Plantão" e depois em "Página do plantão".
+3. Clique em "Editar" e depois em "Confirmar".
+4. Atenção: essa operação apaga os dois dias escolhidos para o Plantão. Não é possível alterar apenas um dos dias escolhidos. Será necessário refazer o procedimento de escolha de datas do Plantão para as duas datas.
+
+![ezgif com-gif-maker (9)](https://user-images.githubusercontent.com/55855366/133892147-cdc70670-3ab6-4e36-adb3-d825fbb62bba.gif)
 
 ***
 ## 8. Gestão de usuários do sistema
