@@ -15,8 +15,10 @@
 
 ### 1.1 Cadastrar um atendido
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+
 ![gif2](https://user-images.githubusercontent.com/62401923/117515923-062fee80-af6e-11eb-8649-746f81743d2e.gif)
 2.	Em seguida, clique em "Cadastrar Atendido";
+
 ![gif2](https://user-images.githubusercontent.com/62401923/117515949-18119180-af6e-11eb-85ff-33fd908d17e8.gif)
 3.	Após preencher as informações requeridas, clique em “Cadastrar”;
 
@@ -24,13 +26,17 @@
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
 2.	Em seguida, clique em “Editar” na faixa do atendido que deseja alterar;
 3.	Após preencher as informações requeridas, clique em “Salvar alterações”;
+
 ![gif3](https://user-images.githubusercontent.com/62401923/117516110-88201780-af6e-11eb-81ca-ba550efa7ade.gif)
 
 ### Tornar um atendido um assistido
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
 2.	Em seguida, clique em “Tornar Assistido” na faixa do atendido que deseja alterar;
+
 ![gif4](https://user-images.githubusercontent.com/62401923/117516200-d9c8a200-af6e-11eb-8e5e-b1087020b970.gif)
+
 3.	Após preencher as informações requeridas, clique em “Tornar Assistido”;
+
 ![gif5](https://user-images.githubusercontent.com/62401923/117516201-daf9cf00-af6e-11eb-896f-3d95d68ffb93.gif)
 
 ***
@@ -167,7 +173,35 @@
 ### 7. Escala do plantão
 
 ***
-### 8. Gestão de usuários
+## 8. Gestão de usuários do sistema
+### 8.1. Cadastrar novo usuário 
+1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
+2. Em seguida, clique em "Cadastrar Usuário".
+3. Preencha todos os campos requeridos e, depois, clique em "Cadastrar".
+
+![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/55855366/133888949-ba5de56d-cfb9-4456-96b3-c0282c615ae1.gif)
+
+### 8.2. Editar usuários
+1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
+2. Escolha o usuário que será editado e, em seguida, clique no botão "Editar".
+3. Após alterar as informações, clique em "Alterar dados" no final da página.
+
+![ezgif com-gif-maker (4)](https://user-images.githubusercontent.com/55855366/133889304-a97da302-c42e-4d27-8966-22aeab48b5df.gif)
+
+### 8.3. Alterar senha de usuário
+1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
+2. Escolha o usuário que terá sua senha alterada e, em seguida, clique no botão "Mudar senha".
+3. Insira a nova senha e depois clique em "Alterar senha".
+
+![ezgif com-gif-maker (5)](https://user-images.githubusercontent.com/55855366/133889549-43f451cd-03ed-4fe0-80f1-45a47ba14cc6.gif)
+
+
+### 8.5. Excluir usuários
+1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
+2. Escolha o usuário que será excluido e, em seguida, clique no botão "Excluir" e depois confirme.
+3. Atenção: os usuários da plataforma são desativados ao invés de excluídos.
+
+![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/55855366/133889139-2d5b612d-7513-475d-b0ca-43c8d25ef8ac.gif)
 
 ***
 ## 9. Gestão de arquivos
