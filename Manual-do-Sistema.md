@@ -159,14 +159,22 @@
 ![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/71521066/118712758-87517600-b7f7-11eb-8423-2a51d0c83830.gif)
 
 ### 6.2 Confirmar presença dos colaboradores 
-1. Na barra lateral, vá em “Plantão” e depois em “Confirmar Presença”
-2. Com a nova página aberta, determine um dia no campo “Data” para visualizar o registro de presença pretendido
-3. As informações de uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Presença”
-4. Para cada registro de colaborador, é possível que a presença seja considerada confirmada, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”
+1. A página de Confirmar Presença separa a presença em "Presença" (presença diária na assistência) e "Plantão" (presença especial em dias de atendimento ao público). As informações abaixo se referem a confirmação de "Presença".
+1. Na barra lateral, vá em “Plantão” e depois em “Confirmar Presença”.
+2. Com a nova página aberta, determine um dia no campo “Data” para visualizar o registro de presença pretendido.
+3. As informações de uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Presença”.
+4. Para cada registro de colaborador, é possível que a presença seja considerada confirmada, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”.
 
 ![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71521066/118735157-3a30cc80-b816-11eb-993e-6bcb1fc858ef.gif)
 
 ### 6.3 Confirmar plantão dos colaboradores
+1. A página de Confirmar Presença separa a presença em "Presença" (presença diária na assistência) e "Plantão" (presença especial em dias de atendimento ao público). As informações abaixo se referem a confirmação de "Plantão".
+2. Na barra lateral, vá em “Plantão” e depois em “Confirmar Presença”.
+3. Com a nova página aberta, determine um dia no campo “Data” para visualizar o registro de plantão pretendido.
+4. As informações do plantão referentes a uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Plantão”.
+5. Para cada registro de colaborador, é possível que o plantão seja considerado confirmado, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”.
+
+![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/55855366/133890205-0b63e7e1-ab59-4d1f-82c7-72e0364ddfc1.gif)
 
 
 ***
