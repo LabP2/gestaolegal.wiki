@@ -12,31 +12,28 @@
 | 9 |  [Gestão de arquivos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#9-gest%C3%A3o-de-arquivos) |
 
 ## 1. Controle de atendidos e assistidos
-
 ### 1.1 Cadastrar um atendido
-1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
-2.	Em seguida, clique em "Cadastrar Atendido";
-3.	Após preencher as informações requeridas, clique em “Cadastrar”;
+1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+2. Em seguida, clique em "Cadastrar Atendido";
+3. Após preencher as informações requeridas, clique em “Cadastrar”;
 
-
+![ezgif-6-1757d50c1488](https://user-images.githubusercontent.com/86381837/133911879-acaf19bb-07a1-4c7b-b795-88a90641592e.gif)
 
 ### 1.2 Editar um atendido
-1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
-2.	Em seguida, clique em “Editar” na faixa do atendido que deseja alterar;
-3.	Após preencher as informações requeridas, clique em “Salvar alterações”;
+1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+2. Em seguida, clique em “Editar” na faixa do atendido que deseja alterar;
+3. Após preencher as informações requeridas, clique em “Salvar alterações”;
 
-![gif3](https://user-images.githubusercontent.com/62401923/117516110-88201780-af6e-11eb-81ca-ba550efa7ade.gif)
+![ezgif-6-0cd7a9e68784](https://user-images.githubusercontent.com/86381837/133911833-3ce6ac09-953b-4210-9c4e-3899860f32b3.gif)
 
-### Tornar um atendido um assistido
+### 1.3 Tornar um atendido um assistido
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
 2.	Em seguida, clique em “Tornar Assistido” na faixa do atendido que deseja alterar;
 3.	Após preencher as informações requeridas, clique em “Tornar Assistido”;
 
 ![ezgif-6-a64929f53c70](https://user-images.githubusercontent.com/86381837/133911752-bcd3f8f8-72c6-4ef7-8c15-bc3fb2cd4b95.gif)
 
-
 ***
-
 ## 2. Orientações jurídicas
 ### 2.1 Cadastrar orientação jurídica
 1. Na barra lateral, vá em "Plantão" e depois em "Orientações Jurídicas";
@@ -45,7 +42,6 @@
 4. Por fim, basta (1) digitar o nome do atendido que será associado à Orientação; (2) clicar em "Associar à Orientação Jurídica", e sua Orientação estará criada. Não há botão de salvar, então uma vez clicado em "Associar à Orientação Jurídica" você pode clicar em (3) sair, para sair da página.
 
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/55855366/117082128-cb347d80-ad17-11eb-8003-8e06b4a9c21f.gif)
-
 
 ### 2.2 Editar orientação jurídica
 1. Na barra lateral, vá em "Plantão" e depois em "Orientações Jurídicas";
