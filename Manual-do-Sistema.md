@@ -15,12 +15,10 @@
 
 ### 1.1 Cadastrar um atendido
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
-
-![gif2](https://user-images.githubusercontent.com/62401923/117515923-062fee80-af6e-11eb-8649-746f81743d2e.gif)
 2.	Em seguida, clique em "Cadastrar Atendido";
-
-![gif2](https://user-images.githubusercontent.com/62401923/117515949-18119180-af6e-11eb-85ff-33fd908d17e8.gif)
 3.	Após preencher as informações requeridas, clique em “Cadastrar”;
+
+
 
 ### 1.2 Editar um atendido
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
@@ -32,12 +30,10 @@
 ### Tornar um atendido um assistido
 1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
 2.	Em seguida, clique em “Tornar Assistido” na faixa do atendido que deseja alterar;
-
-![gif4](https://user-images.githubusercontent.com/62401923/117516200-d9c8a200-af6e-11eb-8e5e-b1087020b970.gif)
-
 3.	Após preencher as informações requeridas, clique em “Tornar Assistido”;
 
-![gif5](https://user-images.githubusercontent.com/62401923/117516201-daf9cf00-af6e-11eb-896f-3d95d68ffb93.gif)
+![ezgif-6-a64929f53c70](https://user-images.githubusercontent.com/86381837/133911752-bcd3f8f8-72c6-4ef7-8c15-bc3fb2cd4b95.gif)
+
 
 ***
 
