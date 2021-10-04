@@ -20,27 +20,31 @@ A maneira mais simples (e recomendada) de deployment da aplicação é por meio 
 
 A primeira coisa a se fazer é instalar o Docker e o Docker Compose. Para tanto, na raiz do repositório você pode encontrar o script:
 
-`install_docker_docker_compose.sh`
+```
+install_docker_docker_compose.sh
+```
 
 Antes de executá-lo, certifique-se de que o arquivo está com permissão para execução
 
-`chmod +x install_docker_docker_compose.sh`
+```
+chmod +x install_docker_docker_compose.sh
+```
 
 Para executá-lo você deve ter permissões de super usuário (sudo):
 
-`sudo ./install_docker_docker_compose.sh`
+```
+sudo ./install_docker_docker_compose.sh
+```
 
 O script irá adicionar os repositórios do docker e realizar sua instalação. Em seguida, irá baixar o docker compose e também realizar a instalação.
 
 Para testar se a instalação foi bem sucedida, teste na linha de comando:
 
 ```
-
 $ docker --vesion
 > Docker version 20.10.8, build 3967b7d
 $ docker-compose --version
 > docker-compose version 1.29.2, build 5becea4c
-
 ```
 
 
