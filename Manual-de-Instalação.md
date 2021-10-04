@@ -47,5 +47,41 @@ $ docker-compose --version
 > docker-compose version 1.29.2, build 5becea4c
 ```
 
+Existem alguns arquivos que controlam o deployment com docker:
+
+```
+docker-compose.yml
+docker-compose.test.yml
+docker-compose.prod.yml
+docker-compose.override.yml
+```
+
+Esses arquivos permitem a criação dos conteiners da aplicação (app_gl), do banco de dados (db_gl) e do [Adminer](https://www.adminer.org/), que é um gerenciador de bancos de dados online em PHP, que permite acesso ao banco da aplicação.
+
+Também é fornecido um arquivo [Make](https://www.gnu.org/software/make/) para conveniência, que executa de maneira mais simples os necessários comandos do docker-compose:
+
+```
+$ make run
+```
+
+```
+$ make run_production
+```
+
+```
+$ make run_test
+```
+
+```
+$ make stop
+```
+
+```
+$ make stop_test
+```
+
+```
+$ make stop_all
+```
 
 
