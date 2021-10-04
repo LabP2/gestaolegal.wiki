@@ -27,13 +27,13 @@ install_docker_docker_compose.sh
 Antes de executá-lo, certifique-se de que o arquivo está com permissão para execução
 
 ```
-chmod +x install_docker_docker_compose.sh
+$ chmod +x install_docker_docker_compose.sh
 ```
 
 Para executá-lo você deve ter permissões de super usuário (sudo):
 
 ```
-sudo ./install_docker_docker_compose.sh
+$ sudo ./install_docker_docker_compose.sh
 ```
 
 O script irá adicionar os repositórios do docker e realizar sua instalação. Em seguida, irá baixar o docker compose e também realizar a instalação.
@@ -41,7 +41,7 @@ O script irá adicionar os repositórios do docker e realizar sua instalação. 
 Para testar se a instalação foi bem sucedida, teste na linha de comando:
 
 ```
-$ docker --vesion
+$ docker --version
 > Docker version 20.10.8, build 3967b7d
 $ docker-compose --version
 > docker-compose version 1.29.2, build 5becea4c
