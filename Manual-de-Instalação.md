@@ -51,7 +51,6 @@ Existem alguns arquivos que controlam o deployment com docker:
 
 ```
 docker-compose.yml
-docker-compose.test.yml
 docker-compose.prod.yml
 docker-compose.override.yml
 ```
@@ -63,25 +62,19 @@ Também é fornecido um arquivo [Make](https://www.gnu.org/software/make/) para 
 ```
 $ make run
 ```
+Executa em modo de desenvolvimento ([Flask - Configuration Handling](https://flask.palletsprojects.com/en/2.0.x/config/)) com flask_env=development.
+
+O comando de execução é flask run.
 
 ```
 $ make run_production
 ```
+Executa em modo de produção, com flask_env=production.
 
-```
-$ make run_test
-```
+O comando de execução é com o [Gunicorn](https://gunicorn.org/).
 
 ```
 $ make stop
 ```
-
-```
-$ make stop_test
-```
-
-```
-$ make stop_all
-```
-
+Para todos os conteiners.
 
