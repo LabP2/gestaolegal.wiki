@@ -2,7 +2,7 @@ O Gestão Legal foi desenvolvido principalmente em [Python](https://www.python.o
 
 Utiliza como banco de dados o MySQL.
 
-Para deployment do sistema, foram desenvolvidos conteiners em [Docker](https://www.docker.com/).
+Para deployment do sistema, foram desenvolvidos conteiners em [Docker](https://www.docker.com/) e [Docker Compose](https://docs.docker.com/compose/).
 
 ## Instruções para instalação do servidor sistema.
 
@@ -18,5 +18,5 @@ Como o sistema se utiliza de conteiners Docker para deployment, ele pode ser exe
 
 A maneira mais simples (e recomendada) de deployment da aplicação é por meio de conteineres Docker.
 
-A primeira coisa a se fazer é instalar o docker em si.
+A primeira coisa a se fazer é instalar o Docker em si.
 
