@@ -78,3 +78,9 @@ $ make stop
 ```
 Para todos os conteiners.
 
+
+## Criando o usuário administrador
+```
+$ flask create-admin nome email senha
+```
+
