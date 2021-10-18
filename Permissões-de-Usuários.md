@@ -65,7 +65,7 @@
 | Associar caso a orientador                                                 | S          | S                  | N                            | N                                               | N              | S      |
 | Associar caso a estagiário                                                 | S          | S                  | N                            | N                                               | N              | S      |
 | Associar caso a colaborador externo                                        | S          | S                  | N                            | N                                               | N                  | S      |
-| Associar caso a área                                                       | S          | S                  | N                            | S                                                   | S                  | S      |
+| Associar caso a área                                                       | S          | S                  | N                            | S                                                   | N                 | S      |
 | Alterar a área do caso                                                     | S          | S                  | N                            | N                                               | N              | S      |
 | Editar caso (relatório)                                                    | S          | S                  | N                            | N                                               | N              | S      |
 | Excluir caso                                                               | S          | N              | N                            | N                                               | N              | N  |
