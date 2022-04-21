@@ -2,7 +2,7 @@
 
 _Índice_
 
-_1) Definição _
+_1) Definição_
 
 _2) Procedimentos_
 
@@ -10,6 +10,7 @@ _3) Observações_
 
 
 **1) Definição**
+
 O cadastro de usuários no Gestão Legal permite que todos os contribuidores da DAJ sejam registrados em um só lugar, de forma objetiva e fácil.
 
 **2) Procedimentos**
