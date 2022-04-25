@@ -19,7 +19,7 @@ O Cadastro de Usuário no Gestão Legal é a operação que permite o registro d
 
 ![Captura de Tela (19)_LI](https://user-images.githubusercontent.com/71346842/164497928-63acce67-e436-4ee9-a854-b247de7ee6df.jpg)
 
-2.3) Preencha todos os campos referentes a dados de acesso ao sistema, dados pessoais, endereço, documentos e certificado de atuação DAJ, quando aplicável.
+2.3) Preencha todos os campos referentes a Dados de Acesso ao Sistema, Dados Pessoais, Endereço, Documentos e Certificado de Atuação DAJ, quando aplicável.
  
 ![Captura de Tela (20)](https://user-images.githubusercontent.com/71346842/164491842-46d112d2-846e-4e22-a4b3-4265c4c679de.png)
 
