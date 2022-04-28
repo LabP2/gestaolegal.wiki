@@ -78,6 +78,11 @@ $ make stop
 ```
 Para todos os conteiners.
 
+## Criando o banco de dados
+
+```
+$ docker exec -ti app_gl bash
+```
 
 ## Criando o usuário administrador
 ```
