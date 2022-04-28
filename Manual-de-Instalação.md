@@ -84,6 +84,20 @@ Para todos os conteiners.
 $ docker exec -ti app_gl bash
 ```
 
+
+```
+$ flask db init
+$ flask db migrate
+$ flask db upgrade
+```
+Atenção:
+* Deleção da pasta de migrations pode ser necessária
+* Deleção de registro na tabela alembic_version pode ser necessária
+
+```
+ERROR: for db_gl  Cannot start service db_gl: invalid mount config for type "bind": bind source path does not exist: /opt/docker_volumes/mysql_data
+```
+
 ## Criando o usuário administrador
 ```
 $ flask create-admin nome email senha
