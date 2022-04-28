@@ -99,7 +99,9 @@ ERROR: for db_gl  Cannot start service db_gl: invalid mount config for type "bin
 ```
 
 ## Criando o usuário administrador
+Este comando também deve ser executado a partir do conteiner.
+
 ```
-$ flask create-admin nome email senha
+$ flask create-admin [nome] [email] [senha]
 ```
 
