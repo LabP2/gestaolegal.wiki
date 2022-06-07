@@ -37,3 +37,5 @@ O Cadastro de Usuário no Gestão Legal é a operação que permite o registro d
 ![Captura de Tela (23)](https://user-images.githubusercontent.com/71346842/164497365-89b08abf-6e1f-4520-b627-90e6024185d9.png) 
 
 3.2) Para cadastrar os usuários com maior detalhamento, é recomendado preencher os campos complementares (sem marcação com asteriscos vermelhos).
+
+# **[Tutorial piloto: Cadastro de Usuário]**
