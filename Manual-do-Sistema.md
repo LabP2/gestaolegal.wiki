@@ -13,7 +13,7 @@
 
 ## 1. Controle de atendidos e assistidos
 ### 1.1 Cadastrar um atendido
-1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistidos";
 2. Em seguida, clique em "Cadastrar Atendido";
 3. Após preencher as informações requeridas, clique em “Cadastrar”;
 
