@@ -1,15 +1,16 @@
 ## Apresentação e justificativa
-O Projeto Gestão Legal UFMG tem como objetivo capacitar os alunos de graduação em sistemas gerenciais de informação, estudando técnicas de gestão aplicadas ao Direito. Diante do ambiente de tecnologia e inovação vivido atualmente, o foco do projeto é formar profissionais capazes de atuar e entender o novo mercado jurídico que requer novas habilidades de gerenciamento informacionais.
+O Projeto Gestão Legal UFMG tem como objetivo capacitar os alunos de graduação em sistemas gerenciais de informação, estudando técnicas de gestão aplicadas ao Direito e o desenvolvimento de softwares jurídicos. Diante do ambiente de tecnologia e inovação vivido atualmente, o foco do projeto é formar profissionais capazes de atuar e entender o novo mercado jurídico que requer novas habilidades de gerenciamento informacionais.
 
 A presença de softwares, sistemas de informação computadorizados e o uso de técnicas de algoritmos e inteligência artificial é uma realidade não apenas no âmbito jurídico, mas em todo o mercado de trabalho. Com esses adventos, diversas atividades antes realizadas por profissionais têm sido automatizadas e otimizadas, uma vez que passaram a ser executadas por máquinas em menos tempo e, muitas vezes, com menos falhas.
 
-Sob esta perspectiva, o projeto de extensão visa atuar em parceria com Núcleos de Prática Jurídica das Faculdades de Direito. Assim, será realizado um estudo que inclui acompanhar os fluxos e rotinas de trabalho de um núcleo de assistência judiciária; mapear os sistemas de infraestrutura legada, bem como sua atualização e manutenção; propor soluções em gestão de procedimentos; e capacitar alunos de graduação em sistemas gerenciais de informação adaptados a questões jurídicas.
+Sob esta perspectiva, o projeto de extensão atua em parceria com Núcleos de Prática Jurídica das Faculdades de Direito. Realiza estudos que incluem acompanhar os fluxos e rotinas de trabalho de um núcleo de assistência judiciária; mapear os sistemas de infraestrutura legada, bem como sua atualização e manutenção; propor soluções em gestão de procedimentos; e capacitar alunos de graduação em sistemas gerenciais de informação adaptados a questões jurídicas.
 
 ## Objetivos gerais
 Desenvolver um conjunto de habilidades e competências em operadores do Direito para as novas demandas organizacionais do mercado jurídico. Os objetivos do projeto são voltados para capacitação dos alunos de graduação em sistemas gerenciais de informação computadorizados concomitantemente ao aperfeiçoamento da sistematização do trabalho prestado pelos Núcleos de Prática Jurídica à toda sociedade.
 
 ## Objetivos específicos
 Capacitar alunos de graduação do direito em sistemas gerenciais de informação;
+Desenvolvimento de softwares de gestão jurídica;
 Estudar técnicas de gestão;
 Estudar capacitação de pessoas no mercado jurídico;
 Analisar no plano concreto os procedimentos, as pessoas e sistemas envolvidos nos Núcleos de Prática Jurídica;
