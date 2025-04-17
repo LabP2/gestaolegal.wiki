@@ -42,7 +42,7 @@ Para testar se a instalação foi bem sucedida, teste na linha de comando:
 
 ```
 $ docker --version
-> Docker version 20.10.8, build 3967b7d
+> Docker version 28.1.0, build 4d8c241
 $ docker-compose --version
 > docker-compose version 1.29.2, build 5becea4c
 ```
