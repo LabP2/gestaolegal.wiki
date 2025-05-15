@@ -15,12 +15,12 @@
 ### 1.1 Cadastrar um atendido
 1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistidos";
 2. Em seguida, clique em "Cadastrar Atendido";
-3. Após preencher as informações requeridas, clique em “Cadastrar”;
+3. Após preencher as informações requeridas, clique em “Cadastrar”; Atenção: não clicar em "Cadastrar e incluir na fila de atendimento".
 
 ![ezgif-6-1757d50c1488](https://user-images.githubusercontent.com/86381837/133911879-acaf19bb-07a1-4c7b-b795-88a90641592e.gif)
 
 ### 1.2 Editar um atendido
-1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
+1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistidos";
 2. Em seguida, clique em “Editar” na faixa do atendido que deseja alterar;
 3. Após preencher as informações requeridas, clique em “Salvar alterações”;
 
