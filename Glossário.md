@@ -3,11 +3,11 @@
 > planilhas e livros físicos —, com o que se desejava automatizar. É registro
 > histórico de requisitos, não descrição do sistema atual: parte dos itens
 > marcados como "desejável" já foi absorvida pelo Gestão Legal (o questionário
-> socioeconômico virou o [cadastro de assistido](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#23-tornar-um-atendido-em-assistido),
+> socioeconômico virou o [cadastro de assistido](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#user-content-23-tornar-um-atendido-em-assistido),
 > a consulta de status por área virou os
-> [links de roteiro](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#66-links-de-roteiro),
+> [links de roteiro](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#user-content-66-links-de-roteiro),
 > e os avisos aos estagiários viraram as
-> [notificações](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#9-notificações)).
+> [notificações](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#user-content-9-notificações)).
 > Para o vocabulário em uso, veja [Papéis](https://github.com/gestaolegalufmg/gestaolegal/wiki/Papéis).
 
 # Artefatos de Dados

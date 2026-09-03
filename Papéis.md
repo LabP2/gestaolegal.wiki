@@ -7,7 +7,7 @@ demais), com o que cada um pode fazer, estão em
 
 ## Senha de atendimento
 Ficha numérica que indica a posição do atendido na fila. É gerada pelo sistema,
-na [fila de atendimento](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#3-fila-de-atendimento), em três tipos:
+na [fila de atendimento](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#user-content-3-fila-de-atendimento), em três tipos:
 
 - **Normal** — público em geral;
 - **Prioridade** — pessoas com deficiência, idosos até 80 anos, gestantes, lactantes, pessoas com crianças de colo e obesos, na forma da lei 10.048/00;

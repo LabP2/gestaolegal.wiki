@@ -4,25 +4,25 @@ Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.co
 
 | # | Sumário |
 |---|---|
-| 1 | [Primeiros passos](#1-primeiros-passos) |
-| 2 | [Atendidos e assistidos](#2-atendidos-e-assistidos) |
-| 3 | [Fila de atendimento](#3-fila-de-atendimento) |
-| 4 | [Orientações jurídicas](#4-orientações-jurídicas) |
-| 5 | [Assistências judiciárias](#5-assistências-judiciárias) |
-| 6 | [Casos](#6-casos) |
-| 7 | [Eventos](#7-eventos) |
-| 8 | [Lembretes e histórico](#8-lembretes-e-histórico) |
-| 9 | [Notificações](#9-notificações) |
-| 10 | [Plantão](#10-plantão) |
-| 11 | [Arquivos](#11-arquivos) |
-| 12 | [Relatórios](#12-relatórios) |
-| 13 | [Usuários](#13-usuários) |
+| 1 | [Primeiros passos](#user-content-1-primeiros-passos) |
+| 2 | [Atendidos e assistidos](#user-content-2-atendidos-e-assistidos) |
+| 3 | [Fila de atendimento](#user-content-3-fila-de-atendimento) |
+| 4 | [Orientações jurídicas](#user-content-4-orientações-jurídicas) |
+| 5 | [Assistências judiciárias](#user-content-5-assistências-judiciárias) |
+| 6 | [Casos](#user-content-6-casos) |
+| 7 | [Eventos](#user-content-7-eventos) |
+| 8 | [Lembretes e histórico](#user-content-8-lembretes-e-histórico) |
+| 9 | [Notificações](#user-content-9-notificações) |
+| 10 | [Plantão](#user-content-10-plantão) |
+| 11 | [Arquivos](#user-content-11-arquivos) |
+| 12 | [Relatórios](#user-content-12-relatórios) |
+| 13 | [Usuários](#user-content-13-usuários) |
 
 ## 1. Primeiros passos
 
 ### 1.1 Entrar no sistema
 
-Informe o e-mail cadastrado e a senha. Se a instalação for nova e ainda não existir nenhum usuário, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação#4-primeiro-acesso).
+Informe o e-mail cadastrado e a senha. Se a instalação for nova e ainda não existir nenhum usuário, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação#user-content-4-primeiro-acesso).
 
 ![Tela de entrada](images/login.png)
 

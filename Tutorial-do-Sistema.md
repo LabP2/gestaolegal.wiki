@@ -2,9 +2,9 @@ Tutoriais passo a passo das operações mais frequentes, atualizados para a **ve
 
 | # | Tutorial |
 |---|---|
-| 1 | [Cadastro de usuário](#1-cadastro-de-usuário) |
-| 2 | [Cadastro de atendido durante o plantão](#2-cadastro-de-atendido-durante-o-plantão) |
-| 3 | [Recuperação da própria senha](#3-recuperação-da-própria-senha) |
+| 1 | [Cadastro de usuário](#user-content-1-cadastro-de-usuário) |
+| 2 | [Cadastro de atendido durante o plantão](#user-content-2-cadastro-de-atendido-durante-o-plantão) |
+| 3 | [Recuperação da própria senha](#user-content-3-recuperação-da-própria-senha) |
 
 ## 1. Cadastro de usuário
 

@@ -4,14 +4,14 @@ O Gestão Legal é composto por duas partes: uma **API** em [Python](https://www
 
 ## Sumário
 
-1. [Requisitos](#1-requisitos)
-2. [Instalação](#2-instalação)
-3. [Variáveis de ambiente](#3-variáveis-de-ambiente)
-4. [Primeiro acesso](#4-primeiro-acesso)
-5. [Envio de e-mail](#5-envio-de-e-mail)
-6. [Operação do dia a dia](#6-operação-do-dia-a-dia)
-7. [Ambiente de desenvolvimento](#7-ambiente-de-desenvolvimento)
-8. [Solução de problemas](#8-solução-de-problemas)
+1. [Requisitos](#user-content-1-requisitos)
+2. [Instalação](#user-content-2-instalação)
+3. [Variáveis de ambiente](#user-content-3-variáveis-de-ambiente)
+4. [Primeiro acesso](#user-content-4-primeiro-acesso)
+5. [Envio de e-mail](#user-content-5-envio-de-e-mail)
+6. [Operação do dia a dia](#user-content-6-operação-do-dia-a-dia)
+7. [Ambiente de desenvolvimento](#user-content-7-ambiente-de-desenvolvimento)
+8. [Solução de problemas](#user-content-8-solução-de-problemas)
 
 ## 1. Requisitos
 
