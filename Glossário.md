@@ -1,3 +1,15 @@
+> **Sobre esta página.** Levantamento feito pelo Projeto Diagnóstico dos
+> artefatos usados pela DAJ **fora** do sistema — formulários do Google,
+> planilhas e livros físicos —, com o que se desejava automatizar. É registro
+> histórico de requisitos, não descrição do sistema atual: parte dos itens
+> marcados como "desejável" já foi absorvida pelo Gestão Legal (o questionário
+> socioeconômico virou o [cadastro de assistido](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#23-tornar-um-atendido-em-assistido),
+> a consulta de status por área virou os
+> [links de roteiro](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#66-links-de-roteiro),
+> e os avisos aos estagiários viraram as
+> [notificações](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#9-notificações)).
+> Para o vocabulário em uso, veja [Papéis](https://github.com/gestaolegalufmg/gestaolegal/wiki/Papéis).
+
 # Artefatos de Dados
 
 ## Formulários
@@ -29,7 +41,7 @@ Link: https://docs.google.com/forms/d/e/1FAIpQLSfvELUUwYxAFg3gdLZ-_vTppDDhEtxB2q
 - Campos: Vide link
 
 - Relatórios: Existente: Temos relatórios referentes aos anos de 2016, 2017, 2018 e 2019.
-Desejável: **(i)** Que esse lançamento seja automaticamente vinculado ao caso cadastrado no MinhaDAJ. **(ii)** Que o lançamento seja mais organizado e seguro pois envolve dados muito sensíveis.
+Desejável: **(i)** Que esse lançamento seja automaticamente vinculado ao caso cadastrado no Gestão Legal. **(ii)** Que o lançamento seja mais organizado e seguro pois envolve dados muito sensíveis.
 
 ## Planilhas
 ### Planilha de Status de Anotação de casos

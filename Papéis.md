@@ -1,13 +1,22 @@
+Vocabulário da organização do plantão da DAJ e de quem trabalha nele. Os
+**papéis do sistema** (Administrador, Orientador, Estagiário de Direito e os
+demais), com o que cada um pode fazer, estão em
+[Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários).
+
 # Atendimento do Plantão
 
-## Senha de atendimento sem prioridade
-Ficha numérica entregue aos atendidos pelo Estagiário do Plantão ou recolhidas pelos atendidos no balcão, que indica a posição do atendido na fila para atendimento. Essa ficha tem cor azul. 
+## Senha de atendimento
+Ficha numérica que indica a posição do atendido na fila. É gerada pelo sistema,
+na [fila de atendimento](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#3-fila-de-atendimento), em três tipos:
 
-## Senha de atendimento com prioridade
-Ficha numérica entregue pelo Estagiário do Plantão aos atendidos qualificados como prioritários pela lei 10.048/00 (pessoas com deficiência, idosos com idade superior a 60 anos, gestantes, lactantes, pessoas com crianças de colo e obesos) ou recolhidos por atendidos que se qualifiquem dessa forma, no balcão, que indica a posição do atendido na fila para atendimento preferencial. Essa ficha tem cor vermelha. 
+- **Normal** — público em geral;
+- **Prioridade** — pessoas com deficiência, idosos até 80 anos, gestantes, lactantes, pessoas com crianças de colo e obesos, na forma da lei 10.048/00;
+- **Super Prioridade** — idosos acima de 80 anos.
+
+A fila chama primeiro as super prioridades e, em caso de empate, quem chegou antes.
 
 ## Caso
-Demanda, judicial ou extrajudicial, de consultoria, postulação judicial ou encaminhamento para métodos autônomos de resolução de conflitos, a ser conduzida pela DAJ, anotada no sistema MinhaDAJ. 
+Demanda, judicial ou extrajudicial, de consultoria, postulação judicial ou encaminhamento para métodos autônomos de resolução de conflitos, a ser conduzida pela DAJ, anotada no sistema Gestão Legal. 
 
 ## Assistido
 Pessoa que já tem seu caso anotado pela DAJ.
@@ -16,19 +25,19 @@ Pessoa que já tem seu caso anotado pela DAJ.
 Pessoa que é atendida no plantão mas ainda não tem seu caso anotado pela DAJ.
 
 ## Anotação do caso 
-Cadastro do caso no sistema MinhaDAJ feito pelo Estagiário de Direito. 
+Cadastro do caso no sistema Gestão Legal feito pelo Estagiário de Direito. 
 
 ## Atendentes
 Estagiários de Direito, Estagiários de Secretaria, Estagiários da Clínica de Direitos Humanos, Estagiários da Psicologia e Orientadores.
 
 ## Chefe de Secretaria
-Servidor Administrativo Responsável por: administrar o sistema "MinhaDAJ", distribuir de casos entre estagiários de direito e orientadores, etc.
+Servidor Administrativo Responsável por: administrar o sistema Gestão Legal, distribuir de casos entre estagiários de direito e orientadores, etc.
 
 ## Estagiário da Clínica de Direitos Humanos
 Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos em que houver violação de Direitos Humanos.
 
 ## Estagiário de Direito
-Responsável por: realizar o atendimento jurídico ao público no Plantão da DAJ e, se for o caso, cadastrar o caso no sistema MinhaDAJ.
+Responsável por: realizar o atendimento jurídico ao público no Plantão da DAJ e, se for o caso, cadastrar o caso no sistema Gestão Legal.
 
 ## Estagiário da Psicologia
 Responsável por: realizar o atendimento em conjunto com o Estagiário de Direito nos casos envolvendo direito de família, saúde mental e violência contra a mulher e criança.

@@ -1,263 +1,355 @@
+Manual de uso do Gestão Legal, atualizado para a **versão 3.0** em 03/09/2026. As telas mostradas aqui são as do sistema em uso; se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
-| # |  Sumário  |
-| ------------------- | ------------------- |
-| 1 |  [Controle de atendidos e assistidos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#1-controle-de-atendidos-e-assistidos) |
-| 2 |  [Orientações jurídicas](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#2-orienta%C3%A7%C3%B5es-jur%C3%ADdicas) |
-| 3 |  [Casos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#3-casos) |
-| 4 |  [Eventos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#4-eventos) |
-| 5 |  [Controle de notificações](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#5-controle-de-notifica%C3%A7%C3%B5es) |
-| 6 |  [Registro e controle de presença](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#6-registro-e-controle-de-presen%C3%A7a) |
-| 7 |  [Escala do plantão](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#7-escala-do-plant%C3%A3o) |
-| 8 |  [Gestão de usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#8-gest%C3%A3o-de-usu%C3%A1rios-do-sistema) |
-| 9 |  [Gestão de arquivos](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#9-gest%C3%A3o-de-arquivos) |
+Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
 
-## 1. Controle de atendidos e assistidos
-### 1.1 Cadastrar um atendido
-1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistidos";
-2. Em seguida, clique em "Cadastrar Atendido";
-3. Após preencher as informações requeridas, clique em “Cadastrar”; Atenção: não clicar em "Cadastrar e incluir na fila de atendimento".
+| # | Sumário |
+|---|---|
+| 1 | [Primeiros passos](#1-primeiros-passos) |
+| 2 | [Atendidos e assistidos](#2-atendidos-e-assistidos) |
+| 3 | [Fila de atendimento](#3-fila-de-atendimento) |
+| 4 | [Orientações jurídicas](#4-orientações-jurídicas) |
+| 5 | [Assistências judiciárias](#5-assistências-judiciárias) |
+| 6 | [Casos](#6-casos) |
+| 7 | [Eventos](#7-eventos) |
+| 8 | [Lembretes e histórico](#8-lembretes-e-histórico) |
+| 9 | [Notificações](#9-notificações) |
+| 10 | [Plantão](#10-plantão) |
+| 11 | [Arquivos](#11-arquivos) |
+| 12 | [Relatórios](#12-relatórios) |
+| 13 | [Usuários](#13-usuários) |
 
-![ezgif-6-1757d50c1488](https://user-images.githubusercontent.com/86381837/133911879-acaf19bb-07a1-4c7b-b795-88a90641592e.gif)
+## 1. Primeiros passos
 
-### 1.2 Editar um atendido
-1. Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistidos";
-2. Em seguida, clique em “Editar” na faixa do atendido que deseja alterar;
-3. Após preencher as informações requeridas, clique em “Salvar alterações”;
+### 1.1 Entrar no sistema
 
-![ezgif-6-0cd7a9e68784](https://user-images.githubusercontent.com/86381837/133911833-3ce6ac09-953b-4210-9c4e-3899860f32b3.gif)
+Informe o e-mail cadastrado e a senha. Se a instalação for nova e ainda não existir nenhum usuário, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação#4-primeiro-acesso).
 
-### 1.3 Tornar um atendido um assistido
-1.	Na barra lateral, vá em "Plantão" e depois em "Atendidos e Assistido";
-2.	Em seguida, clique em “Tornar Assistido” na faixa do atendido que deseja alterar;
-3.	Após preencher as informações requeridas, clique em “Tornar Assistido”;
+![Tela de entrada](images/login.png)
 
-![ezgif-6-a64929f53c70](https://user-images.githubusercontent.com/86381837/133911752-bcd3f8f8-72c6-4ef7-8c15-bc3fb2cd4b95.gif)
+### 1.2 Esqueci minha senha
 
-***
-## 2. Orientações jurídicas
-### 2.1 Cadastrar orientação jurídica
-1. Na barra lateral, vá em "Plantão" e depois em "Orientações Jurídicas";
-2. Em seguida, clique em "Cadastrar Orientação Jurídica";
-3. Após preencher as informações requeridas, clique em "cadastrar";
-4. Por fim, basta (1) digitar o nome do atendido que será associado à Orientação; (2) clicar em "Associar à Orientação Jurídica", e sua Orientação estará criada. Não há botão de salvar, então uma vez clicado em "Associar à Orientação Jurídica" você pode clicar em (3) sair, para sair da página.
+1. Na tela de entrada, clique em **Esqueci minha senha**;
+2. Informe o e-mail cadastrado e clique em **Enviar link de redefinição**;
+3. Abra o e-mail que chegou e clique no endereço indicado;
+4. Escolha a senha nova (mínimo de 8 caracteres) e confirme.
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/55855366/117082128-cb347d80-ad17-11eb-8003-8e06b4a9c21f.gif)
+![Pedido de recuperação de senha](images/esqueci-a-senha.png)
 
-### 2.2 Editar orientação jurídica
-1. Na barra lateral, vá em "Plantão" e depois em "Orientações Jurídicas";
-2. Em seguida, clique em "Editar" dentro da seção de "Ações" na Orientação Jurídica correspondente;
-3. Após preencher as informações requeridas, clique em "salvar alteração".
+O link **vale por uma hora e serve uma única vez**. Depois disso, ou se ele já tiver sido usado, peça outro. A mensagem de confirmação é sempre a mesma, exista ou não uma conta com aquele e-mail — é assim de propósito, para que ninguém descubra quem tem cadastro.
 
-![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/55855366/118053778-7e762580-b35b-11eb-8f3f-f5143bdd85fb.gif)
+![Escolha da senha nova](images/redefinir-senha.png)
 
-### 2.3 Associar uma orientação jurídica a um atendido
-1. Na barra lateral, vá em "Plantão" e depois em "Orientações Jurídicas";
-2. Em seguida, clique em "Associar à Orientação Jurídica" dentro da seção de "Ações" na Orientação Jurídica correspondente;
-3. Digite o nome do Atendido procurado no campo "Buscar";
-4. Após encontrar o Atendido, clique em "Associar à Orientação Jurídica".
+### 1.3 A tela inicial
 
-![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/55855366/118054473-b336ac80-b35c-11eb-9b14-655832102cc9.gif)
+A tela inicial reúne atalhos para as áreas do sistema. Cada pessoa vê só os atalhos que o seu papel acessa, e **Notificações** mostra quantos avisos ainda não foram lidos.
 
+![Tela inicial](images/home.png)
+
+### 1.4 Busca geral
+
+O campo no alto de qualquer tela procura ao mesmo tempo em atendidos, casos, orientações jurídicas e usuários. Use as setas para escolher e Enter para abrir.
+
+![Busca geral](images/busca-geral.png)
 
 ***
-## 3. Casos
-### 3.1 Cadastrar um novo caso 
-1. Na barra lateral, vá em “Casos” e depois em “Cadastrar Novo Caso”
-2. Na página “Novo Caso”, após preencher as informações dos campos “Área do Direito”, "Assistidos" e “Descrição”, clique em “Enviar”
-* Obs.: Ao finalizar o cadastro da página “Novo Caso”, ainda é possível fazer o upload de documentos PDF necessários em “Escolher arquivo”
 
-![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71521066/118707705-39397400-b7f1-11eb-8dc3-e9b4681f5578.gif)
+## 2. Atendidos e assistidos
 
-### 3.2 Editar um caso
-1. Na barra lateral, vá em “Casos” e depois em “Gestão de Casos”
-2. Em seguida, entre os comandos oferecidos para os casos cadastrados, acesse a opção “Editar” para fazer as modificações necessárias
-3. Por fim, após modificar os campos disponíveis na página de edição do caso escolhido, basta salvar as alterações selecionando a opção “Salvar”
-* Obs.: Antes de finalizar as alterações na página de edição de caso, ainda é possível fazer o upload de documentos PDF necessários em “Escolher arquivo”
+**Atendido** é quem procura a DAJ. **Assistido** é o atendido cujo questionário socioeconômico foi preenchido e que passou a ser acompanhado.
 
-![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/71521066/118708171-c67cc880-b7f1-11eb-82d2-9e6aff7d6372.gif)
+### 2.1 Cadastrar um atendido
 
-### 3.3 Excluir um caso
-1. Na barra lateral, vá em “Casos” e depois em “Gestão de Casos”
-2. Em seguida, dentre os comandos oferecidos para os casos cadastrados, acesse a opção “Excluir” para deletar o caso desejado
+1. No menu lateral, **Plantão › Atendidos e Assistidos**;
+2. Clique em **Novo Atendido**;
+3. Preencha os dados. O CEP preenche endereço, bairro e cidade sozinho;
+4. Se a pessoa representar uma pessoa jurídica constituída, responda **sim** em "PJ constituída" e informe o CNPJ; se quem procurou não for o representante legal, preencha também os dados dele;
+5. Clique em **Cadastrar**.
 
-![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/71521066/118708275-e7ddb480-b7f1-11eb-8070-b0579bb8a492.gif)
+![Cadastro de atendido](images/atendido-novo.png)
 
-### 3.4 Deferir/indeferir um caso
-1. Na barra lateral, vá em “Casos” e depois em “Gestão de Casos”
-2. Em seguida, dentre os comandos oferecidos para os casos cadastrados, acesse a opção “Indeferir” ou “Deferir”, de acordo com a necessidade de determinado caso
-3.Ao selecionar e confirmar a opção “Indeferir”, escreva a justificativa referente ao indeferimento do caso no campo disponível
-4. Na hipótese de deferimento de um determinado caso, selecione e confirme a opção “Deferir”
-* Obs.: Diferentemente da opção “Indeferimento”, não é preciso escrever uma justificativa referente ao deferimento. A seleção e confirmação da opção “Deferir” resulta é suficiente para a execução do programa 
+### 2.2 Consultar e editar
 
-![ezgif com-gif-maker (4)](https://user-images.githubusercontent.com/71521066/118708524-3723e500-b7f2-11eb-9aff-2c2ed5c8d8b6.gif)
+A lista permite buscar por nome, filtrar entre atendidos e assistidos e incluir os inativos. Os ícones à direita de cada linha, na ordem: **ver**, **editar**, **tornar assistido** e **excluir** (esta última só para administradores).
 
-![ezgif com-gif-maker (5)](https://user-images.githubusercontent.com/71521066/118708633-5589e080-b7f2-11eb-9069-4b0894f5a2ad.gif)
+![Lista de atendidos e assistidos](images/atendidos-lista.png)
 
-### 3.5 Gerenciar roteiros de casos 
-1. Na barra lateral, vá em “Casos” e depois em “Gerenciar Roteiros”
-2. Em seguida, selecione a “Área do Direito” e insira um link para o roteiro do respectivo campo 
-3. Por fim, selecione a opção “Atualizar” para salvar a adição ou a edição de links de roteiro
+A tela de detalhe reúne os dados cadastrais, o endereço, os casos e as orientações jurídicas da pessoa.
 
-![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/71521066/118712602-5f621280-b7f7-11eb-9780-1ab11c0262cd.gif)
+![Detalhe do atendido](images/atendido-detalhe.png)
+
+### 2.3 Tornar um atendido em assistido
+
+1. Na lista, clique no ícone **Tornar Assistido** na linha da pessoa;
+2. Preencha o questionário socioeconômico: escolaridade, renda, moradia, benefícios, veículos, gastos com saúde e demais campos;
+3. Clique em **Tornar Assistido**.
+
+![Questionário socioeconômico](images/tornar-assistido.png)
 
 ***
-## 4. Eventos
-### 4.1 Visualizar eventos de um caso
-1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
-2. Em seguida, localize o caso desejado para fazer a visualização. 
-3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso. 
-4. Por fim, clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
 
-![Visualizar Home - Gestão Legal - Google Chrome 2021-05-05 19-38-46 (1)](https://user-images.githubusercontent.com/71346842/119177605-ed7e0900-ba42-11eb-87d3-65f0af5e09d6.gif) 
+## 3. Fila de atendimento
 
-### 4.2 Criar eventos
-1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
-2. Em seguida, localize o caso desejado para fazer a visualização. 
-3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso. 
-4. Aperte a opção "Criar evento", localizada na parte superior direita.
-5. Preencha as informações requeridas e aperte em "Enviar". 
+A fila organiza quem chega no dia do plantão. A senha é gerada pelo sistema conforme o tipo escolhido.
 
-![Criar Eventos - Caso 9 - Gestão Legal](https://user-images.githubusercontent.com/71346842/119177458-bc053d80-ba42-11eb-9350-4f2fbf3add14.gif)
+1. **Plantão › Fila de atendimento**;
+2. Clique em **Incluir na Fila de Atendimento**; busque e escolha o atendido — se ainda não houver cadastro, faça-o antes (seção 2.1);
 
-### 4.3 Editar eventos
-1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
-2. Em seguida, localize o caso desejado para fazer a visualização. 
-3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso.   
-4. Clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
-5. Selecione o botão "Editar" ao lado do evento que deseja editar.
-6. Após realizar as edições necessárias, aperte em "Enviar".
+   ![Seleção do atendido](images/fila-incluir.png)
 
-![Editar Home - Gestão Legal - Google Chrome 2021-05-05 19-42-03 (1)](https://user-images.githubusercontent.com/71346842/119176354-60868000-ba41-11eb-84e0-e7ba536c1317.gif)
+3. Escolha o tipo de senha e, se for o caso, marque **Há atendimento da psicologia**:
+   - **Normal** — público em geral;
+   - **Prioridade** — idosos até 80 anos, pessoas com deficiência, gestantes, lactantes, pessoas com crianças de colo e obesos;
+   - **Super Prioridade** — idosos acima de 80 anos.
 
-### 4.4 Excluir eventos
-1. Na barra lateral, vá em "Casos" e depois "Gestão de Casos"
-2. Em seguida, localize o caso desejado para fazer a visualização. 
-3. Selecione o botão "Visualizar", que encontra-se na parte inferior da descrição do caso.   
-4. Clique na opção "Ver eventos", localizada ao lado do tópico "Eventos".
-5. Selecione o botão "Excluir" ao lado do evento que deseja excluir.
+   O sistema mostra a prévia da senha antes de confirmar. Clique em **Cadastrar e Incluir na Fila**.
 
-![Excluir Home - Gestão Legal - Google Chrome 2021-05-05 19-42-41](https://user-images.githubusercontent.com/71346842/119175376-1ea90a00-ba40-11eb-8d75-c8ddfb5108bd.gif)
+   ![Escolha do tipo de senha](images/fila-senha.png)
+
+4. Conforme o atendimento acontece, use as ações da linha para **chamar** ou **tirar da fila**;
+5. Quem já foi atendido ou cancelado fica em **Atendidos e cancelados**, que começa recolhido.
+
+A fila mostra sempre o dia de hoje, com as super prioridades primeiro e, em caso de empate, quem chegou antes. As cores das linhas seguem a legenda no alto da tela.
+
+![Fila de atendimento](images/fila-atendimento.png)
 
 ***
-## 5. Controle de notificações
+
+## 4. Orientações jurídicas
+
+### 4.1 Cadastrar
+
+1. **Plantão › Orientações Jurídicas**;
+2. Clique em **Nova Orientação Jurídica**;
+3. Escolha a área do direito e a sub-área e descreva a orientação prestada;
+4. Em **Atendidos Associados**, clique em **Adicionar Atendidos** e escolha quem recebeu a orientação — não há tela separada para isso, como havia na versão 2.0;
+5. Clique em **Criar Orientação Jurídica**.
+
+![Nova orientação jurídica](images/orientacao-nova.png)
+
+### 4.2 Consultar, editar e encaminhar
+
+A lista filtra por área do direito e permite incluir as inativas.
+
+![Lista de orientações jurídicas](images/orientacoes-lista.png)
+
+Na tela de detalhe ficam os dados da orientação e os encaminhamentos feitos: o botão **Encaminhar** liga a orientação a uma assistência judiciária.
+
+![Detalhe da orientação jurídica](images/orientacao-detalhe.png)
+
+Excluir uma orientação é ação de administrador.
 
 ***
-## 6. Registro e controle de presença
-### 6.1 Registrar entrada e saída do plantão
-1. Na barra lateral, vá em “Plantão” e depois em “Registro de Presença”
-2. Em seguida, na página “Registro de Presença do Plantão”, selecione o horário que será registrado para a entrada do plantão. Para isso, preencha o campo “Horário” e selecione a opção “Registrar”
-3. Após registrar o horário de entrada, repita o procedimento anterior, ou seja, preencha o campo “Horário” para registrar a saída do plantão e selecione a opção “Registrar” para confirmar a ação.
 
-![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/71521066/118712758-87517600-b7f7-11eb-8423-2a51d0c83830.gif)
+## 5. Assistências judiciárias
 
-### 6.2 Confirmar presença dos colaboradores 
-1. A página de Confirmar Presença separa a presença em "Presença" (presença diária na assistência) e "Plantão" (presença especial em dias de atendimento ao público). As informações abaixo se referem a confirmação de "Presença".
-1. Na barra lateral, vá em “Plantão” e depois em “Confirmar Presença”.
-2. Com a nova página aberta, determine um dia no campo “Data” para visualizar o registro de presença pretendido.
-3. As informações de uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Presença”.
-4. Para cada registro de colaborador, é possível que a presença seja considerada confirmada, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”.
+São as instituições parceiras para onde a DAJ encaminha quem não pode atender.
 
-![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71521066/118735157-3a30cc80-b816-11eb-993e-6bcb1fc858ef.gif)
+1. **Plantão › Assistências Judiciárias**;
+2. **Nova Assistência Judiciária** para cadastrar: nome, endereço, região, telefone, e-mail e as áreas do direito atendidas;
+3. A lista filtra por área e por região.
 
-### 6.3 Confirmar plantão dos colaboradores
-1. A página de Confirmar Presença separa a presença em "Presença" (presença diária na assistência) e "Plantão" (presença especial em dias de atendimento ao público). As informações abaixo se referem a confirmação de "Plantão".
-2. Na barra lateral, vá em “Plantão” e depois em “Confirmar Presença”.
-3. Com a nova página aberta, determine um dia no campo “Data” para visualizar o registro de plantão pretendido.
-4. As informações do plantão referentes a uma determinada data, como nome, cargo, horário de entrada e horário de saída, serão apresentadas no quadro “Plantão”.
-5. Para cada registro de colaborador, é possível que o plantão seja considerado confirmado, divergente ou ausente. Para isso, selecione, respectivamente, as opções “Confirmar”, “Divergência” ou “Ausência”.
+![Lista de assistências judiciárias](images/assistencias-lista.png)
 
-![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/55855366/133890205-0b63e7e1-ab59-4d1f-82c7-72e0364ddfc1.gif)
+![Cadastro de assistência judiciária](images/assistencia-nova.png)
 
+O encaminhamento de uma orientação jurídica para uma assistência judiciária é feito na tela da orientação (seção 4.2).
 
 ***
-## 7. Escala do plantão
-### 7.1. Configurar abertura do plantão (Abrir novas datas)
-1. Na barra lateral, vá em "Plantão" e depois em "Página do plantão".
-2. Depois, clique em "Configurar abertura".
-3. Na nova janela, dentro de "Duração do Plantão", clique nos dias nos quais haverá "Plantão". Dias selecionados serão marcados de vermelho.
-4. Em seguida, na parte "Abertura do Plantão", selecione o Dia e o Horário a partir dos quais os colaboradores poderão se inscrever para participar dos dias de Plantão.
-5. Por fim, em "Fechamento do Plantão", selecione o Dia e o Horário final para que os colaboradores marquem os dias em que irão participar do Plantão.
-6. Clique em "Salvar" e depois em "Confirmar".
 
-![ezgif com-gif-maker (7)](https://user-images.githubusercontent.com/55855366/133891330-cb782231-b41f-4ac3-95e1-745fa3c7739a.gif)
+## 6. Casos
 
-### 7.2. Escolher dias para fazer Plantão
-1. Na barra lateral, vá em "Plantão" e depois em "Página do plantão".
-2. Na nova página "Escala do Plantão" há um calendário mostrando os dias disponíveis. Dias circulados de verde têm vagas disponíveis de plantão, enquanto que os dias circulados de vermelho estão com vagas esgotadas.
-3. Clique em um dos dias circulados de verde para escolher o primeiro dia de plantão, depois em "Selecionar data" e "Confirmar".
-4. Repita o procedimento acima para escolher o segundo dia de plantão, selecionado um dos dias circulados de verde, depois clicando em "Selecionar data" e "Confirmar".
-5. Os dias escolhidos para o plantão irão aparecer na parte "Seus dias de plantão".
+### 6.1 Cadastrar um caso
 
-![ezgif com-gif-maker (8)](https://user-images.githubusercontent.com/55855366/133891911-71569dd9-837c-417c-bab7-d13ecdc75c8f.gif)
+1. No menu lateral, **Casos › Cadastrar Novo Caso**;
+2. Escolha a área do direito, descreva o caso e informe os clientes (atendidos já cadastrados);
+3. Indique os responsáveis: usuário responsável, orientador, estagiário e colaborador;
+4. Clique em salvar.
 
-### 7.3. Editar dias escolhidos para o Plantão
-1. Durante o período em que a marcação de datas do Plantão estiver aberta, será possível alterar as datas já escolhidas para participar do Plantão.
-2. Na barra lateral, vá em "Plantão" e depois em "Página do plantão".
-3. Clique em "Editar" e depois em "Confirmar".
-4. Atenção: essa operação apaga os dois dias escolhidos para o Plantão. Não é possível alterar apenas um dos dias escolhidos. Será necessário refazer o procedimento de escolha de datas do Plantão para as duas datas.
+![Cadastro de caso](images/caso-novo.png)
 
-![ezgif com-gif-maker (9)](https://user-images.githubusercontent.com/55855366/133892147-cdc70670-3ab6-4e36-adb3-d825fbb62bba.gif)
+Ao cadastrar, o sistema avisa por notificação quem foi indicado como responsável.
 
-***
-## 8. Gestão de usuários do sistema
-### 8.1. Cadastrar novo usuário 
-1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
-2. Em seguida, clique em "Cadastrar Usuário".
-3. Preencha todos os campos requeridos e, depois, clique em "Cadastrar".
+### 6.2 Consultar
 
-![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/55855366/133888949-ba5de56d-cfb9-4456-96b3-c0282c615ae1.gif)
+A lista mostra todos os casos, com filtros por área, **Apenas meus casos**, **Cadastrados por mim** e **Incluir inativos**. O atalho **Meus Casos**, no menu e na tela inicial, já abre a lista filtrada.
 
-### 8.2. Editar usuários
-1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
-2. Escolha o usuário que será editado e, em seguida, clique no botão "Editar".
-3. Após alterar as informações, clique em "Alterar dados" no final da página.
+![Lista de casos](images/casos-lista.png)
 
-![ezgif com-gif-maker (4)](https://user-images.githubusercontent.com/55855366/133889304-a97da302-c42e-4d27-8966-22aeab48b5df.gif)
+### 6.3 A tela do caso
 
-### 8.3. Alterar senha de usuário
-1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
-2. Escolha o usuário que terá sua senha alterada e, em seguida, clique no botão "Mudar senha".
-3. Insira a nova senha e depois clique em "Alterar senha".
+Reúne em um lugar só: dados e responsáveis, descrição, clientes, auditoria (quem criou e quem alterou), processos, arquivos, eventos, lembretes e histórico.
 
-![ezgif com-gif-maker (5)](https://user-images.githubusercontent.com/55855366/133889549-43f451cd-03ed-4fe0-80f1-45a47ba14cc6.gif)
+![Tela do caso](images/caso-detalhe.png)
 
+### 6.4 Editar, deferir e excluir
 
-### 8.5. Excluir usuários
-1. No menu inicial ou na barra lateral, vá em "Gestão de Usuários".
-2. Escolha o usuário que será excluido e, em seguida, clique no botão "Excluir" e depois confirme.
-3. Atenção: os usuários da plataforma são desativados ao invés de excluídos.
+**Editar** muda dados, responsáveis e clientes. A **situação do deferimento** — aguardando deferimento, ativo, indeferido, arquivado, solucionado — é alterada nessa mesma tela.
 
-![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/55855366/133889139-2d5b612d-7513-475d-b0ca-43c8d25ef8ac.gif)
+![Edição de caso](images/caso-editar.png)
+
+**Excluir** um caso é ação de administrador, e desativa o registro em vez de apagá-lo: ele deixa de aparecer nas listas, a não ser que **Incluir inativos** esteja marcado.
+
+### 6.5 Processos e arquivos
+
+- **Novo Processo** registra número, espécie, vara, link e observações do processo judicial ligado ao caso. Excluir processo é ação de administrador.
+- **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Cada anexo pode ser baixado, **substituído** (o ícone do meio) ou removido.
+
+### 6.6 Links de roteiro
+
+**Casos › Links de Roteiro** guarda, para cada área do direito, o endereço do documento que orienta a condução dos casos daquela área. Editar é ação de administrador, orientador e colaborador externo.
+
+![Links de roteiro](images/links-roteiro.png)
 
 ***
-## 9. Gestão de arquivos
-### 9.1. Acessar arquivos
-1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
-2. Em seguida, clique em “Visualizar”.
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/71464467/119345379-2dc1cf00-bc6f-11eb-9c1a-8fd3f5b89a0d.gif)
+## 7. Eventos
 
-### 9.2. Adicionar arquivos
-1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Adicionar arquivo”.
-2. Em seguida, adicione um título ao arquivo e, caso necessário, preencha a caixa de “Descrição” com informações úteis.
-3. Por fim, faça upload do arquivo desejado e clique em “Enviar”.
+Eventos registram o que acontece no caso: audiências, contatos, documentos, reuniões e outros.
 
-![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/71464467/119347569-120bf800-bc72-11eb-8088-c76e6e0c3239.gif)
+### 7.1 Criar
 
-### 9.3. Editar arquivos
-1. No menu inicial ou na barra lateral, vá em “Arquivos” e depois “Ver arquivos”.
-2. Em seguida, clique em “Editar”.
-3. Por fim, edite o arquivo como desejar e, ao final, clique em “Enviar”.
+1. Na tela do caso, clique em **Novo Evento**;
+2. Escolha o tipo, descreva o ocorrido, informe a data e o responsável;
+3. Se quiser, anexe um arquivo;
+4. Clique em **Criar Evento**.
 
-![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/71464467/119345779-bd677d80-bc6f-11eb-9b78-3681170ac24e.gif)
+![Novo evento](images/evento-novo.png)
 
+Cada evento criado gera notificação para os envolvidos no caso.
 
+### 7.2 Consultar, filtrar e editar
 
+A tabela de eventos fica na tela do caso, com o seletor **Todos os tipos** para filtrar por tipo. O ícone de olho abre o evento; a partir dele é possível editar e trocar o anexo.
 
+### 7.3 Excluir
 
+O ícone de lixeira remove o evento. **Podem excluir o administrador e quem criou o evento** — para os demais, o sistema recusa a operação. O anexo é removido junto.
 
+***
 
+## 8. Lembretes e histórico
 
+**Lembretes** são tarefas ligadas ao caso, atribuídas a alguém com data de aviso. Clique em **Novo Lembrete** na tela do caso, descreva a tarefa, escolha a data e o responsável. Quem foi indicado recebe uma notificação.
 
+![Novo lembrete](images/lembrete-novo.png)
 
+**Histórico** é o registro automático do que aconteceu com o caso — criação, alterações e deferimento —, com autor e data. Não é editável.
 
+***
+
+## 9. Notificações
+
+O sino no alto da tela e o item **Notificações** no menu levam à lista de avisos: casos em que você foi incluído, eventos novos, lembretes atribuídos a você e a abertura do plantão.
+
+![Lista de notificações](images/notificacoes.png)
+
+- O **envelope fechado e o fundo destacado** marcam as não lidas; o envelope aberto, as já lidas. Abrir o aviso o marca como lido.
+- **Abrir** leva ao caso, ao evento ou à escala do plantão, conforme o aviso.
+- **Marcar todas como lidas** limpa a marcação de tudo o que está na visão atual.
+- O ícone de caixa **arquiva** o aviso: ele sai da lista sem ser apagado.
+- **Arquivar lidas** arquiva de uma vez tudo o que já foi lido.
+- Os três botões — **Ativas**, **Arquivadas** e **Todas** — trocam a visão. A lista abre em Ativas, escondendo as arquivadas.
+
+![Notificações arquivadas](images/notificacoes-arquivadas.png)
+
+***
+
+## 10. Plantão
+
+### 10.1 Escala
+
+**Plantão › Escala do Plantão** mostra o calendário do mês. Os dias com contorno **verde** estão abertos e têm vaga; os de contorno **vermelho** já se esgotaram. Clique no dia desejado — o painel do lado mostra quem já está escalado e quantas vagas restam —, escolha o turno em **Dia do plantão** (1º ou 2º) e clique em **Selecionar data**. Os dias que você marcou aparecem em **Seus dias de plantão**, de onde também podem ser desmarcados.
+
+![Escala do plantão](images/plantao-escala.png)
+
+### 10.2 Configurar a abertura
+
+Ação de administrador e colaborador de projeto. Em **Configurar Abertura** marcam-se no calendário os dias em que haverá plantão e informam-se a data e o horário de **abertura** e de **fechamento**. Clique em **Salvar**. Ao abrir o plantão, orientadores e estagiários recebem uma notificação com o período.
+
+![Configuração da abertura do plantão](images/configurar-abertura.png)
+
+### 10.3 Registrar presença
+
+**Plantão › Registro de Presença** registra a sua entrada e, ao fim do dia, a saída. A data é sempre a de hoje e o horário vem preenchido, podendo ser ajustado antes de **Registrar**.
+
+![Registro de presença](images/registro-presenca.png)
+
+### 10.4 Confirmar presença
+
+Ação de administrador, colaborador de projeto e professor. Em **Confirmar Presença**, escolha a data e confirme, para cada pessoa, a presença registrada e o plantão marcado, apontando **divergência** ou **ausência** quando for o caso. Clique em **Salvar**.
+
+![Confirmação de presença](images/confirmar-presenca.png)
+
+***
+
+## 11. Arquivos
+
+Documentos e modelos compartilhados por toda a equipe — regimentos, planilhas, formulários.
+
+- **Arquivos › Ver Arquivos** lista o que existe, com título, descrição, autor e data. Qualquer pessoa autenticada consulta e baixa.
+- **Cadastrar Arquivo** envia um documento novo, com título e descrição. Podem cadastrar e editar: administrador, professor, colaborador de projeto e colaborador externo.
+
+  ![Cadastro de arquivo](images/arquivo-novo.png)
+- Excluir é permitido a administrador, professor e colaborador de projeto.
+
+![Lista de arquivos](images/arquivos-lista.png)
+
+***
+
+## 12. Relatórios
+
+Disponíveis para administrador, orientador e colaborador externo, em **Relatórios**. São quatro:
+
+1. **Casos por Orientação Jurídica**;
+2. **Casos por Situação** (a situação do deferimento);
+3. **Casos Cadastrados por Área**;
+4. **Horário de chegada e saída dos usuários** — junta os registros de presença e os plantões marcados no período, para os usuários escolhidos.
+
+Informe a data inicial e a final, escolha as áreas do direito (deixar em branco traz todas) e clique em **Gerar Relatório**. O resultado aparece na tela e pode ser baixado em **CSV**.
+
+![Relatórios](images/relatorios.png)
+
+***
+
+## 13. Usuários
+
+Toda a gestão de usuários é exclusiva do administrador; os demais papéis não veem o menu.
+
+### 13.1 Cadastrar
+
+1. **Gestão de Usuários › Novo Usuário**;
+2. Preencha os dados de acesso (nome, e-mail e função), os dados pessoais, o endereço, as informações acadêmicas e de bolsa e o certificado de atuação na DAJ, quando houver;
+3. Clique em **Criar Usuário**.
+
+![Cadastro de usuário](images/usuario-novo.png)
+
+**O formulário não pede senha**, e a pessoa recém-cadastrada ainda não consegue entrar. Escolha um destes caminhos logo depois de criar o cadastro:
+
+- abra a tela do usuário, clique em **Alterar Senha** e defina uma senha, que você informa a ela; ou
+- peça que ela use o **Esqueci minha senha** da tela de entrada, com o e-mail cadastrado, e escolha a própria senha.
+
+O segundo caminho é preferível: a senha nunca passa por terceiros.
+
+### 13.2 Consultar e editar
+
+A lista mostra nome, e-mail, papel, situação e data de entrada, com filtro por papel e a opção de incluir inativos.
+
+![Lista de usuários](images/usuarios-lista.png)
+
+A tela do usuário reúne os dados cadastrais e dá acesso à edição e à troca de senha.
+
+![Detalhe do usuário](images/usuario-detalhe.png)
+
+### 13.3 Desativar
+
+Desativar substitui a exclusão: a pessoa deixa de entrar no sistema e some das listas de seleção, mas o que ela registrou continua no lugar, com o nome preservado.
+
+### 13.4 Senhas
+
+Cada pessoa troca a própria senha em **Meu Perfil › Alterar Senha**, informando a senha atual. O administrador troca a senha de qualquer usuário pela tela do usuário, sem precisar da senha em vigor. Quem esqueceu a senha resolve sozinho pelo **Esqueci minha senha** (seção 1.2).
+
+![Alteração de senha](images/alterar-senha.png)
+
+### 13.5 Meu perfil
+
+O menu do seu nome, no rodapé da barra lateral, leva a **Meu Perfil** — com dados pessoais, endereço, dados cadastrais, bolsa e agenda de atendimento — e é também por onde se sai do sistema. Da tela do perfil partem os botões **Editar** e **Alterar Senha**. O link **Termos de uso**, logo acima do seu nome, abre os termos, a política de privacidade e o aviso de cookies.

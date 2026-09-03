@@ -1,114 +1,103 @@
-**Cadastrar Usuários**
+Esta página descreve **o que cada papel pode fazer no sistema**, conferida contra o código da versão 3.0 em 03/09/2026. É a referência oficial: quando a documentação e o sistema divergirem, vale o que está aqui, e a divergência deve ser [reportada](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Criar usuário                                                              | S          | N              | N                            | N                                               | N              | S      |
-| Editar usuário                                                             | S          | N              | N                            | N                                               | N              | S      |
-| Excluir usuário                                                            | S          | N              | N                            | N                                               | N              | N  |
+> A descrição anterior, que refletia a versão 2.0, está preservada em [Permissões de Usuários (histórico)](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários-(histórico)).
 
-**Plantão - marcação e presença**
+## Papéis
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Indicar dias nos quais haverá plantão                                      | S          | N              | S                                | N                                               | N              | N  |
-| Indicar dia a partir do qual N mais alterar a tabela do plantão     | S          | N              | S                                | N                                               | N              | N  |
-| Selecionar dias para fazer plantão                                         | S          | S                  | S                                | S                                                   | S                  | S      |
-| Alterar dias para fazer plantão (dentro do prazo para alteração)           | S          | S                  | S                                | S                                                   | S                  | S      |
-| Alterar dias para fazer plantão (fora do prazo para alteração)             | S          | N              | S                                | N                                               | N              | N  |
-| Registrar presença no plantão                                              | S          | S                  | S                                | S                                                   | S                  | S      |
-| Confirmar presença no plantão                                              | S          | N              | S                                | N                                               | N              | S      |
-| Alterar presença no plantão                                                | N      | N              | N                            | N                                               | N              | N  |
+Cada usuário tem exatamente um papel, escolhido no cadastro:
 
+| Papel | Como aparece no sistema |
+|---|---|
+| Administrador | `admin` |
+| Orientador | `orient` |
+| Colaborador de projeto | `colab_proj` |
+| Estagiário de Direito | `estag_direito` |
+| Colaborador externo | `colab_ext` |
+| Professor | `prof` |
 
-**Plantão - atendimento inicial**
+Duas observações valem para a tabela inteira:
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Fazer cadastro inicial do atendido                                         | S          | N              | S                                | S                                                   | N              | N  |
-| Complementar cadastro inicial do atendido (tornar o atendido em assistido) | S          | N              | N                            | S                                                   | N              | N  |
-| Editar cadastro do atendido                                                | S          | N              | S                                | S                                                   | N              | S      |
-| Editar cadastro do assistido                                               | S          | N              | S                                | S (aos assistidos vinculados a casos do estagiário) | N              | S      |
-| Excluir cadastro do atendido                                               | S          | N              | N                            | N                                               | N              | S      |
-| Excluir cadastro do assistido                                              | S          | N              | N                            | N                                               | N              | S      |
+- **Todo usuário ativo enxerga e edita casos, atendidos, assistidos, orientações jurídicas, assistências judiciárias, eventos, processos, lembretes, histórico, fila de atendimento e arquivos gerais.** O sistema é de uso compartilhado por uma equipe pequena; as restrições são poucas e estão listadas abaixo.
+- **Excluir é quase sempre exclusivo do administrador.** Os demais papéis criam e editam, mas não apagam.
 
-**Plantão - Orientação Jurídica**
+## Tabela de permissões
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Criar orientação jurídica                                                  | S          | N              | N                            | S                                                   | N              | N  |
-| Associar orientação jurídica a atendido                                    | S          | N              | N                            | S                                                   | N              | S      |
-| Editar orientação jurídica                                                 | S          | N              | N                            | N                                               | N              | S      |
-| Excluir orientação jurídica                                                | S          | N              | N                            | N                                               | N              | N  |
+Legenda: ✅ pode, ❌ não pode.
 
-**Plantão - Direcionamento para outra assistência judiciária**
+### Usuários
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Fazer cadastro da assistência judiciária                                   | S          | N              | S                                | N                                               | S                  | S      |
-| Alterar cadastro da assistência judiciária                                 | S          | N              | S                                | N                                               | S                  | S      |
-| Excluir cadastro da assistência judiciária                                 | S          | N              | S                                | N                                               | N              | S      |
+| Ação | Adm. | Orient. | Colab. projeto | Estag. Direito | Colab. externo | Prof. |
+|---|:--:|:--:|:--:|:--:|:--:|:--:|
+| Ver a lista de usuários | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Criar usuário | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Editar usuário | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Desativar usuário | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Editar o próprio perfil | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Alterar a própria senha | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Alterar a senha de outra pessoa | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-**Plantão - Roteiros**
+O administrador troca a senha de terceiros sem informar a senha atual. Todos os outros só trocam a própria, e informando a senha em vigor. Quem esqueceu a senha usa o **Esqueci minha senha** da tela de entrada, que não depende de ninguém.
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Criar roteiros                                                             | S          | N              | N                            | N                                               | S                  | S      |
-| Editar roteiros                                                            | S          | N              | N                            | N                                               | S                  | S      |
-| Excluir roteiros                                                           | S          | N              | N                            | N                                               | S                  | S      |
+### Casos, eventos, processos e lembretes
 
-**Plantão - anotação de casos**
+| Ação | Adm. | Orient. | Colab. projeto | Estag. Direito | Colab. externo | Prof. |
+|---|:--:|:--:|:--:|:--:|:--:|:--:|
+| Ver e buscar casos | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cadastrar caso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Editar caso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Deferir / indeferir caso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Excluir caso | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Criar e editar evento | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Excluir evento | ✅ | somente os que criou | somente os que criou | somente os que criou | somente os que criou | somente os que criou |
+| Criar e editar processo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Excluir processo | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Anexar e substituir arquivo do caso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Criar lembretes e registrar histórico | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Editar os links de roteiro | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Criar caso                                                              | S          | N              | N                            | S                                                   | N              | S      |
-| Associar caso a assistido                                                  | S          | S                  | N                            | S                                                   | N              | S      |
-| Associar caso a orientador                                                 | S          | S                  | N                            | N                                               | N              | S      |
-| Associar caso a estagiário                                                 | S          | S                  | N                            | N                                               | N              | S      |
-| Associar caso a colaborador externo                                        | S          | S                  | N                            | N                                               | N                  | S      |
-| Associar caso a área                                                       | S          | S                  | N                            | S                                                   | N                 | S      |
-| Alterar a área do caso                                                     | S          | S                  | N                            | N                                               | N              | S      |
-| Editar caso (relatório)                                                    | S          | S                  | N                            | N                                               | N              | S      |
-| Excluir caso                                                               | S          | N              | N                            | N                                               | N              | N  |
+### Plantão e atendimento
 
-**Análise dos casos**
+| Ação | Adm. | Orient. | Colab. projeto | Estag. Direito | Colab. externo | Prof. |
+|---|:--:|:--:|:--:|:--:|:--:|:--:|
+| Ver a escala do plantão | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Marcar e desmarcar o próprio plantão | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Configurar a abertura do plantão | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Registrar a própria entrada e saída | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Confirmar presença dos colaboradores | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Operar a fila de atendimento | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Deferir caso                                                               | S          | N              | N                            | N                                               | N              | S      |
-| Indeferir caso                                                             | S          | N              | N                            | N                                               | N              | S      |
+### Atendidos, assistidos e orientações
 
-**Condução dos casos**
+| Ação | Adm. | Orient. | Colab. projeto | Estag. Direito | Colab. externo | Prof. |
+|---|:--:|:--:|:--:|:--:|:--:|:--:|
+| Ver, cadastrar e editar atendido | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tornar atendido em assistido | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Excluir atendido | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Cadastrar e editar orientação jurídica | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Excluir orientação jurídica | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Cadastrar, editar e encaminhar assistência judiciária | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Excluir assistência judiciária | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Criar lembrete                                                             | S          | S                  | N                            | S                                                   | S                  | N  |
-| Editar lembrete                                                            | S          | S                  | N                            | S                                                   | S                  | N  |
-| Excluir lembrete                                                           | S          | S (só o que criou) | N                            | S (só o que criou)                                  | S (só o que criou) | N  |
-| Criar evento                                                               | S          | S                  | N                            | S                                                   | S                  | N  |
-| Editar evento                                                              | S          | S                  | N                            | S                                                   | S                  | N  |
-| Excluir evento                                                             | S          | S (só o que criou) | N                            | S (só o que criou)                                  | S (só o que criou) | N  |
-| Criar processo                                                             | S          | S                  | N                            | S                                                   | S                  | N  |
-| Editar processo judicial                                                   | S          | S                  | N                            | S                                                   | S                  | N  |
-| Excluir processo judicial                                                  | S          | S (só o que criou) | N                            | S (só o que criou)                                  | S (só o que criou) | N  |
+### Arquivos gerais, relatórios e notificações
 
-**Status dos casos**
+| Ação | Adm. | Orient. | Colab. projeto | Estag. Direito | Colab. externo | Prof. |
+|---|:--:|:--:|:--:|:--:|:--:|:--:|
+| Ver e baixar arquivos gerais | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cadastrar e editar arquivo geral | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| Excluir arquivo geral | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Gerar relatórios | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Ver as próprias notificações | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Usar a busca geral | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Tornar o caso ativo (ver deferir o caso)                                   | S          | N              | N                            | N                                               | N              | S      |
-| Tornar o caso indeferido (ver indeferir o caso)                            | S          | N              | N                            | N                                               | N              | S      |
-| Tornar o caso arquivado                                                    | S          | S                  | N                            | N                                               | N              | S      |
-| Tornar o caso solucionado                                                  | S          | S                  | N                            | N                                               | N              | S      |
+Os quatro relatórios (casos cadastrados, casos por status, casos por orientação e horários de chegada e saída) seguem a mesma regra: administrador, orientador e colaborador externo.
 
+## Regras que não dependem do papel
 
-**Relatórios**  
+- **Excluir evento**: além do administrador, quem criou o evento pode excluí-lo, seja qual for o papel.
+- **Notificações de abertura do plantão** chegam a orientadores e estagiários de Direito; as demais vão a quem tem relação direta com o caso.
+- **Usuários desativados** não entram no sistema nem aparecem nas listas de seleção, independentemente do papel.
+- **Primeiro administrador**: criado uma única vez pela tela `/setup-admin`, com o token do servidor. Depois que existe um administrador, a tela para de funcionar.
 
-| Ação                                                                       | Administrador | Orientador            | Colaborador de projeto (Secretaria) | Estagiário de Direito                                  | Colaborador Externo   | Professor |
-|----------------------------------------------------------------------------|---------------|-----------------------|-------------------------------------|--------------------------------------------------------|-----------------------|-----------|
-| Gerar relatórios                                                           | S          | N              | N                            | N                                               | S                  | S      |
-| **Arquivos**
-| Criar arquivo                                                              | S          | N              | S                                | N                                               | S                  | S      |
-| Editar arquivo                                                             | S          | N              | S                                | N                                               | S                  | S      |
-| Excluir arquivo                                                            | S          | N              | S                                | N                                               | N              | S      |
+## Onde isso é decidido no código
 
-Obs.: Ne incluiu quais usuários Sm visualizar cada tipo de  informação pois todas as informações devem ser de visualização livre para todos os tipos de usuário. 
+As restrições ficam no decorator `@authorized` de cada rota da API (`gestaolegal/controllers/`); o menu lateral e a tela inicial escondem o que o papel não acessa, mas quem barra de fato é o backend. Alterar uma permissão significa mudar o decorator da rota — e, para a interface não oferecer um caminho que termina em recusa, também a lista de papéis correspondente em `web/src/lib/components/app-sidebar.svelte`.

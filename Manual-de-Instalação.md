@@ -1,107 +1,202 @@
-O Gestão Legal foi desenvolvido principalmente em [Python](https://www.python.org/) e [Flask](https://flask.palletsprojects.com/en/2.0.x/).
+O Gestão Legal é composto por duas partes: uma **API** em [Python](https://www.python.org/) com [Flask](https://flask.palletsprojects.com/), e um **frontend** em [SvelteKit](https://kit.svelte.dev/). O banco de dados é o MySQL. Tudo roda em contêineres [Docker](https://www.docker.com/) orquestrados por [Docker Compose](https://docs.docker.com/compose/).
 
-Utiliza como banco de dados o MySQL.
+> Esta página vale para a versão 3.0 em diante. Instalações da 2.0 (aplicação Flask única, com páginas em Jinja) seguiam outro procedimento, hoje aposentado.
 
-Para deployment do sistema, foram desenvolvidos conteiners em [Docker](https://www.docker.com/) e [Docker Compose](https://docs.docker.com/compose/).
+## Sumário
 
-## Instruções para instalação do servidor sistema.
+1. [Requisitos](#1-requisitos)
+2. [Instalação](#2-instalação)
+3. [Variáveis de ambiente](#3-variáveis-de-ambiente)
+4. [Primeiro acesso](#4-primeiro-acesso)
+5. [Envio de e-mail](#5-envio-de-e-mail)
+6. [Operação do dia a dia](#6-operação-do-dia-a-dia)
+7. [Ambiente de desenvolvimento](#7-ambiente-de-desenvolvimento)
+8. [Solução de problemas](#8-solução-de-problemas)
 
-O Gestão Legal deve ser instalado num servidor Linux, preferencialmente [Ubuntu Server](https://ubuntu.com/download/server) ou [CentOS](https://www.centos.org/), ambientes nos quais ele já foi testado.
+## 1. Requisitos
 
-Neste manual iremos cobrir a instalação em Ubuntu Server. Um usuário moderadamente experiente poderá facilmente adaptar o processo para CentOS ou para outras distribuições Linux.
+- Docker Engine 24 ou superior e o plugin Docker Compose (`docker compose`, com espaço — a versão antiga `docker-compose` não é usada).
+- Um servidor Linux. O sistema é testado em Ubuntu Server; outras distribuições funcionam sem adaptação, já que tudo roda em contêiner.
+- Para desenvolvimento, também: Python 3.11+ com [uv](https://docs.astral.sh/uv/) e Node.js 18+.
 
-Como o sistema se utiliza de conteiners Docker para deployment, ele pode ser executado em outros sistemas operacionais. Entretanto, nunca nos utilizamos de outros ambientes em teste ou em produção. O Gestão Legal é também um sistema livre, razão pela qual achamos justificável cobrir o processo de instalação em sistemas também livres de modo a baratear o acesso. No futuro, caso surja interesse e demanda da comunidade, poderão ser feitas instruções e eventuais adaptações para deployment em Windows Server ou MacOS.
+Nada mais precisa ser instalado no servidor: Python, Node e MySQL vêm dentro das imagens.
 
-### Instruções para instalação no Ubuntu Server
+## 2. Instalação
 
-#### Instalação do ambiente de produção
+**1. Clone o repositório**
 
-A maneira mais simples (e recomendada) de deployment da aplicação é por meio de conteineres Docker.
-
-A primeira coisa a se fazer é instalar o Docker e o Docker Compose. Para tanto, na raiz do repositório você pode encontrar o script:
-
-```
-install_docker_docker_compose.sh
-```
-
-Antes de executá-lo, certifique-se de que o arquivo está com permissão para execução
-
-```
-$ chmod +x install_docker_docker_compose.sh
-```
-
-Para executá-lo você deve ter permissões de super usuário (sudo):
-
-```
-$ sudo ./install_docker_docker_compose.sh
+```bash
+git clone https://github.com/gestaolegalufmg/gestaolegal.git
+cd gestaolegal
 ```
 
-O script irá adicionar os repositórios do docker e realizar sua instalação. Em seguida, irá baixar o docker compose e também realizar a instalação.
+**2. Crie o arquivo de configuração**
 
-Para testar se a instalação foi bem sucedida, teste na linha de comando:
-
-```
-$ docker --version
-> Docker version 28.1.0, build 4d8c241
-$ docker-compose --version
-> docker-compose version 1.29.2, build 5becea4c
+```bash
+cp .env.example .env
 ```
 
-Existem alguns arquivos que controlam o deployment com docker:
+Edite o `.env` e preencha, no mínimo, `JWT_SECRET_KEY`, `ADMIN_SETUP_TOKEN`, `DB_PASSWORD` e `MYSQL_ROOT_PASSWORD` com valores próprios. A seção 3 explica cada variável.
 
-```
-docker-compose.yml
-docker-compose.prod.yml
-docker-compose.override.yml
-```
+**3. (Opcional) Ajustes locais**
 
-Esses arquivos permitem a criação dos conteiners da aplicação (app_gl), do banco de dados (db_gl) e do [Adminer](https://www.adminer.org/), que é um gerenciador de bancos de dados online em PHP, que permite acesso ao banco da aplicação.
-
-Também é fornecido um arquivo [Make](https://www.gnu.org/software/make/) para conveniência, que executa de maneira mais simples os necessários comandos do docker-compose:
-
-```
-$ make run
-```
-Executa em modo de desenvolvimento ([Flask - Configuration Handling](https://flask.palletsprojects.com/en/2.0.x/config/)) com flask_env=development.
-
-O comando de execução é flask run.
-
-```
-$ make run_production
-```
-Executa em modo de produção, com flask_env=production.
-
-O comando de execução é com o [Gunicorn](https://gunicorn.org/).
-
-```
-$ make stop
-```
-Para todos os conteiners.
-
-## Criando o banco de dados
-
-```
-$ docker exec -ti app_gl bash
+```bash
+cp docker-compose.override.example.yml docker-compose.override.yml
 ```
 
+O arquivo de override serve para mudar portas, montar volumes de código e ligar serviços auxiliares sem tocar no `docker-compose.yml`. Em desenvolvimento é ele que sobe o [Mailpit](https://mailpit.axllent.org/), que captura os e-mails do sistema.
 
-```
-$ flask db init
-$ flask db migrate
-$ flask db upgrade
-```
-Atenção:
-* Deleção da pasta de migrations pode ser necessária
-* Deleção de registro na tabela alembic_version pode ser necessária
+**4. Suba os contêineres**
 
-```
-ERROR: for db_gl  Cannot start service db_gl: invalid mount config for type "bind": bind source path does not exist: /opt/docker_volumes/mysql_data
+```bash
+make up          # equivale a: docker compose up -d
 ```
 
-## Criando o usuário administrador
-Este comando também deve ser executado a partir do conteiner.
+Sobem quatro serviços:
 
-```
-$ flask create-admin [nome] [email] [senha]
+| Serviço | Papel | Porta no host |
+|---|---|---|
+| `web` | Frontend SvelteKit servido por nginx | 5001 |
+| `api` | API Flask | 5000 |
+| `db` | MySQL 8.0 | 3306 |
+| `migrate` | Roda as migrações e encerra | — |
+
+O `migrate` executa `alembic upgrade head` assim que o banco fica saudável, e a API só inicia depois que ele termina com sucesso. **Não é preciso rodar migração à mão numa instalação nova.**
+
+**5. Acesse**
+
+- Sistema: <http://localhost:5001>
+- API: <http://localhost:5000/api>
+
+Em produção, ponha um proxy reverso (nginx, Caddy, Traefik) à frente, com HTTPS, publicando o `web` e encaminhando `/api` para a API.
+
+## 3. Variáveis de ambiente
+
+Todas ficam no `.env`, na raiz do repositório. O `.env.example` traz o modelo comentado.
+
+**Aplicação**
+
+| Variável | Para que serve |
+|---|---|
+| `FLASK_ENV` | `production` no servidor, `development` na máquina de quem desenvolve. |
+| `COMPANY_NAME` | Nome exibido no cabeçalho do sistema. |
+| `CORS_ORIGINS` | Endereços autorizados a chamar a API, separados por vírgula. |
+| `PUBLIC_API_URL` | Caminho da API visto pelo navegador (normalmente `/api`). |
+
+**Segurança**
+
+| Variável | Para que serve |
+|---|---|
+| `JWT_SECRET_KEY` | Assina os tokens de sessão. Trocar invalida todas as sessões abertas. Use um valor longo e aleatório. |
+| `ADMIN_SETUP_TOKEN` | Senha de uso único da tela de criação do primeiro administrador. Ver seção 4. |
+
+**Banco de dados**
+
+`DB_USER`, `DB_PASSWORD`, `DB_HOST` (`db` dentro do compose), `DB_NAME` e `MYSQL_ROOT_PASSWORD`.
+
+**E-mail e recuperação de senha**
+
+`MAIL_SERVER`, `MAIL_DEFAULT_SENDER`, `MAILPIT_UI_PORT`, `MAIL_HOSTNAME`, `MAIL_ALLOWED_SENDER_DOMAINS`, `MAIL_RELAYHOST*`, `FRONTEND_URL` e `PASSWORD_RESET_TOKEN_TTL_MINUTES`. Ver seção 5.
+
+## 4. Primeiro acesso
+
+O sistema começa sem nenhum usuário. Para criar o primeiro administrador:
+
+1. Abra <http://localhost:5001/setup-admin>.
+2. Informe o token que está em `ADMIN_SETUP_TOKEN` e os dados do administrador.
+3. Entre com o e-mail e a senha que acabou de cadastrar.
+
+A tela deixa de funcionar assim que existe um administrador — não dá para criar um segundo por ela. Se a conta de administrador for perdida, o caminho é a recuperação de senha por e-mail (seção 5).
+
+Os demais usuários são cadastrados de dentro do sistema, em **Gestão de Usuários**.
+
+## 5. Envio de e-mail
+
+O sistema envia e-mail em um caso: o link de **recuperação de senha**.
+
+**Em desenvolvimento**, o Mailpit (subido pelo override) recebe tudo e não entrega a ninguém. As mensagens ficam em <http://localhost:8025>, ou na porta que `MAILPIT_UI_PORT` indicar.
+
+**Em produção**, há duas opções:
+
+- *Entrega direta*: o serviço `mail` desta stack (Postfix com OpenDKIM), ativado pelo profile `mail`:
+
+  ```bash
+  docker compose --profile mail up -d
+  ```
+
+  Exige `MAIL_HOSTNAME` e `MAIL_ALLOWED_SENDER_DOMAINS` preenchidos, mais registros de DNS (A, SPF, DKIM, DMARC e PTR reverso) e a porta 25 de saída liberada pelo provedor.
+
+- *Relay autenticado*: preencha `MAIL_RELAYHOST`, `MAIL_RELAYHOST_USERNAME` e `MAIL_RELAYHOST_PASSWORD`, e o mesmo contêiner passa a repassar as mensagens ao provedor, sem mudança de código.
+
+O passo a passo do DNS, as armadilhas conhecidas e o desenho completo estão em [`docs/email.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/email.md), no repositório.
+
+`FRONTEND_URL` precisa apontar para o endereço público do sistema: é ele que monta o link enviado no e-mail.
+
+## 6. Operação do dia a dia
+
+**Ver o estado dos serviços**
+
+```bash
+docker compose ps
+docker compose logs -f api
 ```
 
+**Atualizar o sistema**
+
+```bash
+git pull
+docker compose build
+docker compose up -d
+```
+
+As migrações do banco rodam sozinhas na subida, pelo serviço `migrate`. Para rodá-las à mão:
+
+```bash
+docker compose run --rm migrate
+```
+
+**Backup do banco**
+
+```bash
+docker compose exec db mysqldump -u root -p"$MYSQL_ROOT_PASSWORD" gestaolegal > backup-$(date +%F).sql
+```
+
+Os dados do MySQL ficam no volume `mysql_data`; as chaves DKIM, quando a entrega direta está em uso, no volume `mail_dkim`. **Perder o volume `mail_dkim` obriga a republicar o registro DKIM no DNS.**
+
+## 7. Ambiente de desenvolvimento
+
+O `docker-compose.override.yml` monta o código do repositório dentro dos contêineres e liga o recarregamento automático, além de subir o Mailpit.
+
+Testes da API, na máquina (fora do contêiner):
+
+```bash
+uv run pytest tests/api -q      # ou: make test
+make test-cov                   # com relatório de cobertura
+```
+
+Verificações do frontend, dentro de `web/`:
+
+```bash
+npm install
+npx svelte-check
+npx prettier --check .
+```
+
+Migrações novas:
+
+```bash
+docker compose exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini revision -m "descrição"
+docker compose exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini upgrade head
+```
+
+## 8. Solução de problemas
+
+**A API não sobe e o log mostra erro de migração.** O serviço `migrate` roda a imagem já construída; depois de trazer código novo, reconstrua (`docker compose build`) antes de subir, senão o Alembic tenta aplicar uma revisão que a imagem antiga não conhece.
+
+**O sistema abre mas nada carrega, com erro de CORS no console do navegador.** Falta o endereço de acesso em `CORS_ORIGINS`.
+
+**"E-mail ou senha incorretos" logo após instalar.** Ainda não existe usuário: passe por `/setup-admin` (seção 4).
+
+**O link de recuperação de senha aponta para o endereço errado.** Ajuste `FRONTEND_URL`.
+
+**O e-mail não chega em produção.** Confira se o profile `mail` está ativo (`docker compose --profile mail ps`), se `MAIL_ALLOWED_SENDER_DOMAINS` inclui o domínio do remetente e o que diz `docs/email.md` sobre DNS.

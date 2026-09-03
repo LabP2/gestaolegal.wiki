@@ -1,3 +1,19 @@
+## Documentação do sistema
+
+| Página | Para quê |
+|---|---|
+| [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema) | Como usar cada parte do sistema, tela a tela |
+| [Tutorial do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Tutorial-do-Sistema) | Passo a passo das operações mais frequentes |
+| [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários) | O que cada papel pode fazer |
+| [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação) | Instalar e operar o servidor |
+| [Arquitetura](https://github.com/gestaolegalufmg/gestaolegal/wiki/Arquitetura) | Visão técnica, para quem mexe no código |
+| [Papéis](https://github.com/gestaolegalufmg/gestaolegal/wiki/Papéis) | Vocabulário do plantão e de quem trabalha nele |
+| [Glossário](https://github.com/gestaolegalufmg/gestaolegal/wiki/Glossário) | Levantamento histórico dos artefatos de dados |
+| [Como reportar erros](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias) | Abrir uma issue que dê para investigar |
+
+O código, o README e a documentação técnica estão no
+[repositório](https://github.com/gestaolegalufmg/gestaolegal).
+
 ## Apresentação e justificativa
 O Projeto Gestão Legal UFMG tem como objetivo capacitar os alunos de graduação em sistemas gerenciais de informação, estudando técnicas de gestão aplicadas ao Direito e o desenvolvimento de softwares jurídicos. Diante do ambiente de tecnologia e inovação vivido atualmente, o foco do projeto é formar profissionais capazes de atuar e entender o novo mercado jurídico que requer novas habilidades de gerenciamento informacionais.
 
