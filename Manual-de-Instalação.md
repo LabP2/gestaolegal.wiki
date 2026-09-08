@@ -1,6 +1,6 @@
 O Gestão Legal é composto por duas partes: uma **API** em [Python](https://www.python.org/) com [Flask](https://flask.palletsprojects.com/), e um **frontend** em [SvelteKit](https://kit.svelte.dev/). O banco de dados é o MySQL. Tudo roda em contêineres [Docker](https://www.docker.com/) orquestrados por [Docker Compose](https://docs.docker.com/compose/).
 
-> Esta página vale para a versão 3.0 em diante. Instalações da 2.0 (aplicação Flask única, com páginas em Jinja) seguiam outro procedimento, hoje aposentado.
+> Revisado em 07/09/2026, contra o commit `3b0fba74`. Esta página vale para a versão 3.0 em diante. Instalações da 2.0 (aplicação Flask única, com páginas em Jinja) seguiam outro procedimento, hoje aposentado.
 
 ## Sumário
 
@@ -17,7 +17,7 @@ O Gestão Legal é composto por duas partes: uma **API** em [Python](https://www
 
 - Docker Engine 24 ou superior e o plugin Docker Compose (`docker compose`, com espaço — a versão antiga `docker-compose` não é usada).
 - Um servidor Linux. O sistema é testado em Ubuntu Server; outras distribuições funcionam sem adaptação, já que tudo roda em contêiner.
-- Para desenvolvimento, também: Python 3.11+ com [uv](https://docs.astral.sh/uv/) e Node.js 18+.
+- Para desenvolvimento, também: Python 3.11+ com [uv](https://docs.astral.sh/uv/) e Node.js 24, como nas imagens de desenvolvimento e build do frontend.
 
 Nada mais precisa ser instalado no servidor: Python, Node e MySQL vêm dentro das imagens.
 
@@ -83,6 +83,10 @@ Todas ficam no `.env`, na raiz do repositório. O `.env.example` traz o modelo c
 | `CORS_ORIGINS` | Endereços autorizados a chamar a API, separados por vírgula. |
 | `PUBLIC_API_URL` | Caminho da API visto pelo navegador (normalmente `/api`). |
 
+**Arquivos privados**
+
+`PRIVATE_FILES_ROOT` define a raiz dos anexos; o padrão é `/data/gestaolegal/uploads`. Deve ser um diretório gravável, fora de `gestaolegal/static`, e coincidir com o destino do volume da API. Substitui as configurações antigas `STATIC_ROOT_DIR`, `UPLOADS` e `ARQUIVOS_DIR`. O Compose principal monta `private_uploads` nesse caminho. Arquivos `.env` e uploads são excluídos do contexto de build; a configuração é fornecida em execução.
+
 **Segurança**
 
 | Variável | Para que serve |
@@ -143,6 +147,8 @@ docker compose logs -f api
 
 **Atualizar o sistema**
 
+Faça backup do banco e dos anexos antes de atualizar. Nas instalações com arquivos antigos em diretórios estáticos, prepare também a migração de anexos descrita abaixo; Alembic não copia esses arquivos.
+
 ```bash
 git pull
 docker compose build
@@ -158,10 +164,34 @@ docker compose run --rm migrate
 **Backup do banco**
 
 ```bash
-docker compose exec db mysqldump -u root -p"$MYSQL_ROOT_PASSWORD" gestaolegal > backup-$(date +%F).sql
+docker compose exec -T db sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysqldump --single-transaction --no-tablespaces -u root "$MYSQL_DATABASE"' > backup-$(date +%F).sql
 ```
 
+Inclua também o volume **`private_uploads`** no backup: o dump SQL contém referências, mas não o conteúdo dos documentos. Pare temporariamente as escritas para obter uma cópia consistente de banco e arquivos, e confira a restauração. `docker compose down` preserva volumes nomeados; a opção `-v` os remove.
+
 Os dados do MySQL ficam no volume `mysql_data`; as chaves DKIM, quando a entrega direta está em uso, no volume `mail_dkim`. **Perder o volume `mail_dkim` obriga a republicar o registro DKIM no DNS.**
+
+### 6.1 Migrar anexos de uma instalação antiga
+
+O script [`scripts/migrar_arquivos_privados.py`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/scripts/migrar_arquivos_privados.py) lê o `.env` do diretório de execução. Prepare os mounts das origens antigas e execute, na ordem:
+
+1. **`inventario`**: informe os mapas `--origem PREFIXO=MOUNT`, `--arquivos-legado` quando houver arquivos gerais da v2 e `--manifesto` fora do repositório. Apenas o manifesto é gravado; confira as referências ausentes ou externas;
+2. **`aplicacao`**: com escritas da API suspensas e backup do banco e das origens conferido, informe o mesmo `--manifesto`, a `--raiz-privada` e `--backup-conferido`. O script copia os arquivos, verifica tamanho e SHA-256 e só então atualiza as referências no banco;
+3. **`verificacao`**: informe o manifesto e a raiz privada para conferir as referências finais e os arquivos copiados.
+
+Os exemplos completos de argumentos estão no início do script. Adapte os caminhos à instalação e confira os relatórios antes de liberar o uso. O bloqueio de `/static/casos`, `/static/eventos` e `/static/arquivos` é esperado: os downloads passam a ser feitos pela API autenticada.
+
+### 6.2 Unidades e escalas após a atualização
+
+Confira as unidades ativas e os vínculos dos usuários. A estrutura de unidades não importa automaticamente o banco de outra instalação; o procedimento específico está em [`docs/unidades.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/unidades.md) e no script de importação ali indicado.
+
+A migração de escalas preserva os registros antigos em agrupamentos de **legado**, por unidade, somente para consulta. Crie uma **Nova escala** na interface para abrir inscrições. O downgrade é bloqueado quando existem escalas novas; nesse caso, voltar ao modelo anterior exige restauração de backup. Veja [`docs/escalas-plantao.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/escalas-plantao.md).
+
+### 6.3 Servidor de QA
+
+[`docker-compose.qa.yml`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docker-compose.qa.yml) usa imagens do GHCR. Nesse ambiente, a atualização usa `docker compose -f docker-compose.qa.yml pull` e `docker compose -f docker-compose.qa.yml up -d`, a partir do diretório com a configuração do servidor. O serviço `qa_migrate` aplica as migrações antes de `qa_backend`.
+
+Esse Compose usa `/opt/gestaolegal/uploads` no host, montado em `/data/gestaolegal/uploads`; configure `PRIVATE_FILES_ROOT` com esse caminho interno e inclua o diretório do host no backup. Se o arquivo de QA foi instalado como `docker-compose.yml` no servidor, use esse nome nos comandos. O Mailpit de QA captura e-mails sem entregá-los externamente. A publicação de imagens pelo workflow é precedida pelos testes.
 
 ## 7. Ambiente de desenvolvimento
 
@@ -192,6 +222,12 @@ docker compose exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini up
 ## 8. Solução de problemas
 
 **A API não sobe e o log mostra erro de migração.** O serviço `migrate` roda a imagem já construída; depois de trazer código novo, reconstrua (`docker compose build`) antes de subir, senão o Alembic tenta aplicar uma revisão que a imagem antiga não conhece.
+
+**A API recusa `PRIVATE_FILES_ROOT`.** Confira se o diretório existe ou pode ser criado, é gravável e não se sobrepõe à pasta estática. O destino do volume deve coincidir com a configuração.
+
+**Um anexo antigo não pode ser baixado.** Confira se a migração privada foi concluída e se o volume correto está montado; arquivos marcados como indisponíveis na origem precisam ser recuperados do acervo original, quando existir cópia.
+
+**A API informa unidade ativa ausente ou sem acesso.** Confira o seletor e o vínculo do usuário. Integrações devem enviar `X-Unidade-Id` nas rotas que o exigem.
 
 **O sistema abre mas nada carrega, com erro de CORS no console do navegador.** Falta o endereço de acesso em `CORS_ORIGINS`.
 

@@ -15,6 +15,12 @@ na [fila de atendimento](https://github.com/gestaolegalufmg/gestaolegal/wiki/Man
 
 A fila chama primeiro as super prioridades e, em caso de empate, quem chegou antes.
 
+## Unidade
+Local de atendimento cadastrado no sistema, como Belo Horizonte ou Nova Lima. A unidade ativa no cabeçalho define o contexto dos dados de atendimento; usuários podem atuar em mais de uma.
+
+## Escala de plantão
+Período nomeado de uma unidade, com dias de atendimento e início e fim das inscrições. Encerrar inscrições preserva a consulta; cancelar bloqueia alterações e preserva o histórico. Registros antigos agrupados como legado são somente para consulta.
+
 ## Caso
 Demanda, judicial ou extrajudicial, de consultoria, postulação judicial ou encaminhamento para métodos autônomos de resolução de conflitos, a ser conduzida pela DAJ, anotada no sistema Gestão Legal. 
 

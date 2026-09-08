@@ -1,4 +1,6 @@
-Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.0** em 03/09/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
+Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.0** em 07/09/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
+
+> As capturas são de 03/09/2026; os passos abaixo incorporam os controles posteriores de unidades.
 
 | # | Tutorial |
 |---|---|
@@ -16,7 +18,7 @@ Cadastrar um usuário é registrar quem trabalha na DAJ — orientadores, estagi
 
 ### 1.2 Procedimentos
 
-**1.2.1** Entre no sistema e clique em **Gestão de Usuários**, o primeiro item da barra lateral. A lista mostra quem já está cadastrado, com filtro por papel e a opção **Incluir inativos**.
+**1.2.1** Entre no sistema e clique em **Gestão de Usuários**, o primeiro item da barra lateral. A lista mostra quem já está cadastrado, com filtro por papel, **Só da minha unidade** e a opção **Incluir inativos**. Sem marcar **Só da minha unidade**, a lista administrativa abrange todas as unidades.
 
 ![Lista de usuários](images/usuarios-lista.png)
 
@@ -24,6 +26,7 @@ Cadastrar um usuário é registrar quem trabalha na DAJ — orientadores, estagi
 
 **1.2.3** Preencha o formulário. Os campos obrigatórios estão marcados; os demais podem ser completados depois, pela edição.
 
+- **Unidades**: selecione as unidades em que a pessoa atua; esse vínculo define as opções de navegação, inclusive para administradores;
 - **Dados de acesso**: nome completo, e-mail (é com ele que a pessoa entra) e função no sistema;
 - **Dados pessoais**: nome, nascimento, CPF, RG, profissão, OAB quando houver, telefone e celular;
 - **Endereço**: informe o CEP e o sistema preenche logradouro, bairro, cidade e estado;
@@ -54,7 +57,7 @@ Qualquer pessoa com acesso ao sistema pode cadastrar um atendido.
 
 ### 2.2 Procedimentos
 
-**2.2.1** Na barra lateral, abra **Plantão** e clique em **Atendidos e Assistidos**. Antes de cadastrar, **busque pelo nome ou pelo CPF**: quem já veio antes costuma estar cadastrado.
+**2.2.1** Confira primeiro a unidade ativa no cabeçalho. Na barra lateral, abra **Plantão** e clique em **Atendidos e Assistidos**. Antes de cadastrar, **busque pelo nome ou pelo CPF**: quem já veio antes costuma estar cadastrado.
 
 ![Lista de atendidos e assistidos](images/atendidos-lista.png)
 
@@ -71,7 +74,7 @@ Qualquer pessoa com acesso ao sistema pode cadastrar um atendido.
 
 **2.2.4** Clique em **Cadastrar**. O sistema abre a tela do atendido recém-criado.
 
-**2.2.5** De volta à lista, inclua a pessoa na fila do dia: **Plantão › Fila de atendimento › Incluir na Fila de Atendimento**, escolha o tipo de senha e confirme.
+**2.2.5** De volta à lista, inclua a pessoa na fila do dia: **Plantão › Fila de atendimento › Incluir na Fila de Atendimento**, busque e selecione o atendido cadastrado, escolha o tipo de senha e confirme. A data de entrada é registrada pelo sistema, e a fila pertence à unidade ativa.
 
 ### 2.3 Observações
 

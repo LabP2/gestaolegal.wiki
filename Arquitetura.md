@@ -1,4 +1,4 @@
-Visão técnica do Gestão Legal 3.0, para quem vai mexer no código. Atualizada em 03/09/2026. Para instalar e operar, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação).
+Visão técnica do Gestão Legal 3.0, para quem vai mexer no código. Atualizada em 07/09/2026. Para instalar e operar, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação).
 
 ## Panorama
 
@@ -34,6 +34,26 @@ Convenções que o código segue de ponta a ponta:
 
 Autenticação é por **JWT** (HS256, 12 horas), guardado num cookie pelo cliente. A senha é gravada com bcrypt.
 
+## Unidades de atendimento
+
+`unidades` cadastra os locais e `usuarios_unidades` guarda os vínculos. O login e `/api/user/me` devolvem as unidades vinculadas ao usuário, inclusive para administrador. No código verificado, essa consulta não filtra `ativa`, e a validação do cabeçalho confere o vínculo, sem exceção automática para administrador. O frontend filtra as unidades ativas antes de alimentar o seletor e conciliar a escolha armazenada. A listagem `/api/unidades/` filtra ativas por padrão; somente administrador pode solicitar as inativas com `incluir_inativas=1`.
+
+O frontend mantém a escolha em `web/src/lib/stores/unidade.ts` e envia `X-Unidade-Id`. Por padrão, `@authenticated` exige esse cabeçalho: ausente ou não inteiro gera 400; unidade fora das disponíveis gera 403. Rotas preparatórias como `/api/user/me`, `/api/user/opcoes` e a listagem `/api/unidades/` usam `unidade=False`.
+
+`RequestContext` guarda a unidade da requisição. Services e repositórios filtram os dados por ela; eventos e lembretes herdam a unidade do caso, e processos e anexos são acessados pelo vínculo com o pai. Um caso de outra unidade não fica acessível apenas por conhecer seu ID. Arquivos gerais e roteiros são compartilhados, e notificações pertencem ao destinatário. A busca geral aplica unidade em atendidos, casos e orientações, mas chama a busca de usuários sem o filtro opcional `unidade=ativa`.
+
+## Anexos privados
+
+`services/private_file_storage.py` centraliza gravação, resolução e remoção nas categorias `casos`, `eventos` e `arquivos`, dentro de `PRIVATE_FILES_ROOT`. A configuração valida que a raiz é gravável e não se sobrepõe ao diretório estático. Novas referências são relativas à categoria, com UUID no nome, e caminhos que escapem da raiz são recusados.
+
+Downloads passam pela API autenticada, com `Content-Disposition: attachment` e `Cache-Control: private, no-store`. `/static/casos`, `/static/eventos` e `/static/arquivos` retornam 404. O Compose persiste os arquivos no volume `private_uploads`; o Compose de QA usa um bind de `uploads`.
+
+Eventos têm múltiplos anexos na tabela `arquivosEvento`; novos uploads acrescentam arquivos sem substituir os existentes. O registro legado `eventos.arquivo` é mantido por compatibilidade. A indicação `indisponivel_origem` preserva a referência documental de anexos ausentes no acervo original.
+
+## Escalas de plantão
+
+Cada registro de `plantao` representa uma escala nomeada da unidade, com dias, janela de inscrição e histórico. `dias_plantao` e `dias_marcados_plantao` referenciam a escala por `plantao_id`. A situação de inscrição é calculada no horário de Brasília; o fim do prazo não exclui registros. Cancelamento é explícito, e agrupamentos de legado são somente para consulta. Veja [o desenho e as rotas](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/escalas-plantao.md).
+
 ## Frontend
 
 SvelteKit 2 com Svelte 5 (runes), TypeScript, Tailwind, componentes shadcn-svelte sobre bits-ui, formulários com superForms e validação por Zod. O build é estático (`adapter-static`), servido por nginx.
@@ -62,7 +82,7 @@ O esquema é herdado da 2.0, com acréscimos da 3.0. Resquícios sem uso estão 
 
 ## Testes
 
-`pytest`, em `tests/api/`, contra a API real com banco de teste. As fixtures de `tests/api/conftest.py` criam usuários de cada papel e cabeçalhos de autenticação prontos, e limpam as tabelas entre os testes.
+`pytest`, em `tests/api/`, contra a API real com banco de teste. As fixtures de `tests/api/conftest.py` criam usuários de cada papel e cabeçalhos de autenticação com unidade ativa. O commit `3b0fba74` reforça o isolamento dos eventos entre testes. Fixtures que inserem entidades por unidade precisam informar `unidade_id`.
 
 ```bash
 uv run pytest tests/api -q     # ou: make test
@@ -75,4 +95,7 @@ No frontend, `npx svelte-check` (tipos) e `npx prettier --check .` (formatação
 - [`docs/paridade-v2-v3.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/paridade-v2-v3.md) — o que a 2.0 tinha, o que foi remigrado e em que fase.
 - [`docs/known_issues.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/known_issues.md) — limitações conhecidas, com o caminho de solução de cada uma.
 - [`docs/email.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/email.md) — desenho do envio de e-mail, DNS e armadilhas.
+- [`docs/unidades.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/unidades.md) — modelagem de unidades e plano de importação dos bancos; distingue implementação de procedimentos operacionais.
+- [`docs/plano-190-volume-privado.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/plano-190-volume-privado.md) — armazenamento privado e migração dos anexos legados.
+- [`docs/escalas-plantao.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/escalas-plantao.md) — escalas por unidade, migração e contratos da API.
 - [`CONTRIBUTING.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/CONTRIBUTING.md) — como contribuir.

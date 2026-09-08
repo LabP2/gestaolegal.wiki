@@ -1,4 +1,4 @@
-Manual de uso do Gestão Legal, atualizado para a **versão 3.0** em 03/09/2026. As telas mostradas aqui são as do sistema em uso; se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
+Manual de uso do Gestão Legal, atualizado para a **versão 3.0** em 07/09/2026. As capturas foram feitas em 03/09/2026 e podem não mostrar os controles acrescentados depois; as instruções abaixo incluem as mudanças até 07/09/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
 Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
 
@@ -17,6 +17,7 @@ Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.co
 | 11 | [Arquivos](#user-content-11-arquivos) |
 | 12 | [Relatórios](#user-content-12-relatórios) |
 | 13 | [Usuários](#user-content-13-usuários) |
+| 14 | [Unidades](#user-content-14-unidades) |
 
 ## 1. Primeiros passos
 
@@ -45,9 +46,17 @@ A tela inicial reúne atalhos para as áreas do sistema. Cada pessoa vê só os 
 
 ![Tela inicial](images/home.png)
 
-### 1.4 Busca geral
+### 1.4 Unidade ativa
 
-O campo no alto de qualquer tela procura ao mesmo tempo em atendidos, casos, orientações jurídicas e usuários. Use as setas para escolher e Enter para abrir.
+Confira a unidade no cabeçalho antes de consultar ou cadastrar. Quem tem acesso a mais de uma pode trocá-la no seletor; quem tem apenas uma vê sua sigla. O administrador também precisa estar vinculado à unidade e trabalha com uma por vez.
+
+Atendidos, casos, orientações, assistências judiciárias, fila, escalas, presenças e relatórios seguem a unidade ativa. Arquivos gerais e links de roteiro são compartilhados; notificações pertencem ao destinatário. Um caso pode manter vínculo com um atendido cadastrado em outra unidade.
+
+Ao trocar de unidade nos detalhes ou na edição de um caso ou atendido, o sistema retorna à lista correspondente. Na consulta ou configuração de uma escala, retorna à lista de escalas. A fila é recarregada com os atendimentos da unidade escolhida.
+
+### 1.5 Busca geral
+
+O campo no alto de qualquer tela procura ao mesmo tempo em atendidos, casos, orientações jurídicas e usuários. Os resultados de atendidos, casos e orientações respeitam a unidade ativa; a busca de usuários é geral e não aplica o filtro de unidade. Use as setas para escolher e Enter para abrir.
 
 ![Busca geral](images/busca-geral.png)
 
@@ -89,7 +98,7 @@ A tela de detalhe reúne os dados cadastrais, o endereço, os casos e as orienta
 
 ## 3. Fila de atendimento
 
-A fila organiza quem chega no dia do plantão. A senha é gerada pelo sistema conforme o tipo escolhido.
+A fila organiza quem chega no dia do plantão da unidade ativa. É obrigatório selecionar um atendido; o sistema registra automaticamente a data de entrada. A senha é gerada pelo sistema conforme o tipo escolhido.
 
 1. **Plantão › Fila de atendimento**;
 2. Clique em **Incluir na Fila de Atendimento**; busque e escolha o atendido — se ainda não houver cadastro, faça-o antes (seção 2.1);
@@ -136,7 +145,7 @@ Na tela de detalhe ficam os dados da orientação e os encaminhamentos feitos: o
 
 ![Detalhe da orientação jurídica](images/orientacao-detalhe.png)
 
-Excluir uma orientação é ação de administrador.
+A autoria é registrada com o usuário autenticado que cadastra a orientação. Excluir uma orientação é ação de administrador.
 
 ***
 
@@ -162,7 +171,7 @@ O encaminhamento de uma orientação jurídica para uma assistência judiciária
 
 1. No menu lateral, **Casos › Cadastrar Novo Caso**;
 2. Escolha a área do direito, descreva o caso e informe os clientes (atendidos já cadastrados);
-3. Indique os responsáveis: usuário responsável, orientador, estagiário e colaborador;
+3. Indique os responsáveis usando os seletores com busca por nome. **Orientador** oferece orientadores e professores; **Estagiário**, estagiários de Direito; **Colaborador**, colaboradores de projeto e externos. **Usuário responsável** usa a lista geral de opções;
 4. Clique em salvar.
 
 ![Cadastro de caso](images/caso-novo.png)
@@ -171,13 +180,13 @@ Ao cadastrar, o sistema avisa por notificação quem foi indicado como responsá
 
 ### 6.2 Consultar
 
-A lista mostra todos os casos, com filtros por área, **Apenas meus casos**, **Cadastrados por mim** e **Incluir inativos**. O atalho **Meus Casos**, no menu e na tela inicial, já abre a lista filtrada.
+A lista mostra os casos da unidade ativa. **Número do caso** busca o número exato; o campo **Buscar descrição ou nome...** faz a busca textual. Também há filtros por área, **Apenas meus casos**, **Cadastrados por mim** e **Incluir inativos**. O atalho **Meus Casos**, no menu e na tela inicial, já abre a lista filtrada.
 
 ![Lista de casos](images/casos-lista.png)
 
 ### 6.3 A tela do caso
 
-Reúne em um lugar só: dados e responsáveis, descrição, clientes, auditoria (quem criou e quem alterou), processos, arquivos, eventos, lembretes e histórico.
+Mostra a unidade do caso e reúne em um lugar só: dados e responsáveis, descrição, clientes, auditoria (quem criou e quem alterou), processos, arquivos, eventos, lembretes e histórico.
 
 ![Tela do caso](images/caso-detalhe.png)
 
@@ -191,7 +200,7 @@ Reúne em um lugar só: dados e responsáveis, descrição, clientes, auditoria 
 
 ### 6.5 Processos e arquivos
 
-- **Novo Processo** registra número, espécie, vara, link e observações do processo judicial ligado ao caso. Excluir processo é ação de administrador.
+- **Novo Processo** registra número, espécie, vara, link, valores da causa e observações do processo judicial ligado ao caso. O número é tratado como texto, preservando zeros à esquerda e pontuação (até 25 caracteres). Os valores inicial e atual aceitam centavos, por exemplo **1.234,56**. A edição carrega os dados existentes; um número já cadastrado é recusado com a mensagem **Já existe um processo cadastrado com esse número.** Excluir processo é ação de administrador.
 - **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Cada anexo pode ser baixado, **substituído** (o ícone do meio) ou removido.
 
 ### 6.6 Links de roteiro
@@ -210,7 +219,7 @@ Eventos registram o que acontece no caso: audiências, contatos, documentos, reu
 
 1. Na tela do caso, clique em **Novo Evento**;
 2. Escolha o tipo, descreva o ocorrido, informe a data e o responsável;
-3. Se quiser, anexe um arquivo;
+3. Se quiser, selecione um ou mais arquivos em **Anexos**. São aceitos PDF, PNG, JPG/JPEG, DOC/DOCX, ODT, RTF e TXT;
 4. Clique em **Criar Evento**.
 
 ![Novo evento](images/evento-novo.png)
@@ -219,11 +228,13 @@ Cada evento criado gera notificação para os envolvidos no caso.
 
 ### 7.2 Consultar, filtrar e editar
 
-A tabela de eventos fica na tela do caso, com o seletor **Todos os tipos** para filtrar por tipo. O ícone de olho abre o evento; a partir dele é possível editar e trocar o anexo.
+A tabela de eventos fica na tela do caso, com o seletor **Todos os tipos** para filtrar por tipo. O ícone de olho abre o evento; a partir dele é possível editar e **Adicionar anexos**. Os novos arquivos são acrescentados sem substituir os anteriores. Cada anexo tem download próprio; administrador e autor do evento podem removê-lo individualmente.
+
+Quando aparece **Arquivo indisponível no acervo original**, o registro do anexo foi preservado, mas o arquivo não estava disponível na origem da importação; o botão de download fica desabilitado.
 
 ### 7.3 Excluir
 
-O ícone de lixeira remove o evento. **Podem excluir o administrador e quem criou o evento** — para os demais, o sistema recusa a operação. O anexo é removido junto.
+O ícone de lixeira remove o evento. **Podem excluir o administrador e quem criou o evento** — para os demais, o sistema recusa a operação. Os anexos são removidos junto.
 
 ***
 
@@ -258,13 +269,27 @@ O sino no alto da tela e o item **Notificações** no menu levam à lista de avi
 
 ### 10.1 Escala
 
-**Plantão › Escala do Plantão** mostra o calendário do mês. Os dias com contorno **verde** estão abertos e têm vaga; os de contorno **vermelho** já se esgotaram. Clique no dia desejado — o painel do lado mostra quem já está escalado e quantas vagas restam —, escolha o turno em **Dia do plantão** (1º ou 2º) e clique em **Selecionar data**. Os dias que você marcou aparecem em **Seus dias de plantão**, de onde também podem ser desmarcados.
+**Plantão › Escalas de Plantão** lista as escalas da unidade ativa, com nome, prazo de inscrição (horário de Brasília), dias e situação: **Inscrições futuras**, **Inscrições abertas**, **Inscrições encerradas**, **Cancelada** ou **Legado — somente consulta**. Use o ícone de olho (**Ver escala**) para abrir o calendário.
+
+Na escala escolhida, o calendário mostra o mês. Os dias com contorno **verde** estão abertos e têm vaga; os de contorno **vermelho** já se esgotaram. Clique no dia desejado — o painel do lado mostra quem já está escalado e quantas vagas restam —, escolha a marcação em **Dia do plantão** (1º ou 2º) e clique em **Selecionar data**. Os dias que você marcou aparecem em **Seus dias de plantão**, de onde também podem ser desmarcados.
 
 ![Escala do plantão](images/plantao-escala.png)
 
-### 10.2 Configurar a abertura
+As inscrições próprias podem ser alteradas dentro do prazo; administrador e colaborador de projeto também podem ajustar suas próprias inscrições fora dele. O fim das inscrições mantém a escala disponível para consulta e conferência de presença. Limites de dias por pessoa e vagas são contados por escala.
 
-Ação de administrador e colaborador de projeto. Em **Configurar Abertura** marcam-se no calendário os dias em que haverá plantão e informam-se a data e o horário de **abertura** e de **fechamento**. Clique em **Salvar**. Ao abrir o plantão, orientadores e estagiários recebem uma notificação com o período.
+### 10.2 Criar, configurar e cancelar escalas
+
+Ação de administrador e colaborador de projeto:
+
+1. Na lista **Escalas de Plantão**, clique em **Nova escala**;
+2. Preencha **Nome da escala**, selecione ao menos um dia de atendimento e informe **Início das inscrições** e **Fim das inscrições**, no horário de Brasília;
+3. Salve e confirme. A nova escala não substitui as anteriores.
+
+Use o ícone de lápis (**Configurar escala**) para alterar uma escala existente. Não é possível retirar um dia que tenha inscrições ativas. A configuração gera notificações de abertura para orientadores e estagiários vinculados à unidade.
+
+O ícone **Cancelar escala** pede confirmação. Cancelar bloqueia inscrições e edição, preserva os dias, as inscrições e o histórico e retira a escala das pendências e do relatório de plantões válidos. Os registros efetivos de entrada e saída são preservados.
+
+Escalas canceladas e agrupamentos de **legado** são apenas para consulta. Para abrir inscrições após a atualização de uma instalação antiga, crie uma nova escala.
 
 ![Configuração da abertura do plantão](images/configurar-abertura.png)
 
@@ -284,7 +309,7 @@ Ação de administrador, colaborador de projeto e professor. Em **Confirmar Pres
 
 ## 11. Arquivos
 
-Documentos e modelos compartilhados por toda a equipe — regimentos, planilhas, formulários.
+Documentos e modelos compartilhados por toda a equipe, entre unidades — regimentos, planilhas, formulários. Os downloads exigem autenticação; anexos e arquivos gerais não são publicados por endereços estáticos.
 
 - **Arquivos › Ver Arquivos** lista o que existe, com título, descrição, autor e data. Qualquer pessoa autenticada consulta e baixa.
 - **Cadastrar Arquivo** envia um documento novo, com título e descrição. Podem cadastrar e editar: administrador, professor, colaborador de projeto e colaborador externo.
@@ -305,7 +330,7 @@ Disponíveis para administrador, orientador e colaborador externo, em **Relatór
 3. **Casos Cadastrados por Área**;
 4. **Horário de chegada e saída dos usuários** — junta os registros de presença e os plantões marcados no período, para os usuários escolhidos.
 
-Informe a data inicial e a final, escolha as áreas do direito (deixar em branco traz todas) e clique em **Gerar Relatório**. O resultado aparece na tela e pode ser baixado em **CSV**.
+Os resultados respeitam a unidade ativa. Informe a data inicial e a final, escolha as áreas do direito (deixar em branco traz todas) e clique em **Gerar Relatório**. O resultado aparece na tela e pode ser baixado em **CSV**.
 
 ![Relatórios](images/relatorios.png)
 
@@ -319,7 +344,7 @@ Toda a gestão de usuários é exclusiva do administrador; os demais papéis nã
 
 1. **Gestão de Usuários › Novo Usuário**;
 2. Preencha os dados de acesso (nome, e-mail e função), os dados pessoais, o endereço, as informações acadêmicas e de bolsa e o certificado de atuação na DAJ, quando houver;
-3. Clique em **Criar Usuário**.
+3. Selecione as **Unidades** em que a pessoa atua e clique em **Criar Usuário**.
 
 ![Cadastro de usuário](images/usuario-novo.png)
 
@@ -332,7 +357,7 @@ O segundo caminho é preferível: a senha nunca passa por terceiros.
 
 ### 13.2 Consultar e editar
 
-A lista mostra nome, e-mail, papel, situação e data de entrada, com filtro por papel e a opção de incluir inativos.
+A lista mostra nome, e-mail, papel, situação e data de entrada, com filtro por papel, **Só da minha unidade** e a opção de incluir inativos. Por padrão, o administrador vê usuários de todas as unidades, inclusive os que ainda precisa vincular. Na edição, ajuste o campo **Unidades**.
 
 ![Lista de usuários](images/usuarios-lista.png)
 
@@ -353,3 +378,9 @@ Cada pessoa troca a própria senha em **Meu Perfil › Alterar Senha**, informan
 ### 13.5 Meu perfil
 
 O menu do seu nome, no rodapé da barra lateral, leva a **Meu Perfil** — com dados pessoais, endereço, dados cadastrais, bolsa e agenda de atendimento — e é também por onde se sai do sistema. Da tela do perfil partem os botões **Editar** e **Alterar Senha**. O link **Termos de uso**, logo acima do seu nome, abre os termos, a política de privacidade e o aviso de cookies.
+
+## 14. Unidades
+
+Somente o administrador acessa **Unidades** no menu lateral. **Nova unidade** pede nome e sigla. Na edição, a opção **Unidade ativa** permite desativar sem apagar os registros.
+
+A lista administrativa inclui as inativas. Use **Reativar** para marcá-las como ativas novamente. Unidades inativas deixam de aparecer no seletor. Os vínculos são preservados; para retirar o vínculo de uma pessoa, ajuste seu cadastro. O vínculo das pessoas é definido em **Gestão de Usuários**, no campo **Unidades** do cadastro ou da edição.

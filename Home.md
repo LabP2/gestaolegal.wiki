@@ -1,5 +1,10 @@
 ## Documentação do sistema
 
+Revisada em **07/09/2026**, com base no commit [`3b0fba74`](https://github.com/gestaolegalufmg/gestaolegal/commit/3b0fba745a278436177f2f23cb78412b1011689f) da `master` (07/09/2026 às 11h27, horário de Brasília). A revisão anterior da wiki terminou em 03/09/2026 às 19h51 (`40af6b3`). A comparação identificou 123 commits posteriores, incluindo merges, testes e dependências.
+
+Esta revisão incorpora unidades e vínculos de usuários, escalas por unidade, múltiplos anexos de eventos, arquivos privados, filtros de casos e responsáveis e correções de processos e valores da causa. As capturas existentes são de 03/09/2026 e podem não mostrar os controles mais recentes; o texto dos manuais foi atualizado.
+
+
 | Página | Para quê |
 |---|---|
 | [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema) | Como usar cada parte do sistema, tela a tela |
