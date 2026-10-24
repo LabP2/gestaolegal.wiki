@@ -50,9 +50,22 @@ A tela inicial reúne atalhos para as áreas do sistema. Cada pessoa vê só os 
 
 Confira a unidade no cabeçalho antes de consultar ou cadastrar. Quem tem acesso a mais de uma pode trocá-la no seletor; quem tem apenas uma vê sua sigla. O administrador também precisa estar vinculado à unidade e trabalha com uma por vez.
 
+**Uma conta para as duas unidades.** Cada pessoa tem uma única conta, com o mesmo e-mail de acesso e a mesma senha, e pode estar vinculada a Belo Horizonte (BH), Nova Lima (NL) ou ambas. O administrador define esses vínculos em **Gestão de Usuários**, no campo **Unidades** do cadastro ou da edição. Quem atua nas duas pode alternar entre elas sem sair do sistema nem fazer outro login.
+
+**O perfil é o mesmo nas duas unidades.** O papel do usuário — estagiário, professor, orientador, colaborador ou administrador — define suas permissões e pertence à conta. O vínculo com a unidade define onde ele pode trabalhar. Atualmente, uma mesma conta não pode ter um papel em BH e outro em Nova Lima; trocar a unidade ativa não altera seu papel.
+
 Atendidos, casos, orientações, assistências judiciárias, fila, escalas, presenças e relatórios seguem a unidade ativa. Arquivos gerais e links de roteiro são compartilhados; notificações pertencem ao destinatário. Um caso pode manter vínculo com um atendido cadastrado em outra unidade.
 
 Ao trocar de unidade nos detalhes ou na edição de um caso ou atendido, o sistema retorna à lista correspondente. Na consulta ou configuração de uma escala, retorna à lista de escalas. A fila é recarregada com os atendimentos da unidade escolhida.
+
+**Exemplo prático — estagiária que atua em BH e Nova Lima:**
+
+1. Ana tem uma conta com o papel **Estagiário de Direito**, vinculada pelo administrador a **BH** e **Nova Lima**.
+2. Ao trabalhar em BH, seleciona **BH** no cabeçalho antes de consultar casos, marcar plantões ou registrar presença. Essas atividades ficam no contexto de BH.
+3. Quando for trabalhar em Nova Lima, usa a mesma conta e seleciona **Nova Lima**. Passa a consultar os casos e as escalas dessa unidade e registra sua presença nela, mantendo o papel de estagiária.
+4. As escalas e as presenças são separadas: uma inscrição ou presença em BH não vale automaticamente para Nova Lima. Ana deve conferir a unidade ativa antes de cada operação.
+
+Se Ana estivesse vinculada somente a BH, não teria a opção de acessar Nova Lima. Para atuar lá, precisaria pedir ao administrador que acrescentasse esse vínculo ao seu cadastro existente.
 
 ### 1.5 Busca geral
 
