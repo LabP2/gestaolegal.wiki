@@ -484,7 +484,7 @@ O Gestão Legal captura as publicações do **Diário de Justiça Eletrônico Na
 
 ### 16.1 Monitoramento
 
-**DJEN › Monitoramento** organiza o que o sistema acompanha, em quatro abas: **OAB**, **Nome da Parte**, **Número do Processo** e **Logs de varredura**. O botão **?**, ao lado do título, abre um resumo de como cada tipo consulta o DJEN.
+**DJEN › Monitoramento** organiza o que o sistema acompanha, em quatro abas: **OAB**, **Nome da Parte**, **Número do Processo** e **Logs de varredura**. O botão **?**, ao lado do título, abre um resumo de como cada tipo consulta o DJEN; ele também entra com o PR #430.
 
 ![Ajuda do monitoramento, aberta pelo botão de interrogação](images/djen-monitoramento-ajuda.png)
 
@@ -527,6 +527,30 @@ Tudo o que a busca encontra fica salvo no acervo, mesmo sem importar; dá para t
 **Logs de varredura.** Cada consulta, manual ou automática, vira uma linha com horário de Brasília, tipo, modo de execução, situação (**aguardando**, **executando**, **ok**, **parcial**, **erro** ou **interrompida**) e o total de publicações encontradas e novas. Clique na linha para ver a unidade, a execução, o fim, a duração, os parâmetros usados (período, tribunal, valor) e a mensagem de erro, quando houver. Filtre por período, situação, tipo, execução e unidade e clique em **Filtrar / atualizar**. O histórico é mantido por 90 dias.
 
 ![Logs de varredura, com uma consulta por nome expandida mostrando o tribunal consultado](images/djen-monitoramento-logs.png)
+
+**Execuções da rotina.** *Esta tela entra com o PR #430 e só estará disponível depois que ele for incorporado à versão em uso.* O botão **Ver execuções**, no canto superior direito do Monitoramento, abre **Execuções do monitoramento**: uma linha para cada rodada da rotina automática (04h, 10h e 16h), da mais recente para a mais antiga. Os logs de varredura mostram consulta por consulta; esta tela agrupa as consultas pela rodada que as fez.
+
+![Botão Ver execuções no cabeçalho do Monitoramento](images/djen-execucoes-link.png)
+
+Cada linha mostra a situação, o horário de início (Brasília), o número da execução, a duração, a janela consultada (7 ou 3 dias), as publicações novas, atualizadas e vinculadas e um resumo das consultas, por exemplo **7 consultas, todas OK** ou **7 consultas · 1 com falha ou incompletas**. As execuções são **paginadas de 30 em 30**, com **Anterior** e **Próxima**, e podem ser filtradas por período e situação em **Filtrar / atualizar**. O histórico é mantido por 90 dias.
+
+![Lista de execuções do monitoramento](images/djen-execucoes-lista.png)
+
+As situações:
+
+- **OK** — todas as consultas da execução deram certo;
+- **Parcial** — parte das consultas falhou ou ficou incompleta, e as demais deram certo;
+- **Erro** — todas as consultas falharam.
+
+Também podem aparecer **Executando**, enquanto a rodada está em curso, e **Interrompida**, quando ela parou antes do fim.
+
+**Ver as consultas de uma execução.** Clique na linha para expandi-la. As consultas são carregadas nesse momento, numa tabela com o item consultado (OAB, processo ou nome da parte com o tribunal), o período, a unidade, a situação, as publicações encontradas e novas e a duração. Quando a execução tem muitas consultas, o botão **Carregar mais** traz as seguintes, de 30 em 30. A consulta que falhou aparece com a situação **Erro** e o motivo logo abaixo do item; para o administrador, a mensagem consolidada da execução aparece em destaque acima da tabela.
+
+![Execução parcial expandida, com a mensagem de erro e a tabela de consultas](images/djen-execucao-parcial.png)
+
+**O que acontece com uma falha.** Não é preciso refazer nada: na rodada seguinte, a rotina consulta de novo o item que falhou, a partir do último dia em que ele foi consultado com sucesso, e não só a janela daquela rodada. Assim, nenhuma publicação do período da falha se perde. Se a falha persistir, use **Buscar agora** no item ou procure o administrador.
+
+**Quem vê o quê.** A tela é de administrador, professor e orientador. Uma execução cobre todas as unidades do NPJ. Quem não é administrador vê só as consultas das próprias unidades e não vê a mensagem consolidada, que pode citar itens de outras unidades; se nenhuma consulta da execução for de uma unidade sua, a linha expandida informa **Nenhuma consulta desta execução nas suas unidades**.
 
 ### 16.2 Publicações
 

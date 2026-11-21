@@ -142,12 +142,17 @@ Só administrador, professor e orientador acessam o monitoramento, e o menu **DJ
 
 ![Logs de varredura](images/djen-monitoramento-logs.png)
 
+**4.2.6** Para acompanhar a rotina automática como um todo, clique em **Ver execuções**, no alto do Monitoramento (tela incluída pelo PR #430). Cada linha é uma rodada da rotina, com a situação **OK**, **Parcial** ou **Erro**. Clique numa execução **Parcial** ou **Erro** para ver qual consulta falhou e por quê.
+
+![Execução parcial expandida](images/djen-execucao-parcial.png)
+
 ### 4.3 Observações
 
 - **Pausar** suspende o item na rotina; **Remover** tira o item do monitoramento. Nos dois casos, as publicações já recebidas continuam no acervo.
 - O período da busca manual vai até 30 dias, com até 10 tribunais. A rotina automática usa as janelas de 7 e 3 dias.
 - Prefira o nome completo e os tribunais em que a parte de fato litiga: nomes comuns trazem homônimos.
 - Se a tela avisar que o monitoramento automático está desligado, só as buscas manuais funcionam naquele ambiente.
+- Uma consulta que falhou na rotina é repetida automaticamente na rodada seguinte, desde o último sucesso daquele item; as publicações do período não se perdem.
 
 ## 5. Triagem e importação de publicações do DJEN
 
