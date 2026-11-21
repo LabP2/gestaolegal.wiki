@@ -1,12 +1,15 @@
-Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.0** em 07/09/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
+Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.0** em 20/11/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
 
-> As capturas são de 03/09/2026; os passos abaixo incorporam os controles posteriores de unidades.
+> As capturas dos tutoriais 1 a 3 são de 03/09/2026; os passos incorporam os controles posteriores de unidades. As dos tutoriais 4 a 6 são de 20/11/2026, feitas em ambiente de demonstração com dados fictícios.
 
 | # | Tutorial |
 |---|---|
 | 1 | [Cadastro de usuário](#user-content-1-cadastro-de-usuário) |
 | 2 | [Cadastro de atendido durante o plantão](#user-content-2-cadastro-de-atendido-durante-o-plantão) |
 | 3 | [Recuperação da própria senha](#user-content-3-recuperação-da-própria-senha) |
+| 4 | [Monitoramento de publicações no DJEN](#user-content-4-monitoramento-de-publicações-no-djen) |
+| 5 | [Triagem e importação de publicações do DJEN](#user-content-5-triagem-e-importação-de-publicações-do-djen) |
+| 6 | [Cadastro de processo sem caso](#user-content-6-cadastro-de-processo-sem-caso) |
 
 ## 1. Cadastro de usuário
 
@@ -110,3 +113,104 @@ Quem esqueceu a senha redefine sozinho, por e-mail, sem depender do administrado
 - A senha precisa ter no mínimo 8 caracteres, e as duas digitadas têm de coincidir.
 - A mensagem na tela é sempre a mesma, exista ou não conta com aquele e-mail. Se nada chegar, confira se digitou o endereço certo, olhe a caixa de spam e, persistindo, procure o administrador.
 - Se o pedido for repetido muitas vezes seguidas, o sistema para de enviar por alguns minutos. Espere e tente de novo.
+
+## 4. Monitoramento de publicações no DJEN
+
+### 4.1 Definição
+
+Monitorar é pedir ao sistema que consulte o Diário de Justiça Eletrônico Nacional todos os dias por uma OAB, pelo nome de uma parte ou por um número de processo, e guarde o que encontrar. A rotina roda às **04h** (últimos 7 dias), **10h** e **16h** (últimos 3 dias), horário de Brasília.
+
+Só administrador, professor e orientador acessam o monitoramento, e o menu **DJEN** só aparece quando a integração está habilitada para o NPJ.
+
+### 4.2 Procedimentos
+
+**4.2.1** Confira a unidade ativa no cabeçalho: o item monitorado e as publicações dele pertencem a essa unidade. Abra **DJEN › Monitoramento**. Na dúvida, clique no **?** ao lado do título.
+
+![Ajuda do monitoramento](images/djen-monitoramento-ajuda.png)
+
+**4.2.2 Por OAB.** Na aba **OAB**, digite número/UF (por exemplo, **123456/MG**) e clique em **Adicionar ao monitoramento**. A rotina consulta essa OAB em todos os tribunais. Para trazer já as publicações recentes, clique em **Buscar agora**.
+
+![Aba OAB](images/djen-monitoramento-oab.png)
+
+**4.2.3 Por nome da parte.** Na aba **Nome da Parte**, digite o nome e clique em **Adicionar** (ou use **Selecionar Atendidos** para trazer o nome e as variações de um atendido). **Escolha pelo menos um tribunal** em **Tribunais** e clique em **Adicionar nomes ao monitoramento**. Cada tribunal marcado é uma consulta separada, só nele. Sem tribunal, o sistema não deixa monitorar.
+
+![Aviso de tribunal obrigatório para monitorar por nome](images/djen-monitoramento-parte.png)
+
+**4.2.4 Por número do processo.** Na aba **Número do Processo**, informe o número CNJ e clique em **Adicionar ao monitoramento**. Processos de casos com número CNJ já entram sozinhos, com a marca **Cadastro automático**. **Buscar todas as publicações** traz o histórico completo do processo.
+
+**4.2.5** Para conferir as consultas, abra **Logs de varredura** e clique numa linha: aparecem a situação, a duração, os parâmetros usados e o erro, se houver. Na busca por nome, há uma linha para cada tribunal.
+
+![Logs de varredura](images/djen-monitoramento-logs.png)
+
+### 4.3 Observações
+
+- **Pausar** suspende o item na rotina; **Remover** tira o item do monitoramento. Nos dois casos, as publicações já recebidas continuam no acervo.
+- O período da busca manual vai até 30 dias, com até 10 tribunais. A rotina automática usa as janelas de 7 e 3 dias.
+- Prefira o nome completo e os tribunais em que a parte de fato litiga: nomes comuns trazem homônimos.
+- Se a tela avisar que o monitoramento automático está desligado, só as buscas manuais funcionam naquele ambiente.
+
+## 5. Triagem e importação de publicações do DJEN
+
+### 5.1 Definição
+
+Toda publicação capturada fica no acervo como **Não analisado** até alguém decidir: **importar** (vincular ao processo, ou criar o processo sem caso) ou **descartar**. Importar uma publicação de processo de caso gera evento no caso e avisa a equipe.
+
+Administrador, professor e orientador fazem a triagem. Os demais papéis veem só as publicações já vinculadas.
+
+### 5.2 Procedimentos
+
+**5.2.1** Abra **DJEN › Publicações** e escolha **Situação: Não analisado**. Use os outros filtros para reduzir a lista: nome da parte, número do processo, OAB, tribunal, período.
+
+![Publicações do DJEN](images/djen-publicacoes.png)
+
+**5.2.2** Clique na seta à direita da linha para ler o trecho. Em **Parte para importar**, confira o atendido sugerido; se estiver errado, clique em **Escolher outro atendido**.
+
+**5.2.3** Clique em **Confirmar parte e importar**. A situação passa a **Importado** e aparece o link para o processo.
+
+![Importação de uma publicação com a parte sugerida](images/djen-publicacoes-importar-linha.png)
+
+**5.2.4** Para várias publicações, marque as linhas (ou **Selecionar todas**) e clique em **Importar**. Confira na janela quantas estão aptas e confirme. As que precisam de revisão da parte ficam de fora e devem ser importadas uma a uma.
+
+![Importação em lote](images/djen-importar-lote.png)
+
+**5.2.5** O que não interessa ao NPJ vai para **Descartar**. A publicação continua no acervo, com a situação **Descartado**.
+
+**5.2.6** Para ler o texto integral, os advogados e o histórico, clique no olho da linha.
+
+### 5.3 Observações
+
+- O atendido sugerido vem do nome completo ou de uma variação cadastrada em **Nomes para o DJEN**, na ficha do atendido. Cadastrar as variações (siglas, grafias antigas) melhora as sugestões.
+- Importar uma publicação de processo que ainda não existe cria um **processo sem caso**, com a parte escolhida. Depois, pela tela do processo, é possível vinculá-lo a um caso.
+- Para avaliar relevância sem importar nem descartar, use **DJEN › Acervo para treino** e os contextos de classificação (Manual, seção 16.3).
+
+## 6. Cadastro de processo sem caso
+
+### 6.1 Definição
+
+Processo sem caso é o processo acompanhado pelo NPJ sem abertura de caso e sem triagem das partes — por exemplo, os processos da Procuradoria. Ele aparece em **Processos** e, com número CNJ, entra no monitoramento do DJEN.
+
+Podem cadastrar: administrador, professor, orientador e colaborador de projeto.
+
+### 6.2 Procedimentos
+
+**6.2.1** Confira a unidade ativa e abra **Processos › Novo processo sem caso**.
+
+**6.2.2** Preencha espécie, número (com ou sem máscara), vara e, se houver, link, valores, datas, identificação e observações.
+
+**6.2.3** Em **Partes**, clique em **Selecionar Atendidos** para escolher quem já tem cadastro. Se a parte não tiver, clique em **Cadastrar parte sem triagem**, informe o nome (CPF, CNPJ e observações são opcionais) e clique em **Cadastrar**.
+
+![Cadastro de parte sem triagem](images/processo-parte-sem-triagem.png)
+
+**6.2.4** Se quiser, indique o polo de cada parte e clique em **Criar Processo**.
+
+![Partes do processo, com a parte sem triagem no polo passivo](images/processo-novo-partes.png)
+
+**6.2.5** Na tela do processo, clique em **Buscar todas as publicações** para trazer de imediato o histórico do DJEN.
+
+![Processo sem caso com a publicação encontrada](images/processo-sem-caso-detalhe.png)
+
+### 6.3 Observações
+
+- Antes de cadastrar a parte sem triagem, busque pelo nome: ela pode já existir como atendido.
+- A parte sem triagem fica com o selo **Sem triagem** e pode ser completada depois na ficha do atendido, onde também se cadastram as variações do nome para o DJEN.
+- Se o processo passar a ter caso, use **Vincular a caso** na tela do processo.

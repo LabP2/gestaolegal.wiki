@@ -1,4 +1,4 @@
-Manual de uso do Gestão Legal, atualizado para a **versão 3.0** em 07/09/2026. As capturas foram feitas em 03/09/2026 e podem não mostrar os controles acrescentados depois; as instruções abaixo incluem as mudanças até 07/09/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
+Manual de uso do Gestão Legal, atualizado para a **versão 3.0** em 20/11/2026. A maior parte das capturas foi feita em 03/09/2026 e pode não mostrar os controles acrescentados depois; as capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, foram feitas em 20/11/2026, com dados fictícios. As instruções abaixo incluem as mudanças até 20/11/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
 Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
 
@@ -18,6 +18,8 @@ Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.co
 | 12 | [Relatórios](#user-content-12-relatórios) |
 | 13 | [Usuários](#user-content-13-usuários) |
 | 14 | [Unidades](#user-content-14-unidades) |
+| 15 | [Processos e partes sem triagem](#user-content-15-processos-e-partes-sem-triagem) |
+| 16 | [DJEN — Diário de Justiça Eletrônico Nacional](#user-content-16-djen) |
 
 ## 1. Primeiros passos
 
@@ -46,9 +48,13 @@ A tela inicial reúne atalhos para as áreas do sistema. Cada pessoa vê só os 
 
 ![Tela inicial](images/home.png)
 
-### 1.4 Unidade ativa
+### 1.4 NPJ e unidade ativa
 
-As capturas desta seção foram feitas na interface local em 24/10/2026, com dados fictícios para ilustrar o exemplo.
+As capturas desta seção foram feitas na interface local em 24/10/2026 e 20/11/2026, com dados fictícios para ilustrar o exemplo.
+
+O cabeçalho mostra, à esquerda do seletor de unidade, a sigla e o nome do núcleo de prática jurídica (NPJ) a que a sua conta pertence — na DAJ, **DAJ · Divisão de Assistência Judiciária**. O NPJ vem da própria conta: não há nada a escolher no login, e você só vê os dados do seu NPJ. Os textos que antes diziam "DAJ" de forma fixa passam a usar a sigla do seu NPJ.
+
+![Cabeçalho com a sigla e o nome do NPJ, o seletor de unidade e o sino de notificações](images/npj-cabecalho.png)
 
 Confira a unidade no cabeçalho antes de consultar ou cadastrar. Quem tem acesso a mais de uma pode trocá-la no seletor; quem tem apenas uma vê sua sigla. O administrador também precisa estar vinculado à unidade e trabalha com uma por vez.
 
@@ -112,6 +118,12 @@ A lista permite buscar por nome, filtrar entre atendidos e assistidos e incluir 
 A tela de detalhe reúne os dados cadastrais, o endereço, os casos e as orientações jurídicas da pessoa.
 
 ![Detalhe do atendido](images/atendido-detalhe.png)
+
+Quando o DJEN está habilitado para o NPJ, a tela de detalhe também traz o cartão **Nomes para o DJEN**: outras formas como a pessoa aparece nas publicações (sigla, grafia antiga, nome abreviado). Essas variações entram na busca por parte do DJEN e no filtro **Nome da parte** da lista de processos. Administrador, professor, orientador e colaborador de projeto podem incluir e remover variações.
+
+Atendidos cadastrados pelo atalho de processo sem caso aparecem com o selo **Sem triagem** (seção 15.3).
+
+![Ficha de uma parte sem triagem, com o selo Sem triagem e o cartão Nomes para o DJEN](images/atendido-nomes-djen.png)
 
 ### 2.3 Tornar um atendido em assistido
 
@@ -228,6 +240,7 @@ Mostra a unidade do caso e reúne em um lugar só: dados e responsáveis, descri
 ### 6.5 Processos e arquivos
 
 - **Novo Processo** registra número, espécie, vara, link, valores da causa e observações do processo judicial ligado ao caso. O número é tratado como texto, preservando zeros à esquerda e pontuação (até 25 caracteres). Os valores inicial e atual aceitam centavos, por exemplo **1.234,56**. A edição carrega os dados existentes; um número já cadastrado é recusado com a mensagem **Já existe um processo cadastrado com esse número.** Excluir processo é ação de administrador.
+- O processo também aparece em **Processos** no menu lateral (seção 15). Com o DJEN habilitado, um processo de caso com número CNJ entra automaticamente no monitoramento, e as publicações dele viram eventos do caso (seção 7.4).
 - **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Cada anexo pode ser baixado, **substituído** (o ícone do meio) ou removido.
 
 ### 6.6 Links de roteiro
@@ -263,6 +276,12 @@ Quando aparece **Arquivo indisponível no acervo original**, o registro do anexo
 
 O ícone de lixeira remove o evento. **Podem excluir o administrador e quem criou o evento** — para os demais, o sistema recusa a operação. Os anexos são removidos junto.
 
+### 7.4 Eventos vindos do DJEN
+
+Quando uma publicação do DJEN é vinculada a um processo de caso, o sistema cria um evento com a origem **DJEN**. O tipo, a data, a descrição e o caso desse evento vêm da publicação e ficam travados na edição; o ícone de jornal na linha abre a publicação. O seletor **Todas as origens** filtra os eventos manuais ou os do DJEN. Se a publicação for cancelada no DJEN, o selo indica o cancelamento.
+
+![Tabela de eventos do caso com um evento de origem DJEN e o filtro de origem](images/caso-eventos-djen.png)
+
 ***
 
 ## 8. Lembretes e histórico
@@ -277,9 +296,13 @@ O ícone de lixeira remove o evento. **Podem excluir o administrador e quem crio
 
 ## 9. Notificações
 
-O sino no alto da tela e o item **Notificações** no menu levam à lista de avisos: casos em que você foi incluído, eventos novos, lembretes atribuídos a você e a abertura do plantão.
+O sino no alto da tela e o item **Notificações** no menu levam à lista de avisos: casos em que você foi incluído, eventos novos, lembretes atribuídos a você, a abertura do plantão e, com o DJEN habilitado, as publicações novas ou canceladas nos casos de que você participa.
 
 ![Lista de notificações](images/notificacoes.png)
+
+Os avisos do DJEN têm o selo **djen** e o título **Nova publicação no DJEN no caso N**. A equipe do caso recebe um aviso por caso a cada captura, com o trecho inicial da publicação.
+
+![Notificações de publicações do DJEN para o estagiário do caso](images/notificacoes-djen.png)
 
 - O **envelope fechado e o fundo destacado** marcam as não lidas; o envelope aberto, as já lidas. Abrir o aviso o marca como lido.
 - **Abrir** leva ao caso, ao evento ou à escala do plantão, conforme o aviso.
@@ -411,3 +434,160 @@ O menu do seu nome, no rodapé da barra lateral, leva a **Meu Perfil** — com d
 Somente o administrador acessa **Unidades** no menu lateral. **Nova unidade** pede nome e sigla. Na edição, a opção **Unidade ativa** permite desativar sem apagar os registros.
 
 A lista administrativa inclui as inativas. Use **Reativar** para marcá-las como ativas novamente. Unidades inativas deixam de aparecer no seletor. Os vínculos são preservados; para retirar o vínculo de uma pessoa, ajuste seu cadastro. O vínculo das pessoas é definido em **Gestão de Usuários**, no campo **Unidades** do cadastro ou da edição.
+
+***
+
+## 15. Processos e partes sem triagem
+
+As capturas desta seção e da seção 16 foram feitas em 20/11/2026, em ambiente de demonstração, com nomes, números de processo e publicações fictícios.
+
+### 15.1 Lista de processos
+
+**Processos › Lista de processos** reúne os processos da unidade ativa: os ligados a casos e os acompanhados **sem caso**. Os filtros são **Nome da parte** (aceita também as variações cadastradas em Nomes para o DJEN), **Número** (com ou sem máscara), período de **Distribuição**, **Status** (ativos ou inativos) e **Caso** (com e sem caso, só com caso, só sem caso). A coluna **DJEN** mostra quantas publicações estão vinculadas ao processo. Nas ações, o olho abre o processo e a pasta abre o caso, quando houver.
+
+![Lista de processos com processos de caso e sem caso](images/processos-lista.png)
+
+### 15.2 Processo sem caso
+
+Serve para acompanhar processos sem abrir caso nem fazer triagem — por exemplo, os da Procuradoria ou de uma entidade parceira. Podem cadastrar: administrador, professor, orientador e colaborador de projeto.
+
+1. **Processos › Novo processo sem caso**;
+2. Preencha os dados do processo (espécie, número, vara, valores, datas e observações), como no processo de caso (seção 6.5);
+3. Em **Partes**, inclua pelo menos uma parte: **Selecionar Atendidos** busca quem já está cadastrado, e **Cadastrar parte sem triagem** cria a parte na hora (seção 15.3). O **polo** de cada parte é opcional: polo ativo, polo passivo ou outro;
+4. Clique em **Criar Processo**.
+
+![Partes do novo processo sem caso, com uma parte sem triagem no polo passivo](images/processo-novo-partes.png)
+
+Com número CNJ e o DJEN habilitado, o sistema busca o histórico de publicações do processo e passa a monitorá-lo.
+
+A tela do processo mostra o selo **Sem caso**, as partes com polo e selo, e o cartão **Publicações no DJEN**, com a data da última consulta e o botão **Buscar todas as publicações**, que consulta todo o histórico disponível no DJEN, sem filtro de período nem de tribunal, preservando o que já foi recebido. Os botões do alto permitem **Vincular a caso** (informe o número do caso ou busque pela descrição), **Inativar** e **Editar**. Inativar tira o processo da lista de ativos; as publicações continuam vinculadas.
+
+![Tela do processo sem caso, com partes e publicações do DJEN](images/processo-sem-caso-detalhe.png)
+
+### 15.3 Parte sem triagem
+
+É um cadastro simplificado, para partes que não passam pela triagem socioeconômica: órgão público, empresa, parte contrária. Pede só o **nome**, e opcionalmente **CPF**, **CNPJ** e **observações**. A parte fica marcada como **Sem triagem**, conta como assistida para fins de processo e pode ser completada depois pela edição do atendido.
+
+![Diálogo Cadastrar parte sem triagem](images/processo-parte-sem-triagem.png)
+
+***
+
+## 16. DJEN
+
+O Gestão Legal captura as publicações do **Diário de Justiça Eletrônico Nacional (DJEN)** por OAB, por nome da parte e por número do processo, guarda todas no acervo do NPJ e vincula aos processos cadastrados. O menu **DJEN** só aparece quando a integração está habilitada para o seu NPJ. Os dados seguem a unidade ativa.
+
+| Tela | Quem acessa |
+|---|---|
+| **DJEN › Publicações** | Todos os papéis. Administrador, professor e orientador veem todo o acervo e trabalham as publicações; colaborador de projeto vê as publicações já vinculadas a casos da unidade; estagiário e colaborador externo veem só as dos casos de que participam. |
+| **DJEN › Monitoramento** | Administrador, professor e orientador. |
+| **DJEN › Acervo para treino** | Administrador, professor e orientador. |
+
+### 16.1 Monitoramento
+
+**DJEN › Monitoramento** organiza o que o sistema acompanha, em quatro abas: **OAB**, **Nome da Parte**, **Número do Processo** e **Logs de varredura**. O botão **?**, ao lado do título, abre um resumo de como cada tipo consulta o DJEN.
+
+![Ajuda do monitoramento, aberta pelo botão de interrogação](images/djen-monitoramento-ajuda.png)
+
+**Rotina automática.** Roda todos os dias às **04h**, com janela dos últimos **7 dias**, e às **10h** e **16h**, com janela dos últimos **3 dias**, sempre no horário de Brasília. Percorre todos os itens ativos de todas as abas. As buscas preservam as decisões já tomadas: uma publicação importada ou descartada não volta a ficar pendente. Quando a rotina está desligada no ambiente (o que acontece em ambientes de teste), a tela avisa que **o monitoramento automático está desligado** e as buscas manuais continuam disponíveis.
+
+**O que cada tipo consulta:**
+
+- **OAB** e **número do processo** consultam **todos os tribunais**. Na busca manual, o seletor **Tribunais** pode restringir a consulta; sem tribunal marcado, busca em todos.
+- **Nome da parte** consulta **só os tribunais selecionados**, e escolher **pelo menos um tribunal é obrigatório** para monitorar. **Cada tribunal gera uma consulta separada**: marcar TJMG e TRF6 faz duas consultas, que aparecem como duas linhas nos logs. Isso evita trazer homônimos do país inteiro. Se o mesmo nome for monitorado mais de uma vez com tribunais diferentes, a rotina consulta a união desses tribunais.
+
+**Abas OAB e Número do Processo.** Informe a OAB no formato número/UF (por exemplo, **123456/MG**) ou o número CNJ. **Unidade ativa**, **Período** (até 30 dias) e **Tribunais** (até 10) valem para a busca manual. Os botões:
+
+- **Adicionar ao monitoramento** — inclui o item na rotina automática;
+- **Buscar agora** — consulta o período e os tribunais do formulário e salva o que encontrar;
+- **Buscar todas as publicações** (só na aba de processo) — consulta todo o histórico do processo, em todos os tribunais, sem usar o período;
+- **Buscar todos** — consulta, com os mesmos filtros, todos os itens ativos da aba.
+
+![Aba OAB do monitoramento, com duas OABs monitoradas](images/djen-monitoramento-oab.png)
+
+Em **Itens monitorados**, cada linha mostra a unidade, se está ativa ou pausada, os tribunais e a data do último sucesso. **Buscar agora** consulta só aquele item; **Pausar**/**Retomar** suspende ou volta a incluir o item na rotina; **Remover** tira o item do monitoramento. Pausar ou remover **mantém as publicações** já recebidas.
+
+Na aba de processo, os processos de casos com número CNJ entram sozinhos, com a marca **Cadastro automático**. O número do processo é um link para a tela dele quando há processo cadastrado na unidade.
+
+![Aba Número do Processo, com processos incluídos automaticamente](images/djen-monitoramento-processo.png)
+
+**Aba Nome da Parte.** Digite o nome e clique em **Adicionar** (até 5 nomes por busca), ou use **Selecionar Atendidos** para trazer o nome e as variações de atendidos cadastrados. Selecione os tribunais e clique em **Adicionar nomes ao monitoramento**. Sem tribunal, o sistema recusa com o aviso **Selecione ao menos um tribunal para monitorar este nome. Todos vale apenas para a busca manual.**
+
+![Aba Nome da Parte com o aviso de tribunal obrigatório](images/djen-monitoramento-parte.png)
+
+**Buscar agora**, nessa aba, é a busca manual: aceita **Todos (busca manual)** nos tribunais e mostra o resultado logo abaixo, com cada publicação, o tribunal, o tipo, as partes e um trecho do texto. Os selos indicam se o processo **não está cadastrado**, se é **processo de caso** ou **sem caso** e se a publicação **já está na tela operacional**. Para trabalhar o resultado:
+
+1. Marque as publicações (**Marcar todas as que ainda não foram importadas** ou **Marcar as desta página**);
+2. Se houver processo que ainda não existe no sistema, escolha em **Parte dos processos novos** o atendido que será a parte. A lista oferece os atendidos trazidos por **Selecionar Atendidos**; os processos novos são criados sem caso;
+3. Clique em **Importar selecionadas**, que vincula ao processo existente ou cria o processo sem caso e marca a publicação como relevante; ou em **Descartar publicações**.
+
+Tudo o que a busca encontra fica salvo no acervo, mesmo sem importar; dá para trabalhar depois em **DJEN › Publicações**. Se o DJEN tiver mais resultados que o limite, a tela pede para reduzir o período.
+
+![Resultado da busca manual por nome da parte](images/djen-busca-parte-resultado.png)
+
+**Logs de varredura.** Cada consulta, manual ou automática, vira uma linha com horário de Brasília, tipo, modo de execução, situação (**aguardando**, **executando**, **ok**, **parcial**, **erro** ou **interrompida**) e o total de publicações encontradas e novas. Clique na linha para ver a unidade, a execução, o fim, a duração, os parâmetros usados (período, tribunal, valor) e a mensagem de erro, quando houver. Filtre por período, situação, tipo, execução e unidade e clique em **Filtrar / atualizar**. O histórico é mantido por 90 dias.
+
+![Logs de varredura, com uma consulta por nome expandida mostrando o tribunal consultado](images/djen-monitoramento-logs.png)
+
+### 16.2 Publicações
+
+**DJEN › Publicações** é a tela de trabalho do acervo. Para administrador, professor e orientador, os filtros são **Nome da parte**, **Variações do nome** (separadas por ponto e vírgula ou uma por linha, até 20), **Polo da parte**, **Número do processo**, **OAB**, **Origem da consulta** (nome da parte, OAB ou número do processo), **Tribunais**, período e **Situação** (**Não analisado**, **Importado** ou **Descartado**). Em **Filtros avançados** ficam o contexto de classificação e a sugestão do modelo. Os filtros se aplicam sozinhos e ficam no endereço da página.
+
+A tabela mostra data e tribunal, processo (com link quando já vinculado), partes, o **atendido sugerido** — encontrado pelo nome completo ou por uma variação cadastrada — e a situação.
+
+![Publicações do DJEN, com filtros, ações em lote e tabela](images/djen-publicacoes.png)
+
+**Importar uma publicação.** Clique na seta da linha (**Revisar**) para ler o trecho e conferir a **Parte para importar**. Ajuste com **Escolher outro atendido**, se for o caso, e clique em **Confirmar parte e importar**. O ícone ao lado do olho faz o mesmo. A importação vincula a publicação ao processo existente ou cria um processo sem caso com a parte escolhida. Se o processo for de um caso, a publicação vira evento do caso e a equipe recebe notificação.
+
+![Linha expandida com a parte sugerida e o botão Confirmar parte e importar](images/djen-publicacoes-importar-linha.png)
+
+**Ações em lote.** Marque as publicações, ou use **Selecionar todas** para pegar todo o resultado do filtro, e escolha:
+
+- **Exportar selecionadas** — baixa uma planilha CSV;
+- **Importar** — abre a confirmação, onde você escolhe entre as selecionadas e todas do filtro e vê quantas estão aptas e quantas ficaram de fora (já importadas ou com a parte por revisar);
+- **Descartar** — marca como descartadas; elas continuam no acervo.
+
+Em **Avaliar contextos ao importar ou descartar**, é possível aplicar a mesma avaliação aos contextos de classificação marcados (seção 16.3). Avaliações manuais anteriores são preservadas.
+
+![Confirmação de importação em lote](images/djen-importar-lote.png)
+
+**Ler uma publicação.** O olho abre o texto integral, os destinatários por polo, os advogados, os links para o documento no tribunal e para a certidão do DJEN (PDF) e o **Histórico da classificação**. Os botões levam ao caso, ao processo e à **operação** da publicação, onde a coordenação pode **Vincular a processo** (informando o número do caso e escolhendo o processo) ou **Descartar** uma publicação pendente.
+
+![Detalhe de uma publicação importada](images/djen-publicacao-detalhe.png)
+
+**Para os demais papéis.** Colaborador de projeto, estagiário e colaborador externo veem uma lista simplificada, só com publicações já vinculadas a casos, com busca por texto, filtros e atalhos para a publicação e para o caso. Um aviso no alto informa quando a rotina ainda não rodou para o NPJ ou está há mais de dois dias úteis sem sincronizar. O administrador vê, nesse aviso, o botão **Rodar agora**.
+
+![Lista de publicações vista pelo estagiário, só com as dos seus casos](images/djen-publicacoes-estagiario.png)
+
+### 16.3 Acervo para treino e contextos de classificação
+
+**DJEN › Acervo para treino** serve para classificar a relevância das publicações **sem criar vínculos** com processos ou casos. A classificação é feita dentro de um **contexto**: um recorte do acervo com um objetivo, como "publicações em que a associação X é parte e que exigem providência". Três informações convivem e são independentes:
+
+- a **situação operacional** — se a publicação foi importada, vinculada ou descartada no trabalho do NPJ;
+- a **avaliação no contexto** — se ela é relevante, irrelevante ou ainda não analisada para aquele contexto;
+- a **sugestão do modelo** — palpite do classificador experimental, que nunca é decisão.
+
+Uma publicação pode, por exemplo, estar descartada na operação e ainda não avaliada num contexto.
+
+**Criar um contexto.**
+
+1. Preencha, em **Critérios do contexto**, os filtros que definem o recorte: nome da parte e variações, polo, número do processo, OAB, origem da consulta, tribunais e período;
+2. Clique em **Criar contexto**, dê um **nome** e descreva o objetivo;
+3. Clique em **Salvar contexto**.
+
+Os **Filtros de revisão** (situação operacional, avaliação, sugestão do modelo) não entram nos critérios. Sem critérios, o contexto abrange todo o acervo da unidade. Publicações novas compatíveis entram sozinhas; datas preenchidas fixam o período. Salvar não classifica nada nem inicia treinamento.
+
+![Criação de um contexto a partir dos critérios preenchidos](images/djen-criar-contexto.png)
+
+Com o contexto escolhido em **Contexto de classificação**, o painel mostra a descrição, os critérios, a contagem de relevantes, irrelevantes e não analisadas e o histórico de treinamentos. **Editar contexto** permite revisar os critérios, com prévia do impacto, ou excluir o contexto; excluir apaga só o contexto e as avaliações dele, sem tocar em publicações, processos, casos ou outros contextos.
+
+![Painel do contexto selecionado](images/djen-contexto-painel.png)
+
+**Classificar.** Cada cartão traz o texto integral, as partes por polo, a situação operacional, a avaliação no contexto e os botões **Relevante** e **Irrelevante**; a borda fica verde para relevante, cinza para irrelevante e vermelha para não analisada. **Detalhes e histórico**, no rodapé do cartão, mostra os dados da captura e as avaliações anteriores. Para classificar várias de uma vez, marque os cartões e use **Classificar selecionadas**.
+
+Ao entrar num contexto, a fila abre em **Avaliação neste contexto: Não analisado**: o cartão classificado sai da fila. Com **Todas**, ele permanece na tela com a cor nova. Logo após classificar, o aviso no alto oferece **Desfazer** por alguns segundos, que restaura a avaliação anterior.
+
+![Cartões classificados no contexto, com bordas verdes para as relevantes](images/djen-classificacao-cards.png)
+
+![Aviso com a opção Desfazer logo após classificar como irrelevante](images/djen-classificacao-desfazer.png)
+
+**Treinar o modelo experimental.** O botão **Treinar modelo experimental** fica disponível quando o contexto tem pelo menos 200 exemplos utilizáveis, 50 de cada classe, de pelo menos 10 processos distintos. O treinamento roda em segundo plano; o painel mostra etapas, log, exemplos usados, divisão das bases e métricas (precisão, revocação, F1 e matriz de confusão). O modelo apenas **sugere** relevante ou irrelevante — a sugestão aparece no filtro **Sugestão do modelo** — e não importa nem descarta nada.
