@@ -484,11 +484,11 @@ O Gestão Legal captura as publicações do **Diário de Justiça Eletrônico Na
 
 ### 16.1 Monitoramento
 
-**DJEN › Monitoramento** organiza o que o sistema acompanha, em quatro abas: **OAB**, **Nome da Parte**, **Número do Processo** e **Logs de varredura**. O botão **?**, ao lado do título, abre um resumo de como cada tipo consulta o DJEN; ele também entra com o PR #430.
+**DJEN › Monitoramento** organiza o que o sistema acompanha, em quatro abas: **OAB**, **Nome da Parte**, **Número do Processo** e **Logs de varredura**. O botão **?**, ao lado do título, abre um resumo de como cada tipo consulta o DJEN.
 
 ![Ajuda do monitoramento, aberta pelo botão de interrogação](images/djen-monitoramento-ajuda.png)
 
-**Rotina automática.** Roda todos os dias às **04h**, com janela dos últimos **7 dias**, e às **10h** e **16h**, com janela dos últimos **3 dias**, sempre no horário de Brasília. Percorre todos os itens ativos de todas as abas. As buscas preservam as decisões já tomadas: uma publicação importada ou descartada não volta a ficar pendente. Quando a rotina está desligada no ambiente (o que acontece em ambientes de teste), a tela avisa que **o monitoramento automático está desligado** e as buscas manuais continuam disponíveis.
+**Rotina automática.** Roda todos os dias às **04h**, **10h** e **16h**, no horário de Brasília, e percorre todos os itens ativos de todas as abas. **Processos** são consultados pelo número, com o **histórico completo** a cada rodada: a rotina traz também as publicações anteriores ao cadastro e percebe cancelamentos antigos. **OAB** e **nome da parte** usam janela de datas: os últimos **7 dias** às 04h e os últimos **3 dias** às 10h e 16h. Se um desses itens ficar sem sucesso por mais tempo, a rotina recupera o período desde o último sucesso. As buscas preservam as decisões já tomadas: uma publicação importada ou descartada não volta a ficar pendente. Quando a rotina está desligada no ambiente (o que acontece em ambientes de teste), a tela avisa que **o monitoramento automático está desligado** e as buscas manuais continuam disponíveis.
 
 **O que cada tipo consulta:**
 
@@ -506,7 +506,7 @@ O Gestão Legal captura as publicações do **Diário de Justiça Eletrônico Na
 
 Em **Itens monitorados**, cada linha mostra a unidade, se está ativa ou pausada, os tribunais e a data do último sucesso. **Buscar agora** consulta só aquele item; **Pausar**/**Retomar** suspende ou volta a incluir o item na rotina; **Remover** tira o item do monitoramento. Pausar ou remover **mantém as publicações** já recebidas.
 
-Na aba de processo, os processos de casos com número CNJ entram sozinhos, com a marca **Cadastro automático**. O número do processo é um link para a tela dele quando há processo cadastrado na unidade.
+Na aba de processo, os processos de casos com número CNJ entram sozinhos, com a marca **Cadastro automático**. O número precisa estar no **padrão CNJ, com 20 dígitos** (NNNNNNN-DD.AAAA.J.TR.OOOO). Processo com número incompleto ou em outro formato **não é monitorado**, e o cartão **Publicações no DJEN** da tela do processo avisa isso. Corrigido o número, o processo entra no monitoramento e a rodada seguinte traz o histórico completo. O número do processo é um link para a tela dele quando há processo cadastrado na unidade.
 
 ![Aba Número do Processo, com processos incluídos automaticamente](images/djen-monitoramento-processo.png)
 
@@ -528,11 +528,11 @@ Tudo o que a busca encontra fica salvo no acervo, mesmo sem importar; dá para t
 
 ![Logs de varredura, com uma consulta por nome expandida mostrando o tribunal consultado](images/djen-monitoramento-logs.png)
 
-**Execuções da rotina.** *Esta tela entra com o PR #430 e só estará disponível depois que ele for incorporado à versão em uso.* O botão **Ver execuções**, no canto superior direito do Monitoramento, abre **Execuções do monitoramento**: uma linha para cada rodada da rotina automática (04h, 10h e 16h), da mais recente para a mais antiga. Os logs de varredura mostram consulta por consulta; esta tela agrupa as consultas pela rodada que as fez.
+**Execuções da rotina.** O botão **Ver execuções**, no canto superior direito do Monitoramento, abre **Execuções do monitoramento**: uma linha para cada rodada da rotina automática (04h, 10h e 16h), da mais recente para a mais antiga. Os logs de varredura mostram consulta por consulta; esta tela agrupa as consultas pela rodada que as fez.
 
 ![Botão Ver execuções no cabeçalho do Monitoramento](images/djen-execucoes-link.png)
 
-Cada linha mostra a situação, o horário de início (Brasília), o número da execução, a duração, a janela consultada (7 ou 3 dias), as publicações novas, atualizadas e vinculadas e um resumo das consultas, por exemplo **7 consultas, todas OK** ou **7 consultas · 1 com falha ou incompletas**. As execuções são **paginadas de 30 em 30**, com **Anterior** e **Próxima**, e podem ser filtradas por período e situação em **Filtrar / atualizar**. O histórico é mantido por 90 dias.
+Cada linha mostra a situação, o horário de início (Brasília), o número da execução, a duração, a janela usada para OAB e nome da parte (7 ou 3 dias; processos são sempre consultados pelo histórico completo), as publicações novas, atualizadas e vinculadas e um resumo das consultas, por exemplo **7 consultas, todas OK** ou **7 consultas · 1 com falha ou incompletas**. As execuções são **paginadas de 30 em 30**, com **Anterior** e **Próxima**, e podem ser filtradas por período e situação em **Filtrar / atualizar**. O histórico é mantido por 90 dias.
 
 ![Lista de execuções do monitoramento](images/djen-execucoes-lista.png)
 

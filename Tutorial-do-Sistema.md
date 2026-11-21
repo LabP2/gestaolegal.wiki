@@ -118,7 +118,7 @@ Quem esqueceu a senha redefine sozinho, por e-mail, sem depender do administrado
 
 ### 4.1 Definição
 
-Monitorar é pedir ao sistema que consulte o Diário de Justiça Eletrônico Nacional todos os dias por uma OAB, pelo nome de uma parte ou por um número de processo, e guarde o que encontrar. A rotina roda às **04h** (últimos 7 dias), **10h** e **16h** (últimos 3 dias), horário de Brasília.
+Monitorar é pedir ao sistema que consulte o Diário de Justiça Eletrônico Nacional todos os dias por uma OAB, pelo nome de uma parte ou por um número de processo, e guarde o que encontrar. A rotina roda às **04h**, **10h** e **16h**, horário de Brasília. Processos são consultados pelo histórico completo; OAB e nome da parte, pelos últimos 7 dias (04h) ou 3 dias (10h e 16h).
 
 Só administrador, professor e orientador acessam o monitoramento, e o menu **DJEN** só aparece quando a integração está habilitada para o NPJ.
 
@@ -136,20 +136,20 @@ Só administrador, professor e orientador acessam o monitoramento, e o menu **DJ
 
 ![Aviso de tribunal obrigatório para monitorar por nome](images/djen-monitoramento-parte.png)
 
-**4.2.4 Por número do processo.** Na aba **Número do Processo**, informe o número CNJ e clique em **Adicionar ao monitoramento**. Processos de casos com número CNJ já entram sozinhos, com a marca **Cadastro automático**. **Buscar todas as publicações** traz o histórico completo do processo.
+**4.2.4 Por número do processo.** Na aba **Número do Processo**, informe o número CNJ e clique em **Adicionar ao monitoramento**. Processos de casos com número CNJ já entram sozinhos, com a marca **Cadastro automático**. **Buscar todas as publicações** traz o histórico completo do processo. O número precisa ter os **20 dígitos do padrão CNJ**; com número incompleto, o processo não é monitorado e a tela do processo avisa.
 
 **4.2.5** Para conferir as consultas, abra **Logs de varredura** e clique numa linha: aparecem a situação, a duração, os parâmetros usados e o erro, se houver. Na busca por nome, há uma linha para cada tribunal.
 
 ![Logs de varredura](images/djen-monitoramento-logs.png)
 
-**4.2.6** Para acompanhar a rotina automática como um todo, clique em **Ver execuções**, no alto do Monitoramento (tela incluída pelo PR #430). Cada linha é uma rodada da rotina, com a situação **OK**, **Parcial** ou **Erro**. Clique numa execução **Parcial** ou **Erro** para ver qual consulta falhou e por quê.
+**4.2.6** Para acompanhar a rotina automática como um todo, clique em **Ver execuções**, no alto do Monitoramento. Cada linha é uma rodada da rotina, com a situação **OK**, **Parcial** ou **Erro**. Clique numa execução **Parcial** ou **Erro** para ver qual consulta falhou e por quê.
 
 ![Execução parcial expandida](images/djen-execucao-parcial.png)
 
 ### 4.3 Observações
 
 - **Pausar** suspende o item na rotina; **Remover** tira o item do monitoramento. Nos dois casos, as publicações já recebidas continuam no acervo.
-- O período da busca manual vai até 30 dias, com até 10 tribunais. A rotina automática usa as janelas de 7 e 3 dias.
+- O período da busca manual vai até 30 dias, com até 10 tribunais. Na rotina automática, OAB e nome da parte usam as janelas de 7 e 3 dias; processos, o histórico completo.
 - Prefira o nome completo e os tribunais em que a parte de fato litiga: nomes comuns trazem homônimos.
 - Se a tela avisar que o monitoramento automático está desligado, só as buscas manuais funcionam naquele ambiente.
 - Uma consulta que falhou na rotina é repetida automaticamente na rodada seguinte, desde o último sucesso daquele item; as publicações do período não se perdem.
