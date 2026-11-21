@@ -1,4 +1,4 @@
-Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.0** em 20/11/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
+Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.5.1** em 21/11/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
 
 > As capturas dos tutoriais 1 a 3 são de 03/09/2026; os passos incorporam os controles posteriores de unidades. As dos tutoriais 4 a 6 são de 20/11/2026, feitas em ambiente de demonstração com dados fictícios.
 
@@ -186,7 +186,7 @@ Administrador, professor e orientador fazem a triagem. Os demais papéis veem s�
 
 - O atendido sugerido vem do nome completo ou de uma variação cadastrada em **Nomes para o DJEN**, na ficha do atendido. Cadastrar as variações (siglas, grafias antigas) melhora as sugestões.
 - Importar uma publicação de processo que ainda não existe cria um **processo sem caso**, com a parte escolhida. Depois, pela tela do processo, é possível vinculá-lo a um caso.
-- Para avaliar relevância sem importar nem descartar, use **DJEN › Acervo para treino** e os contextos de classificação (Manual, seção 16.3).
+- Para avaliar relevância sem importar nem descartar, existe **DJEN › Acervo para treino (experimental)**, com os contextos de classificação (Manual, seção 16.3). Por ser experimental, ainda não é para uso no dia a dia.
 
 ## 6. Cadastro de processo sem caso
 

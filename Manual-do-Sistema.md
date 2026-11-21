@@ -1,4 +1,4 @@
-Manual de uso do Gestão Legal, atualizado para a **versão 3.0** em 20/11/2026. A maior parte das capturas foi feita em 03/09/2026 e pode não mostrar os controles acrescentados depois; as capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, foram feitas em 20/11/2026, com dados fictícios. As instruções abaixo incluem as mudanças até 20/11/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
+Manual de uso do Gestão Legal, atualizado para a **versão 3.5.1** em 21/11/2026. A maior parte das capturas foi feita em 03/09/2026 e pode não mostrar os controles acrescentados depois; as capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, foram feitas em 20/11/2026, com dados fictícios. As instruções abaixo incluem as mudanças até 21/11/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
 Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
 
@@ -427,7 +427,7 @@ Cada pessoa troca a própria senha em **Meu Perfil › Alterar Senha**, informan
 
 ### 13.5 Meu perfil
 
-O menu do seu nome, no rodapé da barra lateral, leva a **Meu Perfil** — com dados pessoais, endereço, dados cadastrais, bolsa e agenda de atendimento — e é também por onde se sai do sistema. Da tela do perfil partem os botões **Editar** e **Alterar Senha**. O link **Termos de uso**, logo acima do seu nome, abre os termos, a política de privacidade e o aviso de cookies.
+O menu do seu nome, no rodapé da barra lateral, leva a **Meu Perfil** — com dados pessoais, endereço, dados cadastrais, bolsa e agenda de atendimento — e é também por onde se sai do sistema. Da tela do perfil partem os botões **Editar** e **Alterar Senha**. O link **Termos de uso**, logo acima do seu nome, abre os termos, a política de privacidade e o aviso de cookies. O último item do menu lateral, **Sobre**, mostra a versão do sistema e informa que o Gestão Legal é software livre, sob a licença GNU AGPL 3.0, com o código em [github.com/LabP2/gestaolegal](https://github.com/LabP2/gestaolegal), e um produto do [LabP2](https://labp2.direito.ufmg.br/) da Faculdade de Direito da UFMG.
 
 ## 14. Unidades
 
@@ -480,7 +480,9 @@ O Gestão Legal captura as publicações do **Diário de Justiça Eletrônico Na
 |---|---|
 | **DJEN › Publicações** | Todos os papéis. Administrador, professor e orientador veem todo o acervo e trabalham as publicações; colaborador de projeto vê as publicações já vinculadas a casos da unidade; estagiário e colaborador externo veem só as dos casos de que participam. |
 | **DJEN › Monitoramento** | Administrador, professor e orientador. |
-| **DJEN › Acervo para treino** | Administrador, professor e orientador. |
+| **DJEN › Acervo para treino (experimental)** | Administrador, professor e orientador. |
+
+No menu, os itens aparecem nessa ordem: **Publicações**, **Monitoramento** e, por último, **Acervo para treino (experimental)**.
 
 ### 16.1 Monitoramento
 
@@ -582,9 +584,11 @@ Em **Avaliar contextos ao importar ou descartar**, é possível aplicar a mesma 
 
 ![Lista de publicações vista pelo estagiário, só com as dos seus casos](images/djen-publicacoes-estagiario.png)
 
-### 16.3 Acervo para treino e contextos de classificação
+### 16.3 Acervo para treino (experimental) e contextos de classificação
 
-**DJEN › Acervo para treino** serve para classificar a relevância das publicações **sem criar vínculos** com processos ou casos. A classificação é feita dentro de um **contexto**: um recorte do acervo com um objetivo, como "publicações em que a associação X é parte e que exigem providência". Três informações convivem e são independentes:
+> O Acervo para treino é **experimental**: o uso no dia a dia do NPJ ainda não é recomendado. Para acompanhar, importar e descartar publicações, use **DJEN › Publicações** (seção 16.2).
+
+**DJEN › Acervo para treino (experimental)** serve para classificar a relevância das publicações **sem criar vínculos** com processos ou casos. A classificação é feita dentro de um **contexto**: um recorte do acervo com um objetivo, como "publicações em que a associação X é parte e que exigem providência". Três informações convivem e são independentes:
 
 - a **situação operacional** — se a publicação foi importada, vinculada ou descartada no trabalho do NPJ;
 - a **avaliação no contexto** — se ela é relevante, irrelevante ou ainda não analisada para aquele contexto;
