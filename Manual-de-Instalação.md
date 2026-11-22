@@ -26,7 +26,7 @@ Nada mais precisa ser instalado no servidor: Python, Node e MySQL vêm dentro da
 **1. Clone o repositório**
 
 ```bash
-git clone https://github.com/gestaolegalufmg/gestaolegal.git
+git clone https://github.com/LabP2/gestaolegal.git
 cd gestaolegal
 ```
 
@@ -132,7 +132,7 @@ O sistema envia e-mail em um caso: o link de **recuperação de senha**.
 
 - *Relay autenticado*: preencha `MAIL_RELAYHOST`, `MAIL_RELAYHOST_USERNAME` e `MAIL_RELAYHOST_PASSWORD`, e o mesmo contêiner passa a repassar as mensagens ao provedor, sem mudança de código.
 
-O passo a passo do DNS, as armadilhas conhecidas e o desenho completo estão em [`docs/email.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/email.md), no repositório.
+O passo a passo do DNS, as armadilhas conhecidas e o desenho completo estão em [`docs/email.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/email.md), no repositório.
 
 `FRONTEND_URL` precisa apontar para o endereço público do sistema: é ele que monta o link enviado no e-mail.
 
@@ -173,7 +173,7 @@ Os dados do MySQL ficam no volume `mysql_data`; as chaves DKIM, quando a entrega
 
 ### 6.1 Migrar anexos de uma instalação antiga
 
-O script [`scripts/migrar_arquivos_privados.py`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/scripts/migrar_arquivos_privados.py) lê o `.env` do diretório de execução. Prepare os mounts das origens antigas e execute, na ordem:
+O script [`scripts/migrar_arquivos_privados.py`](https://github.com/LabP2/gestaolegal/blob/master/scripts/migrar_arquivos_privados.py) lê o `.env` do diretório de execução. Prepare os mounts das origens antigas e execute, na ordem:
 
 1. **`inventario`**: informe os mapas `--origem PREFIXO=MOUNT`, `--arquivos-legado` quando houver arquivos gerais da v2 e `--manifesto` fora do repositório. Apenas o manifesto é gravado; confira as referências ausentes ou externas;
 2. **`aplicacao`**: com escritas da API suspensas e backup do banco e das origens conferido, informe o mesmo `--manifesto`, a `--raiz-privada` e `--backup-conferido`. O script copia os arquivos, verifica tamanho e SHA-256 e só então atualiza as referências no banco;
@@ -183,9 +183,9 @@ Os exemplos completos de argumentos estão no início do script. Adapte os camin
 
 ### 6.2 Unidades e escalas após a atualização
 
-Confira as unidades ativas e os vínculos dos usuários. A estrutura de unidades não importa automaticamente o banco de outra instalação; o procedimento específico está em [`docs/unidades.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/unidades.md) e no script de importação ali indicado.
+Confira as unidades ativas e os vínculos dos usuários. A estrutura de unidades não importa automaticamente o banco de outra instalação; o procedimento específico está em [`docs/unidades.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/unidades.md) e no script de importação ali indicado.
 
-A migração de escalas preserva os registros antigos em agrupamentos de **legado**, por unidade, somente para consulta. Crie uma **Nova escala** na interface para abrir inscrições. O downgrade é bloqueado quando existem escalas novas; nesse caso, voltar ao modelo anterior exige restauração de backup. Veja [`docs/escalas-plantao.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/escalas-plantao.md).
+A migração de escalas preserva os registros antigos em agrupamentos de **legado**, por unidade, somente para consulta. Crie uma **Nova escala** na interface para abrir inscrições. O downgrade é bloqueado quando existem escalas novas; nesse caso, voltar ao modelo anterior exige restauração de backup. Veja [`docs/escalas-plantao.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/escalas-plantao.md).
 
 ### 6.3 Servidor de QA
 

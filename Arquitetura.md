@@ -1,4 +1,4 @@
-Visão técnica do Gestão Legal 3.0, para quem vai mexer no código. Atualizada em 07/09/2026. Para instalar e operar, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação).
+Visão técnica do Gestão Legal 3.0, para quem vai mexer no código. Atualizada em 07/09/2026. Para instalar e operar, veja o [Manual de Instalação](https://github.com/LabP2/gestaolegal/wiki/Manual-de-Instalação).
 
 ## Panorama
 
@@ -52,7 +52,7 @@ Eventos têm múltiplos anexos na tabela `arquivosEvento`; novos uploads acresce
 
 ## Escalas de plantão
 
-Cada registro de `plantao` representa uma escala nomeada da unidade, com dias, janela de inscrição e histórico. `dias_plantao` e `dias_marcados_plantao` referenciam a escala por `plantao_id`. A situação de inscrição é calculada no horário de Brasília; o fim do prazo não exclui registros. Cancelamento é explícito, e agrupamentos de legado são somente para consulta. Veja [o desenho e as rotas](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/escalas-plantao.md).
+Cada registro de `plantao` representa uma escala nomeada da unidade, com dias, janela de inscrição e histórico. `dias_plantao` e `dias_marcados_plantao` referenciam a escala por `plantao_id`. A situação de inscrição é calculada no horário de Brasília; o fim do prazo não exclui registros. Cancelamento é explícito, e agrupamentos de legado são somente para consulta. Veja [o desenho e as rotas](https://github.com/LabP2/gestaolegal/blob/master/docs/escalas-plantao.md).
 
 ## Frontend
 
@@ -78,7 +78,7 @@ Duas armadilhas que já custaram defeitos e vale conhecer:
 
 MySQL 8. O esquema é definido em `gestaolegal/database/tables.py` e versionado por **Alembic** (`migrations/versions/`). Toda mudança de esquema é uma revisão nova; o contêiner `migrate` aplica `alembic upgrade head` na subida, antes de a API iniciar.
 
-O esquema é herdado da 2.0, com acréscimos da 3.0. Resquícios sem uso estão registrados em [`docs/known_issues.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/known_issues.md).
+O esquema é herdado da 2.0, com acréscimos da 3.0. Resquícios sem uso estão registrados em [`docs/known_issues.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/known_issues.md).
 
 ## Testes
 
@@ -92,10 +92,10 @@ No frontend, `npx svelte-check` (tipos) e `npx prettier --check .` (formatação
 
 ## Documentação técnica no repositório
 
-- [`docs/paridade-v2-v3.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/paridade-v2-v3.md) — o que a 2.0 tinha, o que foi remigrado e em que fase.
-- [`docs/known_issues.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/known_issues.md) — limitações conhecidas, com o caminho de solução de cada uma.
-- [`docs/email.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/email.md) — desenho do envio de e-mail, DNS e armadilhas.
-- [`docs/unidades.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/unidades.md) — modelagem de unidades e plano de importação dos bancos; distingue implementação de procedimentos operacionais.
-- [`docs/plano-190-volume-privado.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/plano-190-volume-privado.md) — armazenamento privado e migração dos anexos legados.
-- [`docs/escalas-plantao.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docs/escalas-plantao.md) — escalas por unidade, migração e contratos da API.
-- [`CONTRIBUTING.md`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/CONTRIBUTING.md) — como contribuir.
+- [`docs/paridade-v2-v3.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/paridade-v2-v3.md) — o que a 2.0 tinha, o que foi remigrado e em que fase.
+- [`docs/known_issues.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/known_issues.md) — limitações conhecidas, com o caminho de solução de cada uma.
+- [`docs/email.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/email.md) — desenho do envio de e-mail, DNS e armadilhas.
+- [`docs/unidades.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/unidades.md) — modelagem de unidades e plano de importação dos bancos; distingue implementação de procedimentos operacionais.
+- [`docs/plano-190-volume-privado.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/plano-190-volume-privado.md) — armazenamento privado e migração dos anexos legados.
+- [`docs/escalas-plantao.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/escalas-plantao.md) — escalas por unidade, migração e contratos da API.
+- [`CONTRIBUTING.md`](https://github.com/LabP2/gestaolegal/blob/master/CONTRIBUTING.md) — como contribuir.

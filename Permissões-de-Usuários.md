@@ -1,6 +1,6 @@
-Esta página descreve **o que cada papel pode fazer no sistema**, conferida contra o código da versão 3.0 em 07/09/2026. A tabela registra as regras verificadas no código; qualquer divergência observada deve ser [reportada](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
+Esta página descreve **o que cada papel pode fazer no sistema**, conferida contra o código da versão 3.0 em 07/09/2026. A tabela registra as regras verificadas no código; qualquer divergência observada deve ser [reportada](https://github.com/LabP2/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
-> A descrição anterior, que refletia a versão 2.0, está preservada em [Permissões de Usuários (histórico)](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários-(histórico)).
+> A descrição anterior, que refletia a versão 2.0, está preservada em [Permissões de Usuários (histórico)](https://github.com/LabP2/gestaolegal/wiki/Permissões-de-Usuários-(histórico)).
 
 ## Papéis
 

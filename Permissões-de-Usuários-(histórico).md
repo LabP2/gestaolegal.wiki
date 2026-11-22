@@ -1,6 +1,6 @@
 > ⚠️ **Página histórica.** Descreve as permissões da versão 2.0 do sistema e
 > **não vale mais**. A referência atual é
-> [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários).
+> [Permissões de Usuários](https://github.com/LabP2/gestaolegal/wiki/Permissões-de-Usuários).
 > Mantida só para consulta de como o sistema funcionava antes da 3.0.
 
 **Cadastrar Usuários**

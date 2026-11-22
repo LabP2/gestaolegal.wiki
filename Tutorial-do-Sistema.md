@@ -1,4 +1,4 @@
-Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.5.1** em 21/11/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema).
+Tutoriais passo a passo das operações mais frequentes, atualizados para a **versão 3.5.1** em 21/11/2026. Para a visão geral de cada módulo, veja o [Manual do Sistema](https://github.com/LabP2/gestaolegal/wiki/Manual-do-Sistema).
 
 > As capturas dos tutoriais 1 a 3 são de 03/09/2026; os passos incorporam os controles posteriores de unidades. As dos tutoriais 4 a 6 são de 20/11/2026, feitas em ambiente de demonstração com dados fictícios.
 

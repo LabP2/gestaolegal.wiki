@@ -1,6 +1,6 @@
-Manual de uso do Gestão Legal, atualizado para a **versão 3.5.1** em 21/11/2026. A maior parte das capturas foi feita em 03/09/2026 e pode não mostrar os controles acrescentados depois; as capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, foram feitas em 20/11/2026, com dados fictícios. As instruções abaixo incluem as mudanças até 21/11/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/gestaolegalufmg/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
+Manual de uso do Gestão Legal, atualizado para a **versão 3.5.1** em 21/11/2026. A maior parte das capturas foi feita em 03/09/2026 e pode não mostrar os controles acrescentados depois; as capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, foram feitas em 20/11/2026, com dados fictícios. As instruções abaixo incluem as mudanças até 21/11/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/LabP2/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
-Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
+Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/LabP2/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
 
 | # | Sumário |
 |---|---|
@@ -25,7 +25,7 @@ Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.co
 
 ### 1.1 Entrar no sistema
 
-Informe o e-mail cadastrado e a senha. Se a instalação for nova e ainda não existir nenhum usuário, veja o [Manual de Instalação](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-de-Instalação#user-content-4-primeiro-acesso).
+Informe o e-mail cadastrado e a senha. Se a instalação for nova e ainda não existir nenhum usuário, veja o [Manual de Instalação](https://github.com/LabP2/gestaolegal/wiki/Manual-de-Instalação#user-content-4-primeiro-acesso).
 
 ![Tela de entrada](images/login.png)
 

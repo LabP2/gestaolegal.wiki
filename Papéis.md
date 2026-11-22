@@ -1,13 +1,13 @@
 Vocabulário da organização do plantão da DAJ e de quem trabalha nele. Os
 **papéis do sistema** (Administrador, Orientador, Estagiário de Direito e os
 demais), com o que cada um pode fazer, estão em
-[Permissões de Usuários](https://github.com/gestaolegalufmg/gestaolegal/wiki/Permissões-de-Usuários).
+[Permissões de Usuários](https://github.com/LabP2/gestaolegal/wiki/Permissões-de-Usuários).
 
 # Atendimento do Plantão
 
 ## Senha de atendimento
 Ficha numérica que indica a posição do atendido na fila. É gerada pelo sistema,
-na [fila de atendimento](https://github.com/gestaolegalufmg/gestaolegal/wiki/Manual-do-Sistema#user-content-3-fila-de-atendimento), em três tipos:
+na [fila de atendimento](https://github.com/LabP2/gestaolegal/wiki/Manual-do-Sistema#user-content-3-fila-de-atendimento), em três tipos:
 
 - **Normal** — público em geral;
 - **Prioridade** — pessoas com deficiência, idosos até 80 anos, gestantes, lactantes, pessoas com crianças de colo e obesos, na forma da lei 10.048/00;
