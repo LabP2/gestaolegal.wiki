@@ -38,25 +38,29 @@ cp .env.example .env
 
 Edite o `.env` e preencha, no mínimo, `JWT_SECRET_KEY`, `ADMIN_SETUP_TOKEN`, `DB_PASSWORD` e `MYSQL_ROOT_PASSWORD` com valores próprios. A seção 3 explica cada variável.
 
-**3. (Opcional) Ajustes locais**
+**3. Escolha o arquivo do Compose**
 
-```bash
-cp docker-compose.override.example.yml docker-compose.override.yml
-```
+São dois arquivos independentes; não combine os dois e não use `docker-compose.override.yml`, que deixou de existir:
 
-O arquivo de override serve para mudar portas, montar volumes de código e ligar serviços auxiliares sem tocar no `docker-compose.yml`. Em desenvolvimento é ele que sobe o [Mailpit](https://mailpit.axllent.org/), que captura os e-mails do sistema.
+- **Produção e QA:** `docker-compose.yml`, com as imagens publicadas no GHCR. Defina no `.env` a versão (`IMAGE_TAG`), o nome do projeto e volumes externos próprios (`MYSQL_VOLUME_NAME`, `UPLOADS_VOLUME_NAME`). O passo a passo está em [`docs/implantacao.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/implantacao.md) e na seção 6.3.
+- **Desenvolvimento:** `docker-compose.dev.yml`, que constrói as imagens a partir do checkout, monta o código nos contêineres com recarregamento automático e sobe o [Mailpit](https://mailpit.axllent.org/), que captura os e-mails do sistema. As portas mudam pelas variáveis `WEB_PORT`, `APP_PORT`, `DB_PORT` e `MAILPIT_UI_PORT`.
 
 **4. Suba os contêineres**
 
 ```bash
-make up          # equivale a: docker compose up -d
+# Produção ou QA
+docker compose -f docker-compose.yml pull
+docker compose -f docker-compose.yml up -d
+
+# Desenvolvimento
+make up          # equivale a: docker compose -f docker-compose.dev.yml up -d --build
 ```
 
-Sobem quatro serviços:
+Os serviços principais:
 
 | Serviço | Papel | Porta no host |
 |---|---|---|
-| `web` | Frontend SvelteKit servido por nginx | 5001 |
+| `web` | Frontend SvelteKit (nginx na implantação; servidor do Vite no desenvolvimento) | 5001 |
 | `api` | API Flask | 5000 |
 | `db` | MySQL 8.0 | 3306 |
 | `migrate` | Roda as migrações e encerra | — |
@@ -118,7 +122,7 @@ Os demais usuários são cadastrados de dentro do sistema, em **Gestão de Usuá
 
 O sistema envia e-mail em um caso: o link de **recuperação de senha**.
 
-**Em desenvolvimento**, o Mailpit (subido pelo override) recebe tudo e não entrega a ninguém. As mensagens ficam em <http://localhost:8025>, ou na porta que `MAILPIT_UI_PORT` indicar.
+**Em desenvolvimento**, o Mailpit (subido pelo `docker-compose.dev.yml`) recebe tudo e não entrega a ninguém. As mensagens ficam em <http://localhost:8025>, ou na porta que `MAILPIT_UI_PORT` indicar.
 
 **Em produção**, há duas opções:
 
@@ -138,6 +142,8 @@ O passo a passo do DNS, as armadilhas conhecidas e o desenho completo estão em 
 
 ## 6. Operação do dia a dia
 
+Os comandos abaixo valem para a implantação (produção e QA), na pasta da instalação, onde o arquivo se chama `docker-compose.yml`. No desenvolvimento, acrescente `-f docker-compose.dev.yml`.
+
 **Ver o estado dos serviços**
 
 ```bash
@@ -149,11 +155,15 @@ docker compose logs -f api
 
 Faça backup do banco e dos anexos antes de atualizar. Nas instalações com arquivos antigos em diretórios estáticos, prepare também a migração de anexos descrita abaixo; Alembic não copia esses arquivos.
 
+Troque `IMAGE_TAG` no `.env` por uma versão publicada nas duas imagens (API e frontend) e rode:
+
 ```bash
-git pull
-docker compose build
+docker compose config --quiet
+docker compose pull
 docker compose up -d
 ```
+
+No desenvolvimento, `git pull` seguido de `make up`, que reconstrói as imagens.
 
 As migrações do banco rodam sozinhas na subida, pelo serviço `migrate`. Para rodá-las à mão:
 
@@ -167,7 +177,7 @@ docker compose run --rm migrate
 docker compose exec -T db sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysqldump --single-transaction --no-tablespaces -u root "$MYSQL_DATABASE"' > backup-$(date +%F).sql
 ```
 
-Inclua também o volume **`private_uploads`** no backup: o dump SQL contém referências, mas não o conteúdo dos documentos. Pare temporariamente as escritas para obter uma cópia consistente de banco e arquivos, e confira a restauração. `docker compose down` preserva volumes nomeados; a opção `-v` os remove.
+Inclua também o volume dos anexos (o nome definido em `UPLOADS_VOLUME_NAME`) no backup: o dump SQL contém referências, mas não o conteúdo dos documentos. Pare temporariamente as escritas para obter uma cópia consistente de banco e arquivos, e confira a restauração. Na implantação, banco e anexos ficam em volumes externos, preservados até por `docker compose down -v`; nunca use `docker volume rm` neles.
 
 Os dados do MySQL ficam no volume `mysql_data`; as chaves DKIM, quando a entrega direta está em uso, no volume `mail_dkim`. **Perder o volume `mail_dkim` obriga a republicar o registro DKIM no DNS.**
 
@@ -213,7 +223,7 @@ O serviço `migrate` aplica as migrações e termina com saída 0 antes de a API
 
 ## 7. Ambiente de desenvolvimento
 
-O `docker-compose.override.yml` monta o código do repositório dentro dos contêineres e liga o recarregamento automático, além de subir o Mailpit.
+O `docker-compose.dev.yml` (`make up`) monta o código do repositório dentro dos contêineres e liga o recarregamento automático, além de subir o Mailpit. Alterações nas dependências exigem rebuild (`make up` já usa `--build`).
 
 Testes da API, na máquina (fora do contêiner):
 
@@ -233,13 +243,13 @@ npx prettier --check .
 Migrações novas:
 
 ```bash
-docker compose exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini revision -m "descrição"
-docker compose exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini upgrade head
+docker compose -f docker-compose.dev.yml exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini revision -m "descrição"
+docker compose -f docker-compose.dev.yml exec -e PYTHONPATH=/code api alembic -c migrations/alembic.ini upgrade head
 ```
 
 ## 8. Solução de problemas
 
-**A API não sobe e o log mostra erro de migração.** O serviço `migrate` roda a imagem já construída; depois de trazer código novo, reconstrua (`docker compose build`) antes de subir, senão o Alembic tenta aplicar uma revisão que a imagem antiga não conhece.
+**A API não sobe e o log mostra erro de migração.** O serviço `migrate` roda a imagem já construída; depois de trazer código novo, reconstrua antes de subir (`make up` no desenvolvimento; na implantação, `pull` da nova `IMAGE_TAG`), senão o Alembic tenta aplicar uma revisão que a imagem antiga não conhece.
 
 **A API recusa `PRIVATE_FILES_ROOT`.** Confira se o diretório existe ou pode ser criado, é gravável e não se sobrepõe à pasta estática. O destino do volume deve coincidir com a configuração.
 
