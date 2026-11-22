@@ -189,9 +189,27 @@ A migração de escalas preserva os registros antigos em agrupamentos de **legad
 
 ### 6.3 Servidor de QA
 
-[`docker-compose.qa.yml`](https://github.com/gestaolegalufmg/gestaolegal/blob/master/docker-compose.qa.yml) usa imagens do GHCR. Nesse ambiente, a atualização usa `docker compose -f docker-compose.qa.yml pull` e `docker compose -f docker-compose.qa.yml up -d`, a partir do diretório com a configuração do servidor. O serviço `qa_migrate` aplica as migrações antes de `qa_backend`.
+O QA usa o mesmo [`docker-compose.yml`](https://github.com/LabP2/gestaolegal/blob/master/docker-compose.yml) da produção, com imagens do GHCR. Não existe mais um Compose próprio de QA. O que diferencia o ambiente é o `.env`: um `COMPOSE_PROJECT_NAME` e volumes próprios (`MYSQL_VOLUME_NAME`, `UPLOADS_VOLUME_NAME`), e os serviços opcionais ligados por profile:
 
-Esse Compose usa `/opt/gestaolegal/uploads` no host, montado em `/data/gestaolegal/uploads`; configure `PRIVATE_FILES_ROOT` com esse caminho interno e inclua o diretório do host no backup. Se o arquivo de QA foi instalado como `docker-compose.yml` no servidor, use esse nome nos comandos. O Mailpit de QA captura e-mails sem entregá-los externamente. A publicação de imagens pelo workflow é precedida pelos testes.
+```dotenv
+COMPOSE_PROFILES=mailpit,adminer
+MAIL_SERVER=mailpit
+MAIL_PORT=1025
+MAIL_USE_SSL=false
+MAIL_USE_TLS=false
+```
+
+Com isso, o Mailpit captura os e-mails sem entregá-los a ninguém, e o Adminer fica disponível. Os dois só são acessíveis pelo host ou por túnel SSH, nas portas 8025 e 8080.
+
+Para atualizar, troque `IMAGE_TAG` no `.env` por uma versão publicada nas duas imagens e rode, na pasta da instalação:
+
+```bash
+docker compose -f docker-compose.yml config --quiet
+docker compose -f docker-compose.yml pull
+docker compose -f docker-compose.yml up -d
+```
+
+O serviço `migrate` aplica as migrações e termina com saída 0 antes de a API subir. O banco e os anexos ficam em volumes externos, preservados até por `down -v`; inclua os dois no backup. A transição de uma instalação antiga, com serviços `qa_*`, está descrita em [`docs/implantacao.md`](https://github.com/LabP2/gestaolegal/blob/master/docs/implantacao.md#transição-de-glteste).
 
 ## 7. Ambiente de desenvolvimento
 
