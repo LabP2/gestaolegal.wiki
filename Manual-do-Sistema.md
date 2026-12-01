@@ -241,7 +241,7 @@ Mostra a unidade do caso e reúne em um lugar só: dados e responsáveis, descri
 
 - **Novo Processo** registra número, espécie, vara, link, valores da causa e observações do processo judicial ligado ao caso. O número é tratado como texto, preservando zeros à esquerda e pontuação (até 25 caracteres). Os valores inicial e atual aceitam centavos, por exemplo **1.234,56**. A edição carrega os dados existentes; um número já cadastrado é recusado com a mensagem **Já existe um processo cadastrado com esse número.** Excluir processo é ação de administrador.
 - O processo também aparece em **Processos** no menu lateral (seção 15). Com o DJEN habilitado, um processo de caso com número CNJ entra automaticamente no monitoramento, e as publicações dele viram eventos do caso (seção 7.4).
-- **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Cada anexo pode ser baixado, **substituído** (o ícone do meio) ou removido.
+- **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Todos os papéis veem e baixam os anexos. Podem anexar: administrador, orientador, professor, estagiário de Direito e colaborador externo. **Substituir** (o ícone do meio) e remover são ações de administrador, orientador e professor, e apagam o arquivo anterior em definitivo. Os botões só aparecem para quem tem a permissão; o mesmo vale para a seção **Arquivos** do cadastro do caso. Essas restrições valem a partir da versão que incluir a mudança do [#159](https://github.com/LabP2/gestaolegal/issues/159).
 
 ### 6.6 Links de roteiro
 

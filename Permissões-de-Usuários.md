@@ -18,7 +18,7 @@ Cada usuário tem exatamente um papel, escolhido no cadastro:
 Duas observações valem para a tabela inteira:
 
 - **O acesso aos dados de atendimento respeita a unidade ativa e as permissões abaixo.** Todos os papéis, inclusive administrador, selecionam as unidades ativas às quais estão vinculados. Arquivos gerais e links de roteiro são compartilhados entre unidades; notificações pertencem ao destinatário. O histórico automático do caso não é editável.
-- **Excluir é quase sempre exclusivo do administrador.** Os demais papéis criam e editam, mas não apagam.
+- **Excluir é quase sempre exclusivo do administrador.** Os demais papéis criam e editam, mas em geral não apagam; as exceções, como os arquivos do caso, estão indicadas na tabela.
 
 ## Tabela de permissões
 
@@ -63,9 +63,14 @@ A lista administrativa de usuários abrange todas as unidades por padrão; **Só
 | Excluir evento | ✅ | somente os que criou | somente os que criou | somente os que criou | somente os que criou | somente os que criou |
 | Criar e editar processo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Excluir processo | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Anexar e substituir arquivo do caso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ver e baixar arquivo do caso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Anexar arquivo ao caso | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Substituir arquivo do caso | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Excluir arquivo do caso | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | Criar lembretes e registrar histórico | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Editar os links de roteiro | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+
+As quatro linhas de arquivo do caso foram revistas em 30/11/2026 e valem a partir da versão que incluir a mudança do [#159](https://github.com/LabP2/gestaolegal/issues/159); nas versões anteriores, todos os papéis anexam, substituem e excluem. A data de conferência do início da página continua valendo para as demais linhas.
 
 ### Plantão e atendimento
 
