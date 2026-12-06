@@ -1,4 +1,4 @@
-Manual de uso do Gestão Legal, atualizado para a **versão 3.5.1** em 21/11/2026. A maior parte das capturas foi feita em 03/09/2026 e pode não mostrar os controles acrescentados depois; as capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, foram feitas em 20/11/2026, com dados fictícios. As instruções abaixo incluem as mudanças até 21/11/2026. Se algo estiver diferente na sua instalação, [avise](https://github.com/LabP2/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
+Manual de uso do Gestão Legal, atualizado para a **versão 3.5.462** em 06/12/2026. As capturas das seções 1 a 14 foram refeitas em 06/12/2026, em alta resolução, num ambiente local com dados fictícios. As capturas das seções 15 e 16, e as que ilustram o DJEN nas demais seções, são de 20/11/2026, também com dados fictícios. Se algo estiver diferente na sua instalação, [avise](https://github.com/LabP2/gestaolegal/wiki/Como-reportar-erros-ou-sugerir-melhorias).
 
 Quem pode fazer cada coisa está em [Permissões de Usuários](https://github.com/LabP2/gestaolegal/wiki/Permissões-de-Usuários). Quando uma ação for restrita a alguns papéis, o manual avisa.
 
@@ -50,25 +50,27 @@ A tela inicial reúne atalhos para as áreas do sistema. Cada pessoa vê só os 
 
 ### 1.4 NPJ e unidade ativa
 
-As capturas desta seção foram feitas na interface local em 24/10/2026 e 20/11/2026, com dados fictícios para ilustrar o exemplo.
-
 O cabeçalho mostra, à esquerda do seletor de unidade, a sigla e o nome do núcleo de prática jurídica (NPJ) a que a sua conta pertence — na DAJ, **DAJ · Divisão de Assistência Judiciária**. O NPJ vem da própria conta: não há nada a escolher no login, e você só vê os dados do seu NPJ. Os textos que antes diziam "DAJ" de forma fixa passam a usar a sigla do seu NPJ.
 
 ![Cabeçalho com a sigla e o nome do NPJ, o seletor de unidade e o sino de notificações](images/npj-cabecalho.png)
 
-Confira a unidade no cabeçalho antes de consultar ou cadastrar. Quem tem acesso a mais de uma pode trocá-la no seletor; quem tem apenas uma vê sua sigla. O administrador também precisa estar vinculado à unidade e trabalha com uma por vez.
+Confira a unidade no cabeçalho antes de consultar ou cadastrar. Quem tem acesso a mais de uma pode trocá-la no seletor; quem tem apenas uma vê sua sigla. O administrador também precisa estar vinculado à unidade para trabalhar nela.
 
-![Seletor de unidade no canto superior direito, com Belo Horizonte e Nova Lima disponíveis](images/unidades-seletor-bh-nl.png)
+![Seletor de unidade no canto superior direito, com Todas as unidades, Belo Horizonte e Nova Lima](images/unidades-seletor-bh-nl.png)
 
 *Abra o seletor no canto superior direito para escolher a unidade em que vai trabalhar.*
+
+**Todas as unidades.** Quem tem vínculo com mais de uma unidade ativa vê também a opção **Todas as unidades**, que serve **só para consulta**: casos, atendidos, orientações, assistências, processos, relatórios e dashboard aparecem juntos, e as listas de casos e de atendidos ganham a coluna **Unidade**. Uma faixa no alto lembra que, para cadastrar ou alterar, é preciso escolher uma unidade; os botões de gravação ficam desativados. As telas que dependem de uma unidade (cadastros, plantão, escala, presença, fila e DJEN) pedem a escolha e depois voltam à tela pedida. A exceção é a **Gestão de Usuários**, que funciona nesse modo porque o cadastro do usuário pertence ao NPJ, e não a uma unidade. Unidades inativas ficam de fora.
+
+![Lista de casos em Todas as unidades, com a coluna Unidade e a faixa de só consulta](images/todas-unidades-casos.png)
 
 **Uma conta para as duas unidades.** Cada pessoa tem uma única conta, com o mesmo e-mail de acesso e a mesma senha, e pode estar vinculada a Belo Horizonte (BH), Nova Lima (NL) ou ambas. O administrador define esses vínculos em **Gestão de Usuários**, no campo **Unidades** do cadastro ou da edição. Quem atua nas duas pode alternar entre elas sem sair do sistema nem fazer outro login.
 
 **O perfil é o mesmo nas duas unidades.** O papel do usuário — estagiário, professor, orientador, colaborador ou administrador — define suas permissões e pertence à conta. O vínculo com a unidade define onde ele pode trabalhar. Atualmente, uma mesma conta não pode ter um papel em BH e outro em Nova Lima; trocar a unidade ativa não altera seu papel.
 
-![Cadastro ilustrativo de Ana com a função Estagiário de Direito e as unidades Belo Horizonte e Nova Lima selecionadas](images/unidades-cadastro-estagiaria.png)
+![Cadastro de um estagiário com a função Estagiário de Direito e as unidades Belo Horizonte e Nova Lima selecionadas](images/unidades-cadastro-estagiaria.png)
 
-*Na tela do administrador, Ana tem uma única função e vínculo com as duas unidades no mesmo cadastro.*
+*Na tela do administrador, a pessoa tem uma única função e vínculo com as duas unidades no mesmo cadastro.*
 
 Atendidos, casos, orientações, assistências judiciárias, fila, escalas, presenças e relatórios seguem a unidade ativa. Arquivos gerais e links de roteiro são compartilhados; notificações pertencem ao destinatário. Um caso pode manter vínculo com um atendido cadastrado em outra unidade.
 
@@ -81,15 +83,15 @@ Ao trocar de unidade nos detalhes ou na edição de um caso ou atendido, o siste
 3. Quando for trabalhar em Nova Lima, usa a mesma conta e seleciona **Nova Lima**. Passa a consultar os casos e as escalas dessa unidade e registra sua presença nela, mantendo o papel de estagiária.
 4. As escalas e as presenças são separadas: uma inscrição ou presença em BH não vale automaticamente para Nova Lima. Ana deve conferir a unidade ativa antes de cada operação.
 
-![Ana permanece na mesma conta após escolher Nova Lima, com a sigla NL no cabeçalho](images/unidades-estagiaria-nova-lima.png)
+![A mesma conta após escolher Nova Lima, com a sigla NL no cabeçalho e os casos dessa unidade](images/unidades-estagiaria-nova-lima.png)
 
-*Depois da troca, o cabeçalho mostra NL e a conta de Ana continua a mesma. A lista está vazia porque esta captura usa dados fictícios.*
+*Depois da troca, o cabeçalho mostra NL, a conta continua a mesma e a lista passa a mostrar os casos de Nova Lima.*
 
 Se Ana estivesse vinculada somente a BH, não teria a opção de acessar Nova Lima. Para atuar lá, precisaria pedir ao administrador que acrescentasse esse vínculo ao seu cadastro existente.
 
 ### 1.5 Busca geral
 
-O campo no alto de qualquer tela procura ao mesmo tempo em atendidos, casos, orientações jurídicas e usuários. Os resultados de atendidos, casos e orientações respeitam a unidade ativa; a busca de usuários é geral e não aplica o filtro de unidade. Use as setas para escolher e Enter para abrir.
+O campo no alto de qualquer tela procura ao mesmo tempo em atendidos, casos, orientações jurídicas e usuários. Os resultados de atendidos, casos e orientações respeitam a unidade ativa; a busca de usuários é geral e não aplica o filtro de unidade. A busca ignora acentos e aceita CPF com ou sem pontuação. Use as setas para escolher e Enter para abrir.
 
 ![Busca geral](images/busca-geral.png)
 
@@ -109,9 +111,13 @@ O campo no alto de qualquer tela procura ao mesmo tempo em atendidos, casos, ori
 
 ![Cadastro de atendido](images/atendido-novo.png)
 
+**CPF.** O sistema confere os dígitos do CPF (do atendido e do representante legal) e recusa um CPF inválido. Se já existir, na mesma unidade, outro cadastro com o mesmo CPF, o aviso **Já existe um cadastro com este CPF nesta unidade** traz o botão **Abrir cadastro**, que abre o registro existente em outra aba; o que você já preencheu continua na tela. O mesmo CPF pode existir em outra unidade, e o atendido pode ficar sem CPF. Cadastros antigos com CPF inválido ou repetido continuam editáveis: a conferência só acontece quando o CPF é informado ou trocado. O **RG** é opcional.
+
+![Aviso de CPF repetido com o botão Abrir cadastro](images/atendido-cpf-repetido.png)
+
 ### 2.2 Consultar e editar
 
-A lista permite buscar por nome, filtrar entre atendidos e assistidos e incluir os inativos. Os ícones à direita de cada linha, na ordem: **ver**, **editar**, **tornar assistido** e **excluir** (esta última só para administradores).
+A lista permite buscar por nome ou CPF (com ou sem pontuação), filtrar entre atendidos e assistidos e incluir os inativos. Os ícones à direita de cada linha, na ordem: **ver**, **editar**, **tornar assistido** e **excluir** (esta última só para administradores).
 
 ![Lista de atendidos e assistidos](images/atendidos-lista.png)
 
@@ -210,22 +216,22 @@ O encaminhamento de uma orientação jurídica para uma assistência judiciária
 
 1. No menu lateral, **Casos › Cadastrar Novo Caso**;
 2. Escolha a área do direito, descreva o caso e informe os clientes (atendidos já cadastrados);
-3. Indique os responsáveis usando os seletores com busca por nome. **Orientador** oferece orientadores e professores; **Estagiário**, estagiários de Direito; **Colaborador**, colaboradores de projeto e externos. **Usuário responsável** usa a lista geral de opções;
+3. Indique os responsáveis usando os seletores com busca por nome. **Orientador** oferece orientadores e professores; **Estagiário**, estagiários de Direito; **Colaborador**, colaboradores de projeto e externos. Na edição do caso há ainda o campo **Usuário responsável**, com a lista geral de usuários;
 4. Clique em salvar.
 
 ![Cadastro de caso](images/caso-novo.png)
 
-Ao cadastrar, o sistema avisa por notificação quem foi indicado como responsável.
+Ao cadastrar, o sistema avisa por notificação quem foi indicado como responsável. Depois de salvar, o aviso traz o número do caso criado e a tela dele é aberta; não é preciso salvar de novo.
 
 ### 6.2 Consultar
 
-A lista mostra os casos da unidade ativa. **Número do caso** busca o número exato; o campo **Buscar descrição ou nome...** faz a busca textual. Também há filtros por área, **Apenas meus casos**, **Cadastrados por mim** e **Incluir inativos**. O atalho **Meus Casos**, no menu e na tela inicial, já abre a lista filtrada.
+A lista mostra os casos da unidade ativa. **Número do caso** busca o número exato; **Descrição, parte envolvida ou estagiário** faz a busca textual, inclusive pelo nome do estagiário; **Estagiário** filtra por uma pessoa, com busca por nome; **Deferimento** filtra pela situação. Também há **Apenas meus casos**, **Cadastrados por mim** e **Incluir inativos**. O atalho **Meus Casos**, no menu e na tela inicial, já abre a lista filtrada.
 
 ![Lista de casos](images/casos-lista.png)
 
 ### 6.3 A tela do caso
 
-Mostra a unidade do caso e reúne em um lugar só: dados e responsáveis, descrição, clientes, auditoria (quem criou e quem alterou), processos, arquivos, eventos, lembretes e histórico.
+Mostra a unidade do caso e reúne em um lugar só: dados e responsáveis (orientador, estagiário e colaborador), descrição, clientes, auditoria (quem criou e quem alterou), processos, arquivos, eventos, lembretes e histórico.
 
 ![Tela do caso](images/caso-detalhe.png)
 
@@ -237,11 +243,23 @@ Mostra a unidade do caso e reúne em um lugar só: dados e responsáveis, descri
 
 **Excluir** um caso é ação de administrador, e desativa o registro em vez de apagá-lo: ele deixa de aparecer nas listas, a não ser que **Incluir inativos** esteja marcado.
 
+**Indeferir vários casos de uma vez** é ação de administrador, com uma unidade escolhida no topo:
+
+1. Na lista de casos, marque a caixa à esquerda de cada caso. Casos já indeferidos não têm caixa. **Marcar todos desta página** e **Limpar** ficam na barra que aparece acima da tabela, junto com a contagem de selecionados;
+2. Clique em **Indeferir selecionados**;
+3. Escreva a **justificativa**, que é obrigatória e vale para todos os casos marcados, e confirme em **Indeferir**.
+
+![Casos marcados na lista, com a barra de seleção e o botão Indeferir selecionados](images/casos-indeferir-selecao.png)
+
+![Confirmação do indeferimento em lote, com a justificativa](images/casos-indeferir-modal.png)
+
+Cada caso passa a **Indeferido**, com a justificativa e um registro no histórico. É tudo ou nada: se algum caso marcado não puder ser alterado, nenhum é. A seleção é desfeita ao mudar a busca, os filtros, a página ou a unidade.
+
 ### 6.5 Processos e arquivos
 
-- **Novo Processo** registra número, espécie, vara, link, valores da causa e observações do processo judicial ligado ao caso. O número é tratado como texto, preservando zeros à esquerda e pontuação (até 25 caracteres). Os valores inicial e atual aceitam centavos, por exemplo **1.234,56**. A edição carrega os dados existentes; um número já cadastrado é recusado com a mensagem **Já existe um processo cadastrado com esse número.** Excluir processo é ação de administrador.
+- **Novo Processo** registra número, espécie, vara, link, valores da causa e observações do processo judicial ligado ao caso. O número pode ser digitado com ou sem pontuação; com os 20 dígitos do padrão CNJ, aparece nas listas e nos detalhes como NNNNNNN-DD.AAAA.J.TR.OOOO. O **link** precisa começar com `http://` ou `https://`. Os valores inicial e atual aceitam centavos, por exemplo **1.234,56**. A edição carrega os dados existentes; um número já cadastrado é recusado com a mensagem **Já existe um processo cadastrado com esse número.** Excluir processo é ação de administrador.
 - O processo também aparece em **Processos** no menu lateral (seção 15). Com o DJEN habilitado, um processo de caso com número CNJ entra automaticamente no monitoramento, e as publicações dele viram eventos do caso (seção 7.4).
-- **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Todos os papéis veem e baixam os anexos. Podem anexar: administrador, orientador, professor, estagiário de Direito e colaborador externo. **Substituir** (o ícone do meio) e remover são ações de administrador, orientador e professor, e apagam o arquivo anterior em definitivo. Os botões só aparecem para quem tem a permissão; o mesmo vale para a seção **Arquivos** do cadastro do caso. Essas restrições valem a partir da versão que incluir a mudança do [#159](https://github.com/LabP2/gestaolegal/issues/159).
+- **Upload**, no cartão Arquivos, anexa um PDF de até 10 MB. Todos os papéis veem e baixam os anexos. Podem anexar: administrador, orientador, professor, estagiário de Direito e colaborador externo. **Substituir** (o ícone do meio) e remover são ações de administrador, orientador e professor, e apagam o arquivo anterior em definitivo. Os botões só aparecem para quem tem a permissão; o mesmo vale para a seção **Arquivos** do cadastro do caso.
 
 ### 6.6 Links de roteiro
 
@@ -321,6 +339,8 @@ Os avisos do DJEN têm o selo **djen** e o título **Nova publicação no DJEN n
 
 **Plantão › Escalas de Plantão** lista as escalas da unidade ativa, com nome, prazo de inscrição (horário de Brasília), dias e situação: **Inscrições futuras**, **Inscrições abertas**, **Inscrições encerradas**, **Cancelada** ou **Legado — somente consulta**. Use o ícone de olho (**Ver escala**) para abrir o calendário.
 
+![Lista de escalas de plantão](images/plantao-escalas.png)
+
 Na escala escolhida, o calendário mostra o mês. Os dias com contorno **verde** estão abertos e têm vaga; os de contorno **vermelho** já se esgotaram. Clique no dia desejado — o painel do lado mostra quem já está escalado e quantas vagas restam —, escolha a marcação em **Dia do plantão** (1º ou 2º) e clique em **Selecionar data**. Os dias que você marcou aparecem em **Seus dias de plantão**, de onde também podem ser desmarcados.
 
 ![Escala do plantão](images/plantao-escala.png)
@@ -384,11 +404,17 @@ Os resultados respeitam a unidade ativa. Informe a data inicial e a final, escol
 
 ![Relatórios](images/relatorios.png)
 
+### 12.1 Dashboard
+
+**Dashboard**, no menu lateral, é de administrador, professor e orientador. Mostra a **carga por estagiário**: os casos em andamento de cada um na unidade ativa, separados em ativos e aguardando deferimento. Traz também os totais de casos e de orientações no período, os usuários ativos na unidade e a divisão de casos e orientações por área. Os filtros são o período, a área do direito, o orientador e o estagiário. Clicar no nome de um estagiário abre a lista de casos em andamento dele, e **Ver tabela**, abaixo de cada gráfico, mostra os mesmos números em tabela.
+
+![Dashboard com a carga por estagiário e os gráficos por área](images/dashboard.png)
+
 ***
 
 ## 13. Usuários
 
-Toda a gestão de usuários é exclusiva do administrador; os demais papéis não veem o menu.
+Toda a gestão de usuários é exclusiva do administrador; os demais papéis não veem o menu. Como o cadastro pertence ao NPJ e é compartilhado entre as unidades, a gestão de usuários também funciona com **Todas as unidades** selecionado.
 
 ### 13.1 Cadastrar
 
@@ -397,6 +423,10 @@ Toda a gestão de usuários é exclusiva do administrador; os demais papéis nã
 3. Selecione as **Unidades** em que a pessoa atua e clique em **Criar Usuário**.
 
 ![Cadastro de usuário](images/usuario-novo.png)
+
+O **CPF** é obrigatório, tem os dígitos conferidos e não pode repetir o de outro usuário do mesmo NPJ; nesse caso, o aviso traz **Abrir cadastro**, que leva ao usuário existente. O **RG** é opcional, e **É bolsista?** já vem em **Não**. Quando falta ou está errado algum dado, um único aviso lista os campos — por exemplo, **Corrija os campos: CPF** —, o primeiro deles recebe o foco e cada um fica marcado em vermelho com a explicação. Isso vale também para cadastros antigos sem CPF: para salvar qualquer alteração neles, é preciso informar um CPF válido.
+
+![Aviso Corrija os campos: CPF, com o campo destacado em vermelho](images/usuario-campos-invalidos.png)
 
 **O formulário não pede senha**, e a pessoa recém-cadastrada ainda não consegue entrar. Escolha um destes caminhos logo depois de criar o cadastro:
 
@@ -407,21 +437,27 @@ O segundo caminho é preferível: a senha nunca passa por terceiros.
 
 ### 13.2 Consultar e editar
 
-A lista mostra nome, e-mail, papel, situação e data de entrada, com filtro por papel, **Só da minha unidade** e a opção de incluir inativos. Por padrão, o administrador vê usuários de todas as unidades, inclusive os que ainda precisa vincular. Na edição, ajuste o campo **Unidades**.
+A lista mostra nome, e-mail, função, situação (com o interruptor que ativa e desativa) e data de entrada, com filtro por função, **Só da minha unidade** e a opção de incluir inativos. Por padrão, o administrador vê usuários de todas as unidades, inclusive os que ainda precisa vincular. Na edição, ajuste o campo **Unidades**.
 
 ![Lista de usuários](images/usuarios-lista.png)
 
-A tela do usuário reúne os dados cadastrais e dá acesso à edição e à troca de senha.
+A tela do usuário reúne os dados cadastrais e dá acesso à edição e à troca de senha. O botão **Alterar Senha** também aparece na tela de edição.
 
 ![Detalhe do usuário](images/usuario-detalhe.png)
 
 ### 13.3 Desativar
 
-Desativar substitui a exclusão: a pessoa deixa de entrar no sistema e some das listas de seleção, mas o que ela registrou continua no lugar, com o nome preservado.
+Desativar substitui a exclusão: a pessoa deixa de entrar no sistema e some das listas de seleção, mas o que ela registrou continua no lugar, com o nome preservado. A conta desativada perde o acesso imediatamente, mesmo que esteja em uso.
+
+Na lista de usuários, clique no interruptor da coluna **Status**. A confirmação pergunta **Deseja registrar a data de desligamento?**, com a data de hoje sugerida; troque a data se o desligamento foi em outro dia, ou apague-a para não registrar. Clique em **Desativar**. A data aparece na tela do usuário.
+
+![Confirmação de desativação, com a data de desligamento](images/usuario-desativar.png)
+
+Para **reativar**, marque **Incluir inativos**, clique de novo no interruptor e confirme. A reativação apaga a data de desligamento.
 
 ### 13.4 Senhas
 
-Cada pessoa troca a própria senha em **Meu Perfil › Alterar Senha**, informando a senha atual. O administrador troca a senha de qualquer usuário pela tela do usuário, sem precisar da senha em vigor. Quem esqueceu a senha resolve sozinho pelo **Esqueci minha senha** (seção 1.2).
+Cada pessoa troca a própria senha em **Meu Perfil › Alterar Senha**, informando a senha atual. No próprio perfil, a pessoa não altera os campos administrativos, como função e unidades. O administrador troca a senha de qualquer usuário pela tela do usuário, sem precisar da senha em vigor. Quem esqueceu a senha resolve sozinho pelo **Esqueci minha senha** (seção 1.2).
 
 ![Alteração de senha](images/alterar-senha.png)
 
@@ -433,13 +469,15 @@ O menu do seu nome, no rodapé da barra lateral, leva a **Meu Perfil** — com d
 
 Somente o administrador acessa **Unidades** no menu lateral. **Nova unidade** pede nome e sigla. Na edição, a opção **Unidade ativa** permite desativar sem apagar os registros.
 
-A lista administrativa inclui as inativas. Use **Reativar** para marcá-las como ativas novamente. Unidades inativas deixam de aparecer no seletor. Os vínculos são preservados; para retirar o vínculo de uma pessoa, ajuste seu cadastro. O vínculo das pessoas é definido em **Gestão de Usuários**, no campo **Unidades** do cadastro ou da edição.
+![Lista de unidades](images/unidades-lista.png)
+
+A lista administrativa inclui as inativas. Use **Reativar** para marcá-las como ativas novamente. Unidades inativas deixam de aparecer no seletor e ficam fora de **Todas as unidades**. Os vínculos são preservados; para retirar o vínculo de uma pessoa, ajuste seu cadastro. O vínculo das pessoas é definido em **Gestão de Usuários**, no campo **Unidades** do cadastro ou da edição.
 
 ***
 
 ## 15. Processos e partes sem triagem
 
-As capturas desta seção e da seção 16 foram feitas em 20/11/2026, em ambiente de demonstração, com nomes, números de processo e publicações fictícios.
+As capturas desta seção e da seção 16 foram feitas em 20/11/2026, em ambiente de demonstração, com nomes, números de processo e publicações fictícios, e ainda não foram refeitas em alta resolução.
 
 ### 15.1 Lista de processos
 
